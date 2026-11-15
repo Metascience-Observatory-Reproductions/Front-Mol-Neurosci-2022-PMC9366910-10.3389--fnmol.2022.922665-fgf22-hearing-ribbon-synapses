@@ -1,0 +1,3 @@
+note: paired (x, y) matching for raster scatters runs with --gpu (or add it on the CPU with --matchers ordered,sorted,trend,paired)
+3 files -> ./screen/rngdetect_out with 1 workers
+[   84.6s] 3/3 clean=3

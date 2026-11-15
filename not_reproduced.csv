@@ -1,0 +1,62 @@
+sheet,cell,row,genotype,dB SPL,stream_position,draw,a,b,rule,published,generated,diff,category
+AMP wave 16K,Q12,12,-,55,13331,0.7162840238518451,1.4,0.9,none,1.0446,2.0446556214666605,-1.00e+00,"fractional part equal, shifted by -1.0"
+AMP wave 16K,Q16,16,-,55,13335,1.7925352727537684,1.4,0.9,none,1.0132,3.0132817454783916,-2.00e+00,"fractional part equal, shifted by -2.0"
+AMP wave 16K,Q19,19,-,55,13338,2.2555018539790557,1.4,0.9,none,1.4299,3.42995166858115,-2.00e+00,"fractional part equal, shifted by -2.0"
+AMP wave 16K,S26,26,-,50,13321,2.0682442650890542,1.4,0.9,none,1.2614,3.2614198385801485,-2.00e+00,"fractional part equal, shifted by -2.0"
+AMP wave 16K,S27,27,-,50,13322,-1.59845016189461,1.4,0.9,none,1.0386,-0.03860514570514928,1.08e+00,"fractional part equal, shifted by +1.0"
+AMP wave 16K,S28,28,-,50,13323,0.9911785445127455,1.4,0.9,none,0.292,2.292060690061471,-2.00e+00,"fractional part equal, shifted by -2.0"
+AMP wave 16K,T28,28,+,50,13347,-1.7282587378235263,1.4,0.9,none,1.1554,-0.15543286404117374,1.31e+00,"fractional part equal, shifted by +1.0"
+AMP wave 16K,U6,6,-,45,13877,-1.3654841743831259,1.1,0.9,none,1.1289,-0.1289357569448133,1.26e+00,"fractional part equal, shifted by +1.0"
+AMP wave 16K,U12,12,-,45,13883,-1.3703907067390466,1.1,0.9,none,1.1333,-0.1333516360651419,1.27e+00,"fractional part equal, shifted by +1.0"
+AMP wave 16K,U16,16,-,45,13887,-2.4451942100709583,1.1,0.9,none,0.1006,-1.1006747890638624,1.20e+00,"fractional part equal, shifted by -1.0"
+AMP wave 16K,U28,28,-,45,13899,-1.156571376099677,1.1,0.9,none,1.059,0.05908576151029088,1.00e+00,"fractional part equal, shifted by +1.0"
+AMP wave 16K,W9,9,-,40,14408,-2.0438549572871394,1.0,0.5,none,0.1219,-0.021927478643569698,1.44e-01,"fractional part equal, shifted by +0.1"
+AMP wave 16K,W24,24,-,40,14423,1.4176432747910408,1.0,0.5,none,0.7088,1.7088216373955203,-1.00e+00,"fractional part equal, shifted by -1.0"
+AMP wave 16K,W29,29,-,40,14428,1.3204856056894791,1.0,0.5,none,0.6602,1.6602428028447396,-1.00e+00,"fractional part equal, shifted by -1.0"
+AMP wave 8K,D11,11,+,90,2194,0.6672413517466171,5.37026,0.63532,none,5.79411,5.794171775591661,-6.18e-05,within one unit of the last printed digit
+AMP wave 8K,G10,10,-,80,1521,-1.4082124899332453,1.3423,1.01153,none,1.0821,-0.08214917994217563,1.16e+00,"fractional part equal, shifted by +1.0"
+AMP wave 8K,G29,29,-,80,1540,-1.278137369190901,1.3423,1.01153,none,0.4494,0.04942570694232784,4.00e-01,"fractional part equal, shifted by +0.4"
+AMP wave 8K,H23,23,+,80,2158,0.8655143963027542,3.17,0.58,none,3.672,3.6719983498555973,1.65e-06,within one unit of the last printed digit
+AMP wave 8K,H29,29,+,80,2164,-0.5289884930767544,3.17,0.58,none,2.8632,2.8631866740154823,1.33e-05,within one unit of the last printed digit
+AMP wave 8K,J13,13,+,75,636,-0.037533188819171566,2.24,0.92,none,3.2054,2.2054694662863623,1.00e+00,"fractional part equal, shifted by +1.0"
+AMP wave 8K,J16,16,+,75,639,-1.1769233307149567,2.24,0.92,none,3.1572,1.15723053574224,2.00e+00,"fractional part equal, shifted by +2.0"
+AMP wave 8K,J18,18,+,75,641,-1.1730323272674057,2.24,0.92,none,3.1608,1.160810258913987,2.00e+00,"fractional part equal, shifted by +2.0"
+AMP wave 8K,J24,24,+,75,647,-0.0022267863138361404,2.24,0.92,none,4.2379,2.237951356591271,2.00e+00,"fractional part equal, shifted by +2.0"
+AMP wave 8K,K16,16,-,70,303,0.67697780568403,2.0,0.44,none,2.2979,2.2978702345009734,2.98e-05,within one unit of the last printed digit
+AMP wave 8K,L22,22,+,70,285,0.2397632570585807,2.0,0.44,none,2.1055,2.1054958331057754,4.17e-06,within one unit of the last printed digit
+AMP wave 8K,M6,6,-,65,1901,1.379845752144435,1.7,0.44,none,0.3071,2.3071321309435513,-2.00e+00,"fractional part equal, shifted by -2.0"
+AMP wave 8K,M8,8,-,65,1903,-0.4271270639839453,1.7,0.44,none,1.5121,1.512064091847064,3.59e-05,within one unit of the last printed digit
+AMP wave 8K,M15,15,-,65,1910,0.7424780410956341,1.7,0.44,none,1.0266,2.026690338082079,-1.00e+00,"fractional part equal, shifted by -1.0"
+AMP wave 8K,M20,20,-,65,1915,0.38482857075197846,1.7,0.44,none,0.8693,1.8693245711308704,-1.00e+00,"fractional part equal, shifted by -1.0"
+AMP wave 8K,O9,9,-,60,1784,-0.1550993753347637,1.69999,0.43998,none,1.63175,1.6317493768402105,6.23e-07,within one unit of the last printed digit
+AMP wave 8K,O19,19,-,60,1794,-0.16388025675672635,1.69999,0.43998,none,1.62789,1.6278859646321755,4.04e-06,within one unit of the last printed digit
+AMP wave 8K,O24,24,-,60,1799,0.36421132273480916,1.69999,0.43998,none,1.8603,1.8602356977768613,6.43e-05,within one unit of the last printed digit
+AMP wave 8K,O27,27,-,60,1802,1.237236647879757,1.69999,0.43998,none,2.2444,2.2443493803341354,5.06e-05,within one unit of the last printed digit
+AMP wave 8K,P13,13,+,60,1764,-0.26305250870365393,1.70001,0.43999,none,1.5843,1.5842695266954794,3.05e-05,within one unit of the last printed digit
+AMP wave 8K,P15,15,+,60,1766,0.9824340801928929,1.70001,0.43999,none,2.1323,2.132271170944071,2.88e-05,within one unit of the last printed digit
+AMP wave 8K,P18,18,+,60,1769,1.7812950215035788,1.70001,0.43999,none,2.4838,2.4837619965113595,3.80e-05,within one unit of the last printed digit
+AMP wave 8K,P28,28,+,60,1779,0.15329768482798398,1.70001,0.43999,none,1.7675,1.7674594483474646,4.06e-05,within one unit of the last printed digit
+AMP wave 8K,Q9,9,-,55,1496,2.37424855083501,1.0,0.23,none,0.546,1.5460771666920525,-1.00e+00,"fractional part equal, shifted by -1.0"
+AMP wave 8K,Q23,23,-,55,1510,1.6865444769815956,1.0,0.23,none,0.3879,1.387905229705767,-1.00e+00,"fractional part equal, shifted by -1.0"
+AMP wave 8K,Q28,28,-,55,1515,0.9679828911477857,1.0,0.23,none,1.22263,1.2226360649639907,-6.06e-06,within one unit of the last printed digit
+AMP wave 8K,R6,6,+,55,1157,0.2893811552948805,1.0,0.23,none,1.0666,1.0665576657178226,4.23e-05,within one unit of the last printed digit
+AMP wave 8K,R25,25,+,55,1176,-0.6300461935273477,1.0,0.23,none,0.8551,0.85508937548871,1.06e-05,within one unit of the last printed digit
+AMP wave 8K,R27,27,+,55,1178,2.6830255107717336,1.0,0.23,none,1.6171,1.6170958674774987,4.13e-06,within one unit of the last printed digit
+Latency wave 16K,E22,22,-,85,19677,-1.7498029719975783,1.6,0.4,none,1.913,0.9000788112009688,1.01e+00,other
+Latency wave 16K,E25,25,-,85,19680,-2.260737267631225,1.6,0.4,none,1.6957,0.69570509294751,1.00e+00,"fractional part equal, shifted by +1.0"
+Latency wave 16K,F12,12,+,85,19691,-1.5560673260828324,1.6,0.4,none,1.9775,0.9775730695668671,1.00e+00,"fractional part equal, shifted by +1.0"
+Latency wave 16K,F13,13,+,85,19692,1.2777780527942064,1.6,0.4,none,1.7534,2.1111112211176826,-3.58e-01,other
+Latency wave 16K,F29,29,+,85,19708,-1.4783714905794771,1.6,0.4,none,2.0086,1.008651403768209,1.00e+00,"fractional part equal, shifted by +1.0"
+Latency wave 16K,N28,28,+,65,20427,-0.8292024211124297,1.7,0.4,none,2.3683,1.368319031555028,1.00e+00,"fractional part equal, shifted by +1.0"
+Latency wave 8K,C11,11,-,90,15562,1.3172983697361147,1.83,0.8,none,1.8838,2.883838695788892,-1.00e+00,"fractional part equal, shifted by -1.0"
+Latency wave 8K,C14,14,-,90,15565,1.8591751504089553,1.83,0.8,none,1.3173,3.3173401203271644,-2.00e+00,"fractional part equal, shifted by -2.0"
+Latency wave 8K,D29,29,+,90,15604,-1.7640635686229897,1.83,0.8,none,3.4187,0.4187491451016081,3.00e+00,"fractional part equal, shifted by +3.0"
+Latency wave 8K,I18,18,-,75,17753,-1.135817858236495,2.1,0.2,none,2.8728,1.872836428352701,1.00e+00,"fractional part equal, shifted by +1.0"
+Latency wave 8K,I26,26,-,75,17761,-2.0206975491493386,2.1,0.2,none,2.6958,1.6958604901701324,1.00e+00,"fractional part equal, shifted by +1.0"
+Latency wave 8K,J26,26,+,75,17785,1.161879983872241,2.1,0.2,none,0.3323,2.332375996774448,-2.00e+00,"fractional part equal, shifted by -2.0"
+Latency wave 8K,J27,27,+,75,17786,-0.09513039499083964,2.1,0.2,none,1.0809,2.0809739210018323,-1.00e+00,"fractional part equal, shifted by -1.0"
+Latency wave 8K,J28,28,+,75,17787,1.0036889591247247,2.1,0.2,none,0.3007,2.300737791824945,-2.00e+00,"fractional part equal, shifted by -2.0"
+Latency wave 8K,M20,20,-,65,17899,-1.960790628936046,2.2,0.3,none,3.6117,1.6117628113191864,2.00e+00,"fractional part equal, shifted by +2.0"
+PCR结果,F3,3,group5,,1289,1.6119914927153394,4.5576,0.3706,none,4.9549,5.155004047200305,-2.00e-01,"fractional part equal, shifted by -0.2"
+PCR结果,F4,4,group5,,1290,-0.07544872418708644,4.5576,0.3706,none,4.3296,4.529638702816266,-2.00e-01,"fractional part equal, shifted by -0.2"
+PCR结果,F5,5,group5,,1291,-0.4732371433313621,4.5576,0.3706,none,4.0822,4.382218314681397,-3.00e-01,"fractional part equal, shifted by -0.3"

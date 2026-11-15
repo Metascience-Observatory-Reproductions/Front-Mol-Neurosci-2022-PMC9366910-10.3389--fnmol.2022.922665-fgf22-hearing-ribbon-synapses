@@ -1,0 +1,3007 @@
+file,sheet,cell,row_label,column_label,level,kind,value
+Table_1.XLSX,AMP wave 8K,C3,Mean,-,90,cached,2.4961375
+Table_1.XLSX,AMP wave 8K,D3,Mean,+,90,cached,5.35336291666667
+Table_1.XLSX,AMP wave 8K,E3,Mean,-,85,cached,2.08144166666667
+Table_1.XLSX,AMP wave 8K,F3,Mean,+,85,cached,4.025525
+Table_1.XLSX,AMP wave 8K,G3,Mean,-,80,cached,1.56165833333333
+Table_1.XLSX,AMP wave 8K,H3,Mean,+,80,cached,3.2698875
+Table_1.XLSX,AMP wave 8K,I3,Mean,-,75,cached,1.57726666666667
+Table_1.XLSX,AMP wave 8K,J3,Mean,+,75,cached,2.0384125
+Table_1.XLSX,AMP wave 8K,K3,Mean,-,70,cached,1.89732083333333
+Table_1.XLSX,AMP wave 8K,L3,Mean,+,70,cached,2.05202083333333
+Table_1.XLSX,AMP wave 8K,M3,Mean,-,65,cached,1.540175
+Table_1.XLSX,AMP wave 8K,N3,Mean,+,65,cached,1.77789166666667
+Table_1.XLSX,AMP wave 8K,O3,Mean,-,60,cached,1.5672475
+Table_1.XLSX,AMP wave 8K,P3,Mean,+,60,cached,1.84887083333333
+Table_1.XLSX,AMP wave 8K,Q3,Mean,-,55,cached,0.943772083333334
+Table_1.XLSX,AMP wave 8K,R3,Mean,+,55,cached,1.04932083333333
+Table_1.XLSX,AMP wave 8K,S3,Mean,-,50,cached,0.940045833333333
+Table_1.XLSX,AMP wave 8K,T3,Mean,+,50,cached,1.05007916666667
+Table_1.XLSX,AMP wave 8K,U3,Mean,-,45,cached,0.898041666666667
+Table_1.XLSX,AMP wave 8K,V3,Mean,+,45,cached,1.13829166666667
+Table_1.XLSX,AMP wave 8K,W3,Mean,-,40,cached,0.242166666666667
+Table_1.XLSX,AMP wave 8K,X3,Mean,+,40,cached,0.350041666666667
+Table_1.XLSX,AMP wave 8K,C4,SEM,-,90,cached,0.17989215185092
+Table_1.XLSX,AMP wave 8K,D4,SEM,+,90,cached,0.153755492838702
+Table_1.XLSX,AMP wave 8K,E4,SEM,-,85,cached,0.170833368460583
+Table_1.XLSX,AMP wave 8K,F4,SEM,+,85,cached,0.0924470260081611
+Table_1.XLSX,AMP wave 8K,G4,SEM,-,80,cached,0.251431811636431
+Table_1.XLSX,AMP wave 8K,H4,SEM,+,80,cached,0.119063414219169
+Table_1.XLSX,AMP wave 8K,I4,SEM,-,75,cached,0.11537419691599
+Table_1.XLSX,AMP wave 8K,J4,SEM,+,75,cached,0.212836285429389
+Table_1.XLSX,AMP wave 8K,K4,SEM,-,70,cached,0.0996555082538448
+Table_1.XLSX,AMP wave 8K,L4,SEM,+,70,cached,0.0835842521614574
+Table_1.XLSX,AMP wave 8K,M4,SEM,-,65,cached,0.101005888630532
+Table_1.XLSX,AMP wave 8K,N4,SEM,+,65,cached,0.0794162157438116
+Table_1.XLSX,AMP wave 8K,O4,SEM,-,60,cached,0.0988619526327062
+Table_1.XLSX,AMP wave 8K,P4,SEM,+,60,cached,0.0705551997588646
+Table_1.XLSX,AMP wave 8K,Q4,SEM,-,55,cached,0.0489600872679196
+Table_1.XLSX,AMP wave 8K,R4,SEM,+,55,cached,0.0530729795533043
+Table_1.XLSX,AMP wave 8K,S4,SEM,-,50,cached,0.041475996191951
+Table_1.XLSX,AMP wave 8K,T4,SEM,+,50,cached,0.033853300301066
+Table_1.XLSX,AMP wave 8K,U4,SEM,-,45,cached,0.103838424500653
+Table_1.XLSX,AMP wave 8K,V4,SEM,+,45,cached,0.099179304014531
+Table_1.XLSX,AMP wave 8K,W4,SEM,-,40,cached,0.0251457106339237
+Table_1.XLSX,AMP wave 8K,X4,SEM,+,40,cached,0.0588545086241188
+Table_1.XLSX,AMP wave 8K,C5,SD,-,90,cached,0.881287961532042
+Table_1.XLSX,AMP wave 8K,D5,SD,+,90,cached,0.753245005209941
+Table_1.XLSX,AMP wave 8K,E5,SD,-,85,cached,0.836909167538596
+Table_1.XLSX,AMP wave 8K,F5,SD,+,85,cached,0.452896083915598
+Table_1.XLSX,AMP wave 8K,G5,SD,-,80,cached,1.23175928722566
+Table_1.XLSX,AMP wave 8K,H5,SD,+,80,cached,0.583289223741197
+Table_1.XLSX,AMP wave 8K,I5,SD,-,75,cached,0.565215823855129
+Table_1.XLSX,AMP wave 8K,J5,SD,+,75,cached,1.04268059610272
+Table_1.XLSX,AMP wave 8K,K5,SD,-,70,cached,0.488210290559274
+Table_1.XLSX,AMP wave 8K,L5,SD,+,70,cached,0.409477536655387
+Table_1.XLSX,AMP wave 8K,M5,SD,-,65,cached,0.494825776322379
+Table_1.XLSX,AMP wave 8K,N5,SD,+,65,cached,0.389058411750243
+Table_1.XLSX,AMP wave 8K,O5,SD,-,60,cached,0.484322677850659
+Table_1.XLSX,AMP wave 8K,P5,SD,+,60,cached,0.345648476218716
+Table_1.XLSX,AMP wave 8K,Q5,SD,-,55,cached,0.239854463137076
+Table_1.XLSX,AMP wave 8K,R5,SD,+,55,cached,0.260003438069521
+Table_1.XLSX,AMP wave 8K,S5,SD,-,50,cached,0.203190054487797
+Table_1.XLSX,AMP wave 8K,T5,SD,+,50,cached,0.165846623693642
+Table_1.XLSX,AMP wave 8K,U5,SD,-,45,cached,0.508702311442229
+Table_1.XLSX,AMP wave 8K,V5,SD,+,45,cached,0.485877375759936
+Table_1.XLSX,AMP wave 8K,W5,SD,-,40,cached,0.12318832054558
+Table_1.XLSX,AMP wave 8K,X5,SD,+,40,cached,0.288327030382646
+Table_1.XLSX,AMP wave 8K,C6,sample1,-,90,sample,1.8642
+Table_1.XLSX,AMP wave 8K,D6,sample1,+,90,sample,4.9806
+Table_1.XLSX,AMP wave 8K,E6,sample1,-,85,sample,4.3846
+Table_1.XLSX,AMP wave 8K,F6,sample1,+,85,sample,3.7782
+Table_1.XLSX,AMP wave 8K,G6,sample1,-,80,sample,0.7005
+Table_1.XLSX,AMP wave 8K,H6,sample1,+,80,sample,2.4897
+Table_1.XLSX,AMP wave 8K,I6,sample1,-,75,sample,1.6146
+Table_1.XLSX,AMP wave 8K,J6,sample1,+,75,sample,1.314
+Table_1.XLSX,AMP wave 8K,K6,sample1,-,70,sample,2.3791
+Table_1.XLSX,AMP wave 8K,L6,sample1,+,70,sample,2.287
+Table_1.XLSX,AMP wave 8K,M6,sample1,-,65,sample,0.3071
+Table_1.XLSX,AMP wave 8K,N6,sample1,+,65,sample,2.1091
+Table_1.XLSX,AMP wave 8K,O6,sample1,-,60,sample,1.1839
+Table_1.XLSX,AMP wave 8K,P6,sample1,+,60,sample,1.6199
+Table_1.XLSX,AMP wave 8K,Q6,sample1,-,55,sample,0.9916
+Table_1.XLSX,AMP wave 8K,R6,sample1,+,55,sample,1.0666
+Table_1.XLSX,AMP wave 8K,S6,sample1,-,50,sample,0.8655
+Table_1.XLSX,AMP wave 8K,T6,sample1,+,50,sample,1.0948
+Table_1.XLSX,AMP wave 8K,U6,sample1,-,45,sample,1.337
+Table_1.XLSX,AMP wave 8K,V6,sample1,+,45,sample,1.263
+Table_1.XLSX,AMP wave 8K,W6,sample1,-,40,sample,0.373
+Table_1.XLSX,AMP wave 8K,X6,sample1,+,40,sample,0.211
+Table_1.XLSX,AMP wave 8K,C7,sample2,-,90,sample,4.1847
+Table_1.XLSX,AMP wave 8K,D7,sample2,+,90,sample,4.9516
+Table_1.XLSX,AMP wave 8K,E7,sample2,-,85,sample,3.0473
+Table_1.XLSX,AMP wave 8K,F7,sample2,+,85,sample,3.4979
+Table_1.XLSX,AMP wave 8K,G7,sample2,-,80,sample,1.9793
+Table_1.XLSX,AMP wave 8K,H7,sample2,+,80,sample,3.7544
+Table_1.XLSX,AMP wave 8K,I7,sample2,-,75,sample,1.6676
+Table_1.XLSX,AMP wave 8K,J7,sample2,+,75,sample,2.2993
+Table_1.XLSX,AMP wave 8K,K7,sample2,-,70,sample,2.0005
+Table_1.XLSX,AMP wave 8K,L7,sample2,+,70,sample,2.1439
+Table_1.XLSX,AMP wave 8K,M7,sample2,-,65,sample,1.7418
+Table_1.XLSX,AMP wave 8K,N7,sample2,+,65,sample,2.0968
+Table_1.XLSX,AMP wave 8K,O7,sample2,-,60,sample,1.0569
+Table_1.XLSX,AMP wave 8K,P7,sample2,+,60,sample,1.597
+Table_1.XLSX,AMP wave 8K,Q7,sample2,-,55,sample,0.7182
+Table_1.XLSX,AMP wave 8K,R7,sample2,+,55,sample,1.0909
+Table_1.XLSX,AMP wave 8K,S7,sample2,-,50,sample,0.8575
+Table_1.XLSX,AMP wave 8K,T7,sample2,+,50,sample,1.1259
+Table_1.XLSX,AMP wave 8K,U7,sample2,-,45,sample,0.679
+Table_1.XLSX,AMP wave 8K,V7,sample2,+,45,sample,1.378
+Table_1.XLSX,AMP wave 8K,W7,sample2,-,40,sample,0.032
+Table_1.XLSX,AMP wave 8K,X7,sample2,+,40,sample,0.421
+Table_1.XLSX,AMP wave 8K,C8,sample3,-,90,sample,3.0445
+Table_1.XLSX,AMP wave 8K,D8,sample3,+,90,sample,4.8408
+Table_1.XLSX,AMP wave 8K,E8,sample3,-,85,sample,2.7784
+Table_1.XLSX,AMP wave 8K,F8,sample3,+,85,sample,3.1963
+Table_1.XLSX,AMP wave 8K,G8,sample3,-,80,sample,1.2621
+Table_1.XLSX,AMP wave 8K,H8,sample3,+,80,sample,3.2358
+Table_1.XLSX,AMP wave 8K,I8,sample3,-,75,sample,1.0347
+Table_1.XLSX,AMP wave 8K,J8,sample3,+,75,sample,2.7922
+Table_1.XLSX,AMP wave 8K,K8,sample3,-,70,sample,1.9688
+Table_1.XLSX,AMP wave 8K,L8,sample3,+,70,sample,2.4763
+Table_1.XLSX,AMP wave 8K,M8,sample3,-,65,sample,1.5121
+Table_1.XLSX,AMP wave 8K,N8,sample3,+,65,sample,1.7608
+Table_1.XLSX,AMP wave 8K,O8,sample3,-,60,sample,1.1525
+Table_1.XLSX,AMP wave 8K,P8,sample3,+,60,sample,1.2394
+Table_1.XLSX,AMP wave 8K,Q8,sample3,-,55,sample,0.5624
+Table_1.XLSX,AMP wave 8K,R8,sample3,+,55,sample,0.7997
+Table_1.XLSX,AMP wave 8K,S8,sample3,-,50,sample,1.1231
+Table_1.XLSX,AMP wave 8K,T8,sample3,+,50,sample,1.034
+Table_1.XLSX,AMP wave 8K,U8,sample3,-,45,sample,0.561
+Table_1.XLSX,AMP wave 8K,V8,sample3,+,45,sample,1.193
+Table_1.XLSX,AMP wave 8K,W8,sample3,-,40,sample,0.41
+Table_1.XLSX,AMP wave 8K,X8,sample3,+,40,sample,0.203
+Table_1.XLSX,AMP wave 8K,C9,sample4,-,90,sample,2.066
+Table_1.XLSX,AMP wave 8K,D9,sample4,+,90,sample,5.6105
+Table_1.XLSX,AMP wave 8K,E9,sample4,-,85,sample,3.1724
+Table_1.XLSX,AMP wave 8K,F9,sample4,+,85,sample,3.8509
+Table_1.XLSX,AMP wave 8K,G9,sample4,-,80,sample,2.7351
+Table_1.XLSX,AMP wave 8K,H9,sample4,+,80,sample,3.5934
+Table_1.XLSX,AMP wave 8K,I9,sample4,-,75,sample,1.2211
+Table_1.XLSX,AMP wave 8K,J9,sample4,+,75,sample,0.9874
+Table_1.XLSX,AMP wave 8K,K9,sample4,-,70,sample,0.906
+Table_1.XLSX,AMP wave 8K,L9,sample4,+,70,sample,2.4426
+Table_1.XLSX,AMP wave 8K,M9,sample4,-,65,sample,1.9247
+Table_1.XLSX,AMP wave 8K,N9,sample4,+,65,sample,1.5335
+Table_1.XLSX,AMP wave 8K,O9,sample4,-,60,sample,1.63175
+Table_1.XLSX,AMP wave 8K,P9,sample4,+,60,sample,2.3966
+Table_1.XLSX,AMP wave 8K,Q9,sample4,-,55,sample,0.546
+Table_1.XLSX,AMP wave 8K,R9,sample4,+,55,sample,0.8855
+Table_1.XLSX,AMP wave 8K,S9,sample4,-,50,sample,1.111
+Table_1.XLSX,AMP wave 8K,T9,sample4,+,50,sample,0.9166
+Table_1.XLSX,AMP wave 8K,U9,sample4,-,45,sample,0.908
+Table_1.XLSX,AMP wave 8K,V9,sample4,+,45,sample,1.49
+Table_1.XLSX,AMP wave 8K,W9,sample4,-,40,sample,0.286
+Table_1.XLSX,AMP wave 8K,X9,sample4,+,40,sample,0.237
+Table_1.XLSX,AMP wave 8K,C10,sample5,-,90,sample,0.5765
+Table_1.XLSX,AMP wave 8K,D10,sample5,+,90,sample,4.6616
+Table_1.XLSX,AMP wave 8K,E10,sample5,-,85,sample,2.4618
+Table_1.XLSX,AMP wave 8K,F10,sample5,+,85,sample,3.992
+Table_1.XLSX,AMP wave 8K,G10,sample5,-,80,sample,1.0821
+Table_1.XLSX,AMP wave 8K,H10,sample5,+,80,sample,2.5995
+Table_1.XLSX,AMP wave 8K,I10,sample5,-,75,sample,1.4166
+Table_1.XLSX,AMP wave 8K,J10,sample5,+,75,sample,2.5597
+Table_1.XLSX,AMP wave 8K,K10,sample5,-,70,sample,2.2557
+Table_1.XLSX,AMP wave 8K,L10,sample5,+,70,sample,1.7136
+Table_1.XLSX,AMP wave 8K,M10,sample5,-,65,sample,1.4112
+Table_1.XLSX,AMP wave 8K,N10,sample5,+,65,sample,1.7629
+Table_1.XLSX,AMP wave 8K,O10,sample5,-,60,sample,0.9894
+Table_1.XLSX,AMP wave 8K,P10,sample5,+,60,sample,1.5902
+Table_1.XLSX,AMP wave 8K,Q10,sample5,-,55,sample,0.9463
+Table_1.XLSX,AMP wave 8K,R10,sample5,+,55,sample,0.9754
+Table_1.XLSX,AMP wave 8K,S10,sample5,-,50,sample,1.0249
+Table_1.XLSX,AMP wave 8K,T10,sample5,+,50,sample,1.014
+Table_1.XLSX,AMP wave 8K,U10,sample5,-,45,sample,0.173
+Table_1.XLSX,AMP wave 8K,V10,sample5,+,45,sample,2.166
+Table_1.XLSX,AMP wave 8K,W10,sample5,-,40,sample,0.229
+Table_1.XLSX,AMP wave 8K,X10,sample5,+,40,sample,0.215
+Table_1.XLSX,AMP wave 8K,C11,sample6,-,90,sample,0.3808
+Table_1.XLSX,AMP wave 8K,D11,sample6,+,90,sample,5.79411
+Table_1.XLSX,AMP wave 8K,E11,sample6,-,85,sample,1.1526
+Table_1.XLSX,AMP wave 8K,F11,sample6,+,85,sample,3.4845
+Table_1.XLSX,AMP wave 8K,G11,sample6,-,80,sample,1.4851
+Table_1.XLSX,AMP wave 8K,H11,sample6,+,80,sample,3.2001
+Table_1.XLSX,AMP wave 8K,I11,sample6,-,75,sample,1.126
+Table_1.XLSX,AMP wave 8K,J11,sample6,+,75,sample,2.0727
+Table_1.XLSX,AMP wave 8K,K11,sample6,-,70,sample,1.0353
+Table_1.XLSX,AMP wave 8K,L11,sample6,+,70,sample,2.1131
+Table_1.XLSX,AMP wave 8K,M11,sample6,-,65,sample,1.6449
+Table_1.XLSX,AMP wave 8K,N11,sample6,+,65,sample,2.4062
+Table_1.XLSX,AMP wave 8K,O11,sample6,-,60,sample,2.6882
+Table_1.XLSX,AMP wave 8K,P11,sample6,+,60,sample,2.2693
+Table_1.XLSX,AMP wave 8K,Q11,sample6,-,55,sample,1.0928
+Table_1.XLSX,AMP wave 8K,R11,sample6,+,55,sample,0.8417
+Table_1.XLSX,AMP wave 8K,S11,sample6,-,50,sample,0.9217
+Table_1.XLSX,AMP wave 8K,T11,sample6,+,50,sample,1.0498
+Table_1.XLSX,AMP wave 8K,U11,sample6,-,45,sample,2.044
+Table_1.XLSX,AMP wave 8K,V11,sample6,+,45,sample,0.861
+Table_1.XLSX,AMP wave 8K,W11,sample6,-,40,sample,0.17
+Table_1.XLSX,AMP wave 8K,X11,sample6,+,40,sample,0.261
+Table_1.XLSX,AMP wave 8K,C12,sample7,-,90,sample,2.6568
+Table_1.XLSX,AMP wave 8K,D12,sample7,+,90,sample,5.8755
+Table_1.XLSX,AMP wave 8K,E12,sample7,-,85,sample,1.7309
+Table_1.XLSX,AMP wave 8K,F12,sample7,+,85,sample,3.6175
+Table_1.XLSX,AMP wave 8K,G12,sample7,-,80,sample,2.6468
+Table_1.XLSX,AMP wave 8K,H12,sample7,+,80,sample,3.679
+Table_1.XLSX,AMP wave 8K,I12,sample7,-,75,sample,1.6359
+Table_1.XLSX,AMP wave 8K,J12,sample7,+,75,sample,1.3756
+Table_1.XLSX,AMP wave 8K,K12,sample7,-,70,sample,0.9795
+Table_1.XLSX,AMP wave 8K,L12,sample7,+,70,sample,1.5844
+Table_1.XLSX,AMP wave 8K,M12,sample7,-,65,sample,1.4665
+Table_1.XLSX,AMP wave 8K,N12,sample7,+,65,sample,2.2936
+Table_1.XLSX,AMP wave 8K,O12,sample7,-,60,sample,2.0252
+Table_1.XLSX,AMP wave 8K,P12,sample7,+,60,sample,1.8592
+Table_1.XLSX,AMP wave 8K,Q12,sample7,-,55,sample,1.2742
+Table_1.XLSX,AMP wave 8K,R12,sample7,+,55,sample,1.0763
+Table_1.XLSX,AMP wave 8K,S12,sample7,-,50,sample,0.787
+Table_1.XLSX,AMP wave 8K,T12,sample7,+,50,sample,0.6784
+Table_1.XLSX,AMP wave 8K,U12,sample7,-,45,sample,1.152
+Table_1.XLSX,AMP wave 8K,V12,sample7,+,45,sample,0.5
+Table_1.XLSX,AMP wave 8K,W12,sample7,-,40,sample,0.074
+Table_1.XLSX,AMP wave 8K,X12,sample7,+,40,sample,0.511
+Table_1.XLSX,AMP wave 8K,C13,sample8,-,90,sample,3.2565
+Table_1.XLSX,AMP wave 8K,D13,sample8,+,90,sample,6.0293
+Table_1.XLSX,AMP wave 8K,E13,sample8,-,85,sample,2.5645
+Table_1.XLSX,AMP wave 8K,F13,sample8,+,85,sample,3.4968
+Table_1.XLSX,AMP wave 8K,G13,sample8,-,80,sample,0.8416
+Table_1.XLSX,AMP wave 8K,H13,sample8,+,80,sample,3.7582
+Table_1.XLSX,AMP wave 8K,I13,sample8,-,75,sample,2.6526
+Table_1.XLSX,AMP wave 8K,J13,sample8,+,75,sample,3.2054
+Table_1.XLSX,AMP wave 8K,K13,sample8,-,70,sample,2.0351
+Table_1.XLSX,AMP wave 8K,L13,sample8,+,70,sample,1.4184
+Table_1.XLSX,AMP wave 8K,M13,sample8,-,65,sample,1.7464
+Table_1.XLSX,AMP wave 8K,N13,sample8,+,65,sample,1.5026
+Table_1.XLSX,AMP wave 8K,O13,sample8,-,60,sample,0.7902
+Table_1.XLSX,AMP wave 8K,P13,sample8,+,60,sample,1.5843
+Table_1.XLSX,AMP wave 8K,Q13,sample8,-,55,sample,0.6125
+Table_1.XLSX,AMP wave 8K,R13,sample8,+,55,sample,1.544
+Table_1.XLSX,AMP wave 8K,S13,sample8,-,50,sample,1.0012
+Table_1.XLSX,AMP wave 8K,T13,sample8,+,50,sample,1.0411
+Table_1.XLSX,AMP wave 8K,U13,sample8,-,45,sample,0.4
+Table_1.XLSX,AMP wave 8K,V13,sample8,+,45,sample,1.688
+Table_1.XLSX,AMP wave 8K,W13,sample8,-,40,sample,0.212
+Table_1.XLSX,AMP wave 8K,X13,sample8,+,40,sample,0.071
+Table_1.XLSX,AMP wave 8K,C14,sample9,-,90,sample,3.7676
+Table_1.XLSX,AMP wave 8K,D14,sample9,+,90,sample,5.3572
+Table_1.XLSX,AMP wave 8K,E14,sample9,-,85,sample,2.0997
+Table_1.XLSX,AMP wave 8K,F14,sample9,+,85,sample,3.6784
+Table_1.XLSX,AMP wave 8K,G14,sample9,-,80,sample,0.7102
+Table_1.XLSX,AMP wave 8K,H14,sample9,+,80,sample,3.121
+Table_1.XLSX,AMP wave 8K,I14,sample9,-,75,sample,1.2288
+Table_1.XLSX,AMP wave 8K,J14,sample9,+,75,sample,0.4953
+Table_1.XLSX,AMP wave 8K,K14,sample9,-,70,sample,1.5826
+Table_1.XLSX,AMP wave 8K,L14,sample9,+,70,sample,2.4069
+Table_1.XLSX,AMP wave 8K,M14,sample9,-,65,sample,2.1964
+Table_1.XLSX,AMP wave 8K,N14,sample9,+,65,sample,1.7741
+Table_1.XLSX,AMP wave 8K,O14,sample9,-,60,sample,1.192
+Table_1.XLSX,AMP wave 8K,P14,sample9,+,60,sample,2.1761
+Table_1.XLSX,AMP wave 8K,Q14,sample9,-,55,sample,1.095
+Table_1.XLSX,AMP wave 8K,R14,sample9,+,55,sample,0.889
+Table_1.XLSX,AMP wave 8K,S14,sample9,-,50,sample,1.262
+Table_1.XLSX,AMP wave 8K,T14,sample9,+,50,sample,1.2133
+Table_1.XLSX,AMP wave 8K,U14,sample9,-,45,sample,1.106
+Table_1.XLSX,AMP wave 8K,V14,sample9,+,45,sample,1.532
+Table_1.XLSX,AMP wave 8K,W14,sample9,-,40,sample,0.166
+Table_1.XLSX,AMP wave 8K,X14,sample9,+,40,sample,0.323
+Table_1.XLSX,AMP wave 8K,C15,sample10,-,90,sample,2.3597
+Table_1.XLSX,AMP wave 8K,D15,sample10,+,90,sample,5.7634
+Table_1.XLSX,AMP wave 8K,E15,sample10,-,85,sample,2.0737
+Table_1.XLSX,AMP wave 8K,F15,sample10,+,85,sample,4.2213
+Table_1.XLSX,AMP wave 8K,G15,sample10,-,80,sample,0.3979
+Table_1.XLSX,AMP wave 8K,H15,sample10,+,80,sample,2.0949
+Table_1.XLSX,AMP wave 8K,I15,sample10,-,75,sample,1.7937
+Table_1.XLSX,AMP wave 8K,J15,sample10,+,75,sample,0.2822
+Table_1.XLSX,AMP wave 8K,K15,sample10,-,70,sample,2.181
+Table_1.XLSX,AMP wave 8K,L15,sample10,+,70,sample,2
+Table_1.XLSX,AMP wave 8K,M15,sample10,-,65,sample,1.0266
+Table_1.XLSX,AMP wave 8K,N15,sample10,+,65,sample,1.2069
+Table_1.XLSX,AMP wave 8K,O15,sample10,-,60,sample,1.6528
+Table_1.XLSX,AMP wave 8K,P15,sample10,+,60,sample,2.1323
+Table_1.XLSX,AMP wave 8K,Q15,sample10,-,55,sample,1.1154
+Table_1.XLSX,AMP wave 8K,R15,sample10,+,55,sample,1.1489
+Table_1.XLSX,AMP wave 8K,S15,sample10,-,50,sample,1.0982
+Table_1.XLSX,AMP wave 8K,T15,sample10,+,50,sample,0.9746
+Table_1.XLSX,AMP wave 8K,U15,sample10,-,45,sample,0.246
+Table_1.XLSX,AMP wave 8K,V15,sample10,+,45,sample,0.961
+Table_1.XLSX,AMP wave 8K,W15,sample10,-,40,sample,0.5
+Table_1.XLSX,AMP wave 8K,X15,sample10,+,40,sample,0.245
+Table_1.XLSX,AMP wave 8K,C16,sample11,-,90,sample,2.8796
+Table_1.XLSX,AMP wave 8K,D16,sample11,+,90,sample,6.5157
+Table_1.XLSX,AMP wave 8K,E16,sample11,-,85,sample,1.8166
+Table_1.XLSX,AMP wave 8K,F16,sample11,+,85,sample,4.4521
+Table_1.XLSX,AMP wave 8K,G16,sample11,-,80,sample,1.0603
+Table_1.XLSX,AMP wave 8K,H16,sample11,+,80,sample,2.5338
+Table_1.XLSX,AMP wave 8K,I16,sample11,-,75,sample,0.9527
+Table_1.XLSX,AMP wave 8K,J16,sample11,+,75,sample,3.1572
+Table_1.XLSX,AMP wave 8K,K16,sample11,-,70,sample,2.2979
+Table_1.XLSX,AMP wave 8K,L16,sample11,+,70,sample,1.9758
+Table_1.XLSX,AMP wave 8K,M16,sample11,-,65,sample,2.2031
+Table_1.XLSX,AMP wave 8K,N16,sample11,+,65,sample,1.8763
+Table_1.XLSX,AMP wave 8K,O16,sample11,-,60,sample,0.9463
+Table_1.XLSX,AMP wave 8K,P16,sample11,+,60,sample,1.6509
+Table_1.XLSX,AMP wave 8K,Q16,sample11,-,55,sample,1.0191
+Table_1.XLSX,AMP wave 8K,R16,sample11,+,55,sample,0.762
+Table_1.XLSX,AMP wave 8K,S16,sample11,-,50,sample,1.0416
+Table_1.XLSX,AMP wave 8K,T16,sample11,+,50,sample,1.3616
+Table_1.XLSX,AMP wave 8K,U16,sample11,-,45,sample,1.36
+Table_1.XLSX,AMP wave 8K,V16,sample11,+,45,sample,0.713
+Table_1.XLSX,AMP wave 8K,W16,sample11,-,40,sample,0.224
+Table_1.XLSX,AMP wave 8K,X16,sample11,+,40,sample,0.386
+Table_1.XLSX,AMP wave 8K,C17,sample12,-,90,sample,2.0825
+Table_1.XLSX,AMP wave 8K,D17,sample12,+,90,sample,5.4039
+Table_1.XLSX,AMP wave 8K,E17,sample12,-,85,sample,1.0514
+Table_1.XLSX,AMP wave 8K,F17,sample12,+,85,sample,3.5388
+Table_1.XLSX,AMP wave 8K,G17,sample12,-,80,sample,1.1394
+Table_1.XLSX,AMP wave 8K,H17,sample12,+,80,sample,3.2968
+Table_1.XLSX,AMP wave 8K,I17,sample12,-,75,sample,2.1397
+Table_1.XLSX,AMP wave 8K,J17,sample12,+,75,sample,1.3287
+Table_1.XLSX,AMP wave 8K,K17,sample12,-,70,sample,2.3774
+Table_1.XLSX,AMP wave 8K,L17,sample12,+,70,sample,2.4008
+Table_1.XLSX,AMP wave 8K,M17,sample12,-,65,sample,1.2975
+Table_1.XLSX,AMP wave 8K,N17,sample12,+,65,sample,2.0251
+Table_1.XLSX,AMP wave 8K,O17,sample12,-,60,sample,1.4976
+Table_1.XLSX,AMP wave 8K,P17,sample12,+,60,sample,2.2702
+Table_1.XLSX,AMP wave 8K,Q17,sample12,-,55,sample,1.0362
+Table_1.XLSX,AMP wave 8K,R17,sample12,+,55,sample,1.308
+Table_1.XLSX,AMP wave 8K,S17,sample12,-,50,sample,1.1512
+Table_1.XLSX,AMP wave 8K,T17,sample12,+,50,sample,1.1289
+Table_1.XLSX,AMP wave 8K,U17,sample12,-,45,sample,0.94
+Table_1.XLSX,AMP wave 8K,V17,sample12,+,45,sample,1.176
+Table_1.XLSX,AMP wave 8K,W17,sample12,-,40,sample,0.177
+Table_1.XLSX,AMP wave 8K,X17,sample12,+,40,sample,0.148
+Table_1.XLSX,AMP wave 8K,C18,sample13,-,90,sample,1.8119
+Table_1.XLSX,AMP wave 8K,D18,sample13,+,90,sample,5.2572
+Table_1.XLSX,AMP wave 8K,E18,sample13,-,85,sample,0.2252
+Table_1.XLSX,AMP wave 8K,F18,sample13,+,85,sample,5.1113
+Table_1.XLSX,AMP wave 8K,G18,sample13,-,80,sample,1.4806
+Table_1.XLSX,AMP wave 8K,H18,sample13,+,80,sample,3.6306
+Table_1.XLSX,AMP wave 8K,I18,sample13,-,75,sample,0.9854
+Table_1.XLSX,AMP wave 8K,J18,sample13,+,75,sample,3.1608
+Table_1.XLSX,AMP wave 8K,K18,sample13,-,70,sample,1.6958
+Table_1.XLSX,AMP wave 8K,L18,sample13,+,70,sample,2.2616
+Table_1.XLSX,AMP wave 8K,M18,sample13,-,65,sample,1.7791
+Table_1.XLSX,AMP wave 8K,N18,sample13,+,65,sample,2.096
+Table_1.XLSX,AMP wave 8K,O18,sample13,-,60,sample,2.18
+Table_1.XLSX,AMP wave 8K,P18,sample13,+,60,sample,2.4838
+Table_1.XLSX,AMP wave 8K,Q18,sample13,-,55,sample,0.8785
+Table_1.XLSX,AMP wave 8K,R18,sample13,+,55,sample,0.777
+Table_1.XLSX,AMP wave 8K,S18,sample13,-,50,sample,1.1343
+Table_1.XLSX,AMP wave 8K,T18,sample13,+,50,sample,0.9033
+Table_1.XLSX,AMP wave 8K,U18,sample13,-,45,sample,1.063
+Table_1.XLSX,AMP wave 8K,V18,sample13,+,45,sample,0.418
+Table_1.XLSX,AMP wave 8K,W18,sample13,-,40,sample,0.198
+Table_1.XLSX,AMP wave 8K,X18,sample13,+,40,sample,0.233
+Table_1.XLSX,AMP wave 8K,C19,sample14,-,90,sample,2.7104
+Table_1.XLSX,AMP wave 8K,D19,sample14,+,90,sample,6.4963
+Table_1.XLSX,AMP wave 8K,E19,sample14,-,85,sample,1.598
+Table_1.XLSX,AMP wave 8K,F19,sample14,+,85,sample,4.0986
+Table_1.XLSX,AMP wave 8K,G19,sample14,-,80,sample,0.4487
+Table_1.XLSX,AMP wave 8K,H19,sample14,+,80,sample,3.4386
+Table_1.XLSX,AMP wave 8K,I19,sample14,-,75,sample,1.5743
+Table_1.XLSX,AMP wave 8K,J19,sample14,+,75,sample,0.6526
+Table_1.XLSX,AMP wave 8K,K19,sample14,-,70,sample,2.1977
+Table_1.XLSX,AMP wave 8K,L19,sample14,+,70,sample,2.154
+Table_1.XLSX,AMP wave 8K,M19,sample14,-,65,sample,1.2673
+Table_1.XLSX,AMP wave 8K,N19,sample14,+,65,sample,1.0262
+Table_1.XLSX,AMP wave 8K,O19,sample14,-,60,sample,1.62789
+Table_1.XLSX,AMP wave 8K,P19,sample14,+,60,sample,1.6711
+Table_1.XLSX,AMP wave 8K,Q19,sample14,-,55,sample,1.1663
+Table_1.XLSX,AMP wave 8K,R19,sample14,+,55,sample,1.048
+Table_1.XLSX,AMP wave 8K,S19,sample14,-,50,sample,0.6282
+Table_1.XLSX,AMP wave 8K,T19,sample14,+,50,sample,0.9645
+Table_1.XLSX,AMP wave 8K,U19,sample14,-,45,sample,1.239
+Table_1.XLSX,AMP wave 8K,V19,sample14,+,45,sample,1.076
+Table_1.XLSX,AMP wave 8K,W19,sample14,-,40,sample,0.12
+Table_1.XLSX,AMP wave 8K,X19,sample14,+,40,sample,0.228
+Table_1.XLSX,AMP wave 8K,C20,sample15,-,90,sample,1.8988
+Table_1.XLSX,AMP wave 8K,D20,sample15,+,90,sample,3.7763
+Table_1.XLSX,AMP wave 8K,E20,sample15,-,85,sample,2.1168
+Table_1.XLSX,AMP wave 8K,F20,sample15,+,85,sample,4.3721
+Table_1.XLSX,AMP wave 8K,G20,sample15,-,80,sample,1.4257
+Table_1.XLSX,AMP wave 8K,H20,sample15,+,80,sample,2.8146
+Table_1.XLSX,AMP wave 8K,I20,sample15,-,75,sample,1.1607
+Table_1.XLSX,AMP wave 8K,J20,sample15,+,75,sample,2.5051
+Table_1.XLSX,AMP wave 8K,K20,sample15,-,70,sample,2.0442
+Table_1.XLSX,AMP wave 8K,L20,sample15,+,70,sample,2.5501
+Table_1.XLSX,AMP wave 8K,M20,sample15,-,65,sample,0.8693
+Table_1.XLSX,AMP wave 8K,N20,sample15,+,65,sample,1.922
+Table_1.XLSX,AMP wave 8K,O20,sample15,-,60,sample,1.6704
+Table_1.XLSX,AMP wave 8K,P20,sample15,+,60,sample,1.5875
+Table_1.XLSX,AMP wave 8K,Q20,sample15,-,55,sample,0.8045
+Table_1.XLSX,AMP wave 8K,R20,sample15,+,55,sample,0.8577
+Table_1.XLSX,AMP wave 8K,S20,sample15,-,50,sample,1.0043
+Table_1.XLSX,AMP wave 8K,T20,sample15,+,50,sample,0.9367
+Table_1.XLSX,AMP wave 8K,U20,sample15,-,45,sample,1.509
+Table_1.XLSX,AMP wave 8K,V20,sample15,+,45,sample,0.689
+Table_1.XLSX,AMP wave 8K,W20,sample15,-,40,sample,0.469
+Table_1.XLSX,AMP wave 8K,X20,sample15,+,40,sample,1.022
+Table_1.XLSX,AMP wave 8K,C21,sample16,-,90,sample,2.807
+Table_1.XLSX,AMP wave 8K,D21,sample16,+,90,sample,5.0801
+Table_1.XLSX,AMP wave 8K,E21,sample16,-,85,sample,2.0034
+Table_1.XLSX,AMP wave 8K,F21,sample16,+,85,sample,3.9559
+Table_1.XLSX,AMP wave 8K,G21,sample16,-,80,sample,0.7314
+Table_1.XLSX,AMP wave 8K,H21,sample16,+,80,sample,4.4717
+Table_1.XLSX,AMP wave 8K,I21,sample16,-,75,sample,1.726
+Table_1.XLSX,AMP wave 8K,J21,sample16,+,75,sample,0.7733
+Table_1.XLSX,AMP wave 8K,K21,sample16,-,70,sample,2.3634
+Table_1.XLSX,AMP wave 8K,L21,sample16,+,70,sample,2.4091
+Table_1.XLSX,AMP wave 8K,M21,sample16,-,65,sample,1.8433
+Table_1.XLSX,AMP wave 8K,N21,sample16,+,65,sample,1.3197
+Table_1.XLSX,AMP wave 8K,O21,sample16,-,60,sample,1.2593
+Table_1.XLSX,AMP wave 8K,P21,sample16,+,60,sample,1.878
+Table_1.XLSX,AMP wave 8K,Q21,sample16,-,55,sample,0.8168
+Table_1.XLSX,AMP wave 8K,R21,sample16,+,55,sample,1.1177
+Table_1.XLSX,AMP wave 8K,S21,sample16,-,50,sample,0.902
+Table_1.XLSX,AMP wave 8K,T21,sample16,+,50,sample,1.0554
+Table_1.XLSX,AMP wave 8K,U21,sample16,-,45,sample,0.594
+Table_1.XLSX,AMP wave 8K,V21,sample16,+,45,sample,0.589
+Table_1.XLSX,AMP wave 8K,W21,sample16,-,40,sample,0.282
+Table_1.XLSX,AMP wave 8K,X21,sample16,+,40,sample,0.114
+Table_1.XLSX,AMP wave 8K,C22,sample17,-,90,sample,3.1187
+Table_1.XLSX,AMP wave 8K,D22,sample17,+,90,sample,6.9143
+Table_1.XLSX,AMP wave 8K,E22,sample17,-,85,sample,1.6667
+Table_1.XLSX,AMP wave 8K,F22,sample17,+,85,sample,4.3772
+Table_1.XLSX,AMP wave 8K,G22,sample17,-,80,sample,0.9693
+Table_1.XLSX,AMP wave 8K,H22,sample17,+,80,sample,3.2119
+Table_1.XLSX,AMP wave 8K,I22,sample17,-,75,sample,1.4756
+Table_1.XLSX,AMP wave 8K,J22,sample17,+,75,sample,2.3414
+Table_1.XLSX,AMP wave 8K,K22,sample17,-,70,sample,2.2359
+Table_1.XLSX,AMP wave 8K,L22,sample17,+,70,sample,2.1055
+Table_1.XLSX,AMP wave 8K,M22,sample17,-,65,sample,2.2703
+Table_1.XLSX,AMP wave 8K,N22,sample17,+,65,sample,1.5343
+Table_1.XLSX,AMP wave 8K,O22,sample17,-,60,sample,1.4555
+Table_1.XLSX,AMP wave 8K,P22,sample17,+,60,sample,1.8547
+Table_1.XLSX,AMP wave 8K,Q22,sample17,-,55,sample,1.1668
+Table_1.XLSX,AMP wave 8K,R22,sample17,+,55,sample,1.0026
+Table_1.XLSX,AMP wave 8K,S22,sample17,-,50,sample,0.5321
+Table_1.XLSX,AMP wave 8K,T22,sample17,+,50,sample,1.1735
+Table_1.XLSX,AMP wave 8K,U22,sample17,-,45,sample,0.233
+Table_1.XLSX,AMP wave 8K,V22,sample17,+,45,sample,1.572
+Table_1.XLSX,AMP wave 8K,W22,sample17,-,40,sample,0.209
+Table_1.XLSX,AMP wave 8K,X22,sample17,+,40,sample,1.03
+Table_1.XLSX,AMP wave 8K,C23,sample18,-,90,sample,2.7665
+Table_1.XLSX,AMP wave 8K,D23,sample18,+,90,sample,5.0707
+Table_1.XLSX,AMP wave 8K,E23,sample18,-,85,sample,0.9239
+Table_1.XLSX,AMP wave 8K,F23,sample18,+,85,sample,4.5234
+Table_1.XLSX,AMP wave 8K,G23,sample18,-,80,sample,0.4944
+Table_1.XLSX,AMP wave 8K,H23,sample18,+,80,sample,3.672
+Table_1.XLSX,AMP wave 8K,I23,sample18,-,75,sample,1.448
+Table_1.XLSX,AMP wave 8K,J23,sample18,+,75,sample,2.9641
+Table_1.XLSX,AMP wave 8K,K23,sample18,-,70,sample,2.395
+Table_1.XLSX,AMP wave 8K,L23,sample18,+,70,sample,1.6962
+Table_1.XLSX,AMP wave 8K,M23,sample18,-,65,sample,2.1836
+Table_1.XLSX,AMP wave 8K,N23,sample18,+,65,sample,2.0467
+Table_1.XLSX,AMP wave 8K,O23,sample18,-,60,sample,1.1053
+Table_1.XLSX,AMP wave 8K,P23,sample18,+,60,sample,2.0553
+Table_1.XLSX,AMP wave 8K,Q23,sample18,-,55,sample,0.3879
+Table_1.XLSX,AMP wave 8K,R23,sample18,+,55,sample,0.9898
+Table_1.XLSX,AMP wave 8K,S23,sample18,-,50,sample,0.6944
+Table_1.XLSX,AMP wave 8K,T23,sample18,+,50,sample,0.9328
+Table_1.XLSX,AMP wave 8K,U23,sample18,-,45,sample,0.982
+Table_1.XLSX,AMP wave 8K,V23,sample18,+,45,sample,1.056
+Table_1.XLSX,AMP wave 8K,W23,sample18,-,40,sample,0.346
+Table_1.XLSX,AMP wave 8K,X23,sample18,+,40,sample,0.19
+Table_1.XLSX,AMP wave 8K,C24,sample19,-,90,sample,2.8791
+Table_1.XLSX,AMP wave 8K,D24,sample19,+,90,sample,5.0142
+Table_1.XLSX,AMP wave 8K,E24,sample19,-,85,sample,2.1754
+Table_1.XLSX,AMP wave 8K,F24,sample19,+,85,sample,3.9147
+Table_1.XLSX,AMP wave 8K,G24,sample19,-,80,sample,1.0565
+Table_1.XLSX,AMP wave 8K,H24,sample19,+,80,sample,2.9288
+Table_1.XLSX,AMP wave 8K,I24,sample19,-,75,sample,2.9445
+Table_1.XLSX,AMP wave 8K,J24,sample19,+,75,sample,4.2379
+Table_1.XLSX,AMP wave 8K,K24,sample19,-,70,sample,1.9419
+Table_1.XLSX,AMP wave 8K,L24,sample19,+,70,sample,1.7133
+Table_1.XLSX,AMP wave 8K,M24,sample19,-,65,sample,1.9874
+Table_1.XLSX,AMP wave 8K,N24,sample19,+,65,sample,1.8312
+Table_1.XLSX,AMP wave 8K,O24,sample19,-,60,sample,1.8603
+Table_1.XLSX,AMP wave 8K,P24,sample19,+,60,sample,1.5875
+Table_1.XLSX,AMP wave 8K,Q24,sample19,-,55,sample,0.9111
+Table_1.XLSX,AMP wave 8K,R24,sample19,+,55,sample,1.6782
+Table_1.XLSX,AMP wave 8K,S24,sample19,-,50,sample,0.9264
+Table_1.XLSX,AMP wave 8K,T24,sample19,+,50,sample,1.1054
+Table_1.XLSX,AMP wave 8K,U24,sample19,-,45,sample,0.587
+Table_1.XLSX,AMP wave 8K,V24,sample19,+,45,sample,1.783
+Table_1.XLSX,AMP wave 8K,W24,sample19,-,40,sample,0.195
+Table_1.XLSX,AMP wave 8K,X24,sample19,+,40,sample,1.023
+Table_1.XLSX,AMP wave 8K,C25,sample20,-,90,sample,3.5552
+Table_1.XLSX,AMP wave 8K,D25,sample20,+,90,sample,4.591
+Table_1.XLSX,AMP wave 8K,E25,sample20,-,85,sample,2.1787
+Table_1.XLSX,AMP wave 8K,F25,sample20,+,85,sample,4.0889
+Table_1.XLSX,AMP wave 8K,G25,sample20,-,80,sample,4.9533
+Table_1.XLSX,AMP wave 8K,H25,sample20,+,80,sample,2.5233
+Table_1.XLSX,AMP wave 8K,I25,sample20,-,75,sample,1.1549
+Table_1.XLSX,AMP wave 8K,J25,sample20,+,75,sample,2.3256
+Table_1.XLSX,AMP wave 8K,K25,sample20,-,70,sample,1.9352
+Table_1.XLSX,AMP wave 8K,L25,sample20,+,70,sample,2.5245
+Table_1.XLSX,AMP wave 8K,M25,sample20,-,65,sample,1.4777
+Table_1.XLSX,AMP wave 8K,N25,sample20,+,65,sample,1.6279
+Table_1.XLSX,AMP wave 8K,O25,sample20,-,60,sample,1.501
+Table_1.XLSX,AMP wave 8K,P25,sample20,+,60,sample,2.0146
+Table_1.XLSX,AMP wave 8K,Q25,sample20,-,55,sample,0.8838
+Table_1.XLSX,AMP wave 8K,R25,sample20,+,55,sample,0.8551
+Table_1.XLSX,AMP wave 8K,S25,sample20,-,50,sample,1.1898
+Table_1.XLSX,AMP wave 8K,T25,sample20,+,50,sample,1.4037
+Table_1.XLSX,AMP wave 8K,U25,sample20,-,45,sample,1.273
+Table_1.XLSX,AMP wave 8K,V25,sample20,+,45,sample,0.442
+Table_1.XLSX,AMP wave 8K,W25,sample20,-,40,sample,0.187
+Table_1.XLSX,AMP wave 8K,X25,sample20,+,40,sample,0.291
+Table_1.XLSX,AMP wave 8K,C26,sample21,-,90,sample,2.059
+Table_1.XLSX,AMP wave 8K,D26,sample21,+,90,sample,5.874
+Table_1.XLSX,AMP wave 8K,E26,sample21,-,85,sample,2.0727
+Table_1.XLSX,AMP wave 8K,F26,sample21,+,85,sample,4.6273
+Table_1.XLSX,AMP wave 8K,G26,sample21,-,80,sample,4.7891
+Table_1.XLSX,AMP wave 8K,H26,sample21,+,80,sample,3.5674
+Table_1.XLSX,AMP wave 8K,I26,sample21,-,75,sample,1.4465
+Table_1.XLSX,AMP wave 8K,J26,sample21,+,75,sample,1.892
+Table_1.XLSX,AMP wave 8K,K26,sample21,-,70,sample,2.4434
+Table_1.XLSX,AMP wave 8K,L26,sample21,+,70,sample,1.2907
+Table_1.XLSX,AMP wave 8K,M26,sample21,-,65,sample,1.4905
+Table_1.XLSX,AMP wave 8K,N26,sample21,+,65,sample,1.9669
+Table_1.XLSX,AMP wave 8K,O26,sample21,-,60,sample,2.0446
+Table_1.XLSX,AMP wave 8K,P26,sample21,+,60,sample,2.1613
+Table_1.XLSX,AMP wave 8K,Q26,sample21,-,55,sample,1.0938
+Table_1.XLSX,AMP wave 8K,R26,sample21,+,55,sample,0.9892
+Table_1.XLSX,AMP wave 8K,S26,sample21,-,50,sample,0.9472
+Table_1.XLSX,AMP wave 8K,T26,sample21,+,50,sample,1.2142
+Table_1.XLSX,AMP wave 8K,U26,sample21,-,45,sample,0.019
+Table_1.XLSX,AMP wave 8K,V26,sample21,+,45,sample,1.172
+Table_1.XLSX,AMP wave 8K,W26,sample21,-,40,sample,0.127
+Table_1.XLSX,AMP wave 8K,X26,sample21,+,40,sample,0.069
+Table_1.XLSX,AMP wave 8K,C27,sample22,-,90,sample,2.8879
+Table_1.XLSX,AMP wave 8K,D27,sample22,+,90,sample,4.0297
+Table_1.XLSX,AMP wave 8K,E27,sample22,-,85,sample,2.2959
+Table_1.XLSX,AMP wave 8K,F27,sample22,+,85,sample,4.3652
+Table_1.XLSX,AMP wave 8K,G27,sample22,-,80,sample,2.5024
+Table_1.XLSX,AMP wave 8K,H27,sample22,+,80,sample,3.7718
+Table_1.XLSX,AMP wave 8K,I27,sample22,-,75,sample,2.8115
+Table_1.XLSX,AMP wave 8K,J27,sample22,+,75,sample,0.8759
+Table_1.XLSX,AMP wave 8K,K27,sample22,-,70,sample,1.0655
+Table_1.XLSX,AMP wave 8K,L27,sample22,+,70,sample,1.9892
+Table_1.XLSX,AMP wave 8K,M27,sample22,-,65,sample,0.7973
+Table_1.XLSX,AMP wave 8K,N27,sample22,+,65,sample,2.4191
+Table_1.XLSX,AMP wave 8K,O27,sample22,-,60,sample,2.2444
+Table_1.XLSX,AMP wave 8K,P27,sample22,+,60,sample,1.7781
+Table_1.XLSX,AMP wave 8K,Q27,sample22,-,55,sample,1.2466
+Table_1.XLSX,AMP wave 8K,R27,sample22,+,55,sample,1.6171
+Table_1.XLSX,AMP wave 8K,S27,sample22,-,50,sample,1.0603
+Table_1.XLSX,AMP wave 8K,T27,sample22,+,50,sample,1.1898
+Table_1.XLSX,AMP wave 8K,U27,sample22,-,45,sample,1.512
+Table_1.XLSX,AMP wave 8K,V27,sample22,+,45,sample,0.464
+Table_1.XLSX,AMP wave 8K,W27,sample22,-,40,sample,0.119
+Table_1.XLSX,AMP wave 8K,X27,sample22,+,40,sample,0.056
+Table_1.XLSX,AMP wave 8K,C28,sample23,-,90,sample,1.8969
+Table_1.XLSX,AMP wave 8K,D28,sample23,+,90,sample,4.8623
+Table_1.XLSX,AMP wave 8K,E28,sample23,-,85,sample,1.7249
+Table_1.XLSX,AMP wave 8K,F28,sample23,+,85,sample,4.4274
+Table_1.XLSX,AMP wave 8K,G28,sample23,-,80,sample,2.1386
+Table_1.XLSX,AMP wave 8K,H28,sample23,+,80,sample,4.2268
+Table_1.XLSX,AMP wave 8K,I28,sample23,-,75,sample,0.8966
+Table_1.XLSX,AMP wave 8K,J28,sample23,+,75,sample,2.1996
+Table_1.XLSX,AMP wave 8K,K28,sample23,-,70,sample,1.7779
+Table_1.XLSX,AMP wave 8K,L28,sample23,+,70,sample,1.1425
+Table_1.XLSX,AMP wave 8K,M28,sample23,-,65,sample,1.5027
+Table_1.XLSX,AMP wave 8K,N28,sample23,+,65,sample,1.4256
+Table_1.XLSX,AMP wave 8K,O28,sample23,-,60,sample,2.1739
+Table_1.XLSX,AMP wave 8K,P28,sample23,+,60,sample,1.7675
+Table_1.XLSX,AMP wave 8K,Q28,sample23,-,55,sample,1.22263
+Table_1.XLSX,AMP wave 8K,R28,sample23,+,55,sample,0.7362
+Table_1.XLSX,AMP wave 8K,S28,sample23,-,50,sample,0.7934
+Table_1.XLSX,AMP wave 8K,T28,sample23,+,50,sample,0.8125
+Table_1.XLSX,AMP wave 8K,U28,sample23,-,45,sample,1.208
+Table_1.XLSX,AMP wave 8K,V28,sample23,+,45,sample,1.38
+Table_1.XLSX,AMP wave 8K,W28,sample23,-,40,sample,0.408
+Table_1.XLSX,AMP wave 8K,X28,sample23,+,40,sample,0.432
+Table_1.XLSX,AMP wave 8K,C29,sample24,-,90,sample,2.3965
+Table_1.XLSX,AMP wave 8K,D29,sample24,+,90,sample,5.7304
+Table_1.XLSX,AMP wave 8K,E29,sample24,-,85,sample,2.6391
+Table_1.XLSX,AMP wave 8K,F29,sample24,+,85,sample,3.9459
+Table_1.XLSX,AMP wave 8K,G29,sample24,-,80,sample,0.4494
+Table_1.XLSX,AMP wave 8K,H29,sample24,+,80,sample,2.8632
+Table_1.XLSX,AMP wave 8K,I29,sample24,-,75,sample,1.7464
+Table_1.XLSX,AMP wave 8K,J29,sample24,+,75,sample,3.1239
+Table_1.XLSX,AMP wave 8K,K29,sample24,-,70,sample,1.4409
+Table_1.XLSX,AMP wave 8K,L29,sample24,+,70,sample,2.449
+Table_1.XLSX,AMP wave 8K,M29,sample24,-,65,sample,1.0174
+Table_1.XLSX,AMP wave 8K,N29,sample24,+,65,sample,1.1059
+Table_1.XLSX,AMP wave 8K,O29,sample24,-,60,sample,1.6846
+Table_1.XLSX,AMP wave 8K,P29,sample24,+,60,sample,1.1481
+Table_1.XLSX,AMP wave 8K,Q29,sample24,-,55,sample,1.0621
+Table_1.XLSX,AMP wave 8K,R29,sample24,+,55,sample,1.1271
+Table_1.XLSX,AMP wave 8K,S29,sample24,-,50,sample,0.5038
+Table_1.XLSX,AMP wave 8K,T29,sample24,+,50,sample,0.8771
+Table_1.XLSX,AMP wave 8K,U29,sample24,-,45,sample,0.428
+Table_1.XLSX,AMP wave 8K,V29,sample24,+,45,sample,1.757
+Table_1.XLSX,AMP wave 8K,W29,sample24,-,40,sample,0.299
+Table_1.XLSX,AMP wave 8K,X29,sample24,+,40,sample,0.481
+Table_1.XLSX,AMP wave 8K,C30,P-value,-,90,cached,8.87468143167839e-12
+Table_1.XLSX,AMP wave 8K,E30,P-value,-,85,cached,1.44318939536735e-08
+Table_1.XLSX,AMP wave 8K,G30,P-value,-,80,cached,1.36188551643939e-06
+Table_1.XLSX,AMP wave 8K,I30,P-value,-,75,cached,0.065473941771977
+Table_1.XLSX,AMP wave 8K,K30,P-value,-,70,cached,0.266326881483231
+Table_1.XLSX,AMP wave 8K,M30,P-value,-,65,cached,0.0837407390131898
+Table_1.XLSX,AMP wave 8K,O30,P-value,-,60,cached,0.00817355161625238
+Table_1.XLSX,AMP wave 8K,Q30,P-value,-,55,cached,0.144033391579594
+Table_1.XLSX,AMP wave 8K,S30,P-value,-,50,cached,0.0164814296383996
+Table_1.XLSX,AMP wave 8K,U30,P-value,-,45,cached,0.193132268627557
+Table_1.XLSX,AMP wave 8K,W30,P-value,-,40,cached,0.0908645607999938
+Table_1.XLSX,AMP wave 16K,C3,Mean,-,90,cached,3.71040416666667
+Table_1.XLSX,AMP wave 16K,D3,Mean,+,90,cached,8.48166666666666
+Table_1.XLSX,AMP wave 16K,E3,Mean,-,85,cached,2.5909875
+Table_1.XLSX,AMP wave 16K,F3,Mean,+,85,cached,6.92279916666667
+Table_1.XLSX,AMP wave 16K,G3,Mean,-,80,cached,2.460825
+Table_1.XLSX,AMP wave 16K,H3,Mean,+,80,cached,5.1021125
+Table_1.XLSX,AMP wave 16K,I3,Mean,-,75,cached,1.8123875
+Table_1.XLSX,AMP wave 16K,J3,Mean,+,75,cached,2.45996666666667
+Table_1.XLSX,AMP wave 16K,K3,Mean,-,70,cached,1.30899583333333
+Table_1.XLSX,AMP wave 16K,L3,Mean,+,70,cached,4.05391666666667
+Table_1.XLSX,AMP wave 16K,M3,Mean,-,65,cached,1.89956666666667
+Table_1.XLSX,AMP wave 16K,N3,Mean,+,65,cached,2.18997083333333
+Table_1.XLSX,AMP wave 16K,O3,Mean,-,60,cached,1.49002916666667
+Table_1.XLSX,AMP wave 16K,P3,Mean,+,60,cached,1.83682916666667
+Table_1.XLSX,AMP wave 16K,Q3,Mean,-,55,cached,1.4334125
+Table_1.XLSX,AMP wave 16K,R3,Mean,+,55,cached,1.756125
+Table_1.XLSX,AMP wave 16K,S3,Mean,-,50,cached,1.27465416666667
+Table_1.XLSX,AMP wave 16K,T3,Mean,+,50,cached,1.6834125
+Table_1.XLSX,AMP wave 16K,U3,Mean,-,45,cached,1.19157083333333
+Table_1.XLSX,AMP wave 16K,V3,Mean,+,45,cached,1.5411
+Table_1.XLSX,AMP wave 16K,W3,Mean,-,40,cached,0.865841666666667
+Table_1.XLSX,AMP wave 16K,X3,Mean,+,40,cached,1.03230416666667
+Table_1.XLSX,AMP wave 16K,C4,SEM,-,90,cached,0.120345840182555
+Table_1.XLSX,AMP wave 16K,D4,SEM,+,90,cached,0.433715962564874
+Table_1.XLSX,AMP wave 16K,E4,SEM,-,85,cached,0.223319749179604
+Table_1.XLSX,AMP wave 16K,F4,SEM,+,85,cached,0.289130094823383
+Table_1.XLSX,AMP wave 16K,G4,SEM,-,80,cached,0.247070219383396
+Table_1.XLSX,AMP wave 16K,H4,SEM,+,80,cached,0.180466069747648
+Table_1.XLSX,AMP wave 16K,I4,SEM,-,75,cached,0.161510631107051
+Table_1.XLSX,AMP wave 16K,J4,SEM,+,75,cached,0.26210926914825
+Table_1.XLSX,AMP wave 16K,K4,SEM,-,70,cached,0.0731084747162196
+Table_1.XLSX,AMP wave 16K,L4,SEM,+,70,cached,0.0446643515515104
+Table_1.XLSX,AMP wave 16K,M4,SEM,-,65,cached,0.196502928645309
+Table_1.XLSX,AMP wave 16K,N4,SEM,+,65,cached,0.138551477311457
+Table_1.XLSX,AMP wave 16K,O4,SEM,-,60,cached,0.193886538563671
+Table_1.XLSX,AMP wave 16K,P4,SEM,+,60,cached,0.161804848290787
+Table_1.XLSX,AMP wave 16K,Q4,SEM,-,55,cached,0.118864292567425
+Table_1.XLSX,AMP wave 16K,R4,SEM,+,55,cached,0.163632195289145
+Table_1.XLSX,AMP wave 16K,S4,SEM,-,50,cached,0.142812453657008
+Table_1.XLSX,AMP wave 16K,T4,SEM,+,50,cached,0.14289009322975
+Table_1.XLSX,AMP wave 16K,U4,SEM,-,45,cached,0.114390367499984
+Table_1.XLSX,AMP wave 16K,V4,SEM,+,45,cached,0.153951500809343
+Table_1.XLSX,AMP wave 16K,W4,SEM,-,40,cached,0.099337423242205
+Table_1.XLSX,AMP wave 16K,X4,SEM,+,40,cached,0.112151718130753
+Table_1.XLSX,AMP wave 16K,C5,SD,-,90,cached,0.589571802227589
+Table_1.XLSX,AMP wave 16K,D5,SD,+,90,cached,2.12476560316799
+Table_1.XLSX,AMP wave 16K,E5,SD,-,85,cached,1.09403886995271
+Table_1.XLSX,AMP wave 16K,F5,SD,+,85,cached,1.4164424031996
+Table_1.XLSX,AMP wave 16K,G5,SD,-,80,cached,1.21039193625364
+Table_1.XLSX,AMP wave 16K,H5,SD,+,80,cached,0.884099573534519
+Table_1.XLSX,AMP wave 16K,I5,SD,-,75,cached,0.791237268494317
+Table_1.XLSX,AMP wave 16K,J5,SD,+,75,cached,1.28406793253407
+Table_1.XLSX,AMP wave 16K,K5,SD,-,70,cached,0.358156917855806
+Table_1.XLSX,AMP wave 16K,L5,SD,+,70,cached,0.218809741986973
+Table_1.XLSX,AMP wave 16K,M5,SD,-,65,cached,0.962663816287079
+Table_1.XLSX,AMP wave 16K,N5,SD,+,65,cached,0.678760845043741
+Table_1.XLSX,AMP wave 16K,O5,SD,-,60,cached,0.949846174950892
+Table_1.XLSX,AMP wave 16K,P5,SD,+,60,cached,0.792678632441742
+Table_1.XLSX,AMP wave 16K,Q5,SD,-,55,cached,0.582313730854171
+Table_1.XLSX,AMP wave 16K,R5,SD,+,55,cached,0.80163076789971
+Table_1.XLSX,AMP wave 16K,S5,SD,-,50,cached,0.699635280749078
+Table_1.XLSX,AMP wave 16K,T5,SD,+,50,cached,0.700015635423207
+Table_1.XLSX,AMP wave 16K,U5,SD,-,45,cached,0.560396063728818
+Table_1.XLSX,AMP wave 16K,V5,SD,+,45,cached,0.754205244237127
+Table_1.XLSX,AMP wave 16K,W5,SD,-,40,cached,0.486651998612584
+Table_1.XLSX,AMP wave 16K,X5,SD,+,40,cached,0.549428966393581
+Table_1.XLSX,AMP wave 16K,C6,sample1,-,90,sample,2.6122
+Table_1.XLSX,AMP wave 16K,D6,sample1,+,90,sample,9.1846
+Table_1.XLSX,AMP wave 16K,E6,sample1,-,85,sample,2.9335
+Table_1.XLSX,AMP wave 16K,F6,sample1,+,85,sample,6.42
+Table_1.XLSX,AMP wave 16K,G6,sample1,-,80,sample,2.0788
+Table_1.XLSX,AMP wave 16K,H6,sample1,+,80,sample,4.1835
+Table_1.XLSX,AMP wave 16K,I6,sample1,-,75,sample,2.6695
+Table_1.XLSX,AMP wave 16K,J6,sample1,+,75,sample,4.2164
+Table_1.XLSX,AMP wave 16K,K6,sample1,-,70,sample,1.5545
+Table_1.XLSX,AMP wave 16K,L6,sample1,+,70,sample,3.9428
+Table_1.XLSX,AMP wave 16K,M6,sample1,-,65,sample,1.2988
+Table_1.XLSX,AMP wave 16K,N6,sample1,+,65,sample,2.5488
+Table_1.XLSX,AMP wave 16K,O6,sample1,-,60,sample,1.4735
+Table_1.XLSX,AMP wave 16K,P6,sample1,+,60,sample,2.002
+Table_1.XLSX,AMP wave 16K,Q6,sample1,-,55,sample,1.3092
+Table_1.XLSX,AMP wave 16K,R6,sample1,+,55,sample,2.0162
+Table_1.XLSX,AMP wave 16K,S6,sample1,-,50,sample,2.0122
+Table_1.XLSX,AMP wave 16K,T6,sample1,+,50,sample,1.3092
+Table_1.XLSX,AMP wave 16K,U6,sample1,-,45,sample,1.1289
+Table_1.XLSX,AMP wave 16K,V6,sample1,+,45,sample,0.0312
+Table_1.XLSX,AMP wave 16K,W6,sample1,-,40,sample,0.7207
+Table_1.XLSX,AMP wave 16K,X6,sample1,+,40,sample,1.835
+Table_1.XLSX,AMP wave 16K,C7,sample2,-,90,sample,3.6915
+Table_1.XLSX,AMP wave 16K,D7,sample2,+,90,sample,7.5821
+Table_1.XLSX,AMP wave 16K,E7,sample2,-,85,sample,3.7265
+Table_1.XLSX,AMP wave 16K,F7,sample2,+,85,sample,6.5621
+Table_1.XLSX,AMP wave 16K,G7,sample2,-,80,sample,3.8564
+Table_1.XLSX,AMP wave 16K,H7,sample2,+,80,sample,5.0661
+Table_1.XLSX,AMP wave 16K,I7,sample2,-,75,sample,2.3815
+Table_1.XLSX,AMP wave 16K,J7,sample2,+,75,sample,4.9795
+Table_1.XLSX,AMP wave 16K,K7,sample2,-,70,sample,1.6827
+Table_1.XLSX,AMP wave 16K,L7,sample2,+,70,sample,4.3745
+Table_1.XLSX,AMP wave 16K,M7,sample2,-,65,sample,1.7955
+Table_1.XLSX,AMP wave 16K,N7,sample2,+,65,sample,2.3029
+Table_1.XLSX,AMP wave 16K,O7,sample2,-,60,sample,0.862
+Table_1.XLSX,AMP wave 16K,P7,sample2,+,60,sample,1.1537
+Table_1.XLSX,AMP wave 16K,Q7,sample2,-,55,sample,0.547
+Table_1.XLSX,AMP wave 16K,R7,sample2,+,55,sample,0.638
+Table_1.XLSX,AMP wave 16K,S7,sample2,-,50,sample,1.8499
+Table_1.XLSX,AMP wave 16K,T7,sample2,+,50,sample,0.547
+Table_1.XLSX,AMP wave 16K,U7,sample2,-,45,sample,0.9898
+Table_1.XLSX,AMP wave 16K,V7,sample2,+,45,sample,1.6463
+Table_1.XLSX,AMP wave 16K,W7,sample2,-,40,sample,0.7804
+Table_1.XLSX,AMP wave 16K,X7,sample2,+,40,sample,0.7414
+Table_1.XLSX,AMP wave 16K,C8,sample3,-,90,sample,4.3073
+Table_1.XLSX,AMP wave 16K,D8,sample3,+,90,sample,11.5706
+Table_1.XLSX,AMP wave 16K,E8,sample3,-,85,sample,3.6011
+Table_1.XLSX,AMP wave 16K,F8,sample3,+,85,sample,3.09688
+Table_1.XLSX,AMP wave 16K,G8,sample3,-,80,sample,1.9591
+Table_1.XLSX,AMP wave 16K,H8,sample3,+,80,sample,6.1414
+Table_1.XLSX,AMP wave 16K,I8,sample3,-,75,sample,1.5247
+Table_1.XLSX,AMP wave 16K,J8,sample3,+,75,sample,1.5551
+Table_1.XLSX,AMP wave 16K,K8,sample3,-,70,sample,1.5823
+Table_1.XLSX,AMP wave 16K,L8,sample3,+,70,sample,3.8171
+Table_1.XLSX,AMP wave 16K,M8,sample3,-,65,sample,1.103
+Table_1.XLSX,AMP wave 16K,N8,sample3,+,65,sample,2.293
+Table_1.XLSX,AMP wave 16K,O8,sample3,-,60,sample,1.838
+Table_1.XLSX,AMP wave 16K,P8,sample3,+,60,sample,1.9764
+Table_1.XLSX,AMP wave 16K,Q8,sample3,-,55,sample,1.088
+Table_1.XLSX,AMP wave 16K,R8,sample3,+,55,sample,0.5719
+Table_1.XLSX,AMP wave 16K,S8,sample3,-,50,sample,0.7073
+Table_1.XLSX,AMP wave 16K,T8,sample3,+,50,sample,1.088
+Table_1.XLSX,AMP wave 16K,U8,sample3,-,45,sample,0.5165
+Table_1.XLSX,AMP wave 16K,V8,sample3,+,45,sample,2.8049
+Table_1.XLSX,AMP wave 16K,W8,sample3,-,40,sample,0.9422
+Table_1.XLSX,AMP wave 16K,X8,sample3,+,40,sample,2.0152
+Table_1.XLSX,AMP wave 16K,C9,sample4,-,90,sample,2.8406
+Table_1.XLSX,AMP wave 16K,D9,sample4,+,90,sample,7.2777
+Table_1.XLSX,AMP wave 16K,E9,sample4,-,85,sample,1.0457
+Table_1.XLSX,AMP wave 16K,F9,sample4,+,85,sample,6.4448
+Table_1.XLSX,AMP wave 16K,G9,sample4,-,80,sample,1.9385
+Table_1.XLSX,AMP wave 16K,H9,sample4,+,80,sample,4.3453
+Table_1.XLSX,AMP wave 16K,I9,sample4,-,75,sample,1.7515
+Table_1.XLSX,AMP wave 16K,J9,sample4,+,75,sample,0.2911
+Table_1.XLSX,AMP wave 16K,K9,sample4,-,70,sample,1.093
+Table_1.XLSX,AMP wave 16K,L9,sample4,+,70,sample,4.1274
+Table_1.XLSX,AMP wave 16K,M9,sample4,-,65,sample,0.9217
+Table_1.XLSX,AMP wave 16K,N9,sample4,+,65,sample,3.7164
+Table_1.XLSX,AMP wave 16K,O9,sample4,-,60,sample,1.0025
+Table_1.XLSX,AMP wave 16K,P9,sample4,+,60,sample,2.4455
+Table_1.XLSX,AMP wave 16K,Q9,sample4,-,55,sample,1.0973
+Table_1.XLSX,AMP wave 16K,R9,sample4,+,55,sample,2.9137
+Table_1.XLSX,AMP wave 16K,S9,sample4,-,50,sample,0.1698
+Table_1.XLSX,AMP wave 16K,T9,sample4,+,50,sample,1.0973
+Table_1.XLSX,AMP wave 16K,U9,sample4,-,45,sample,0.4427
+Table_1.XLSX,AMP wave 16K,V9,sample4,+,45,sample,2.3045
+Table_1.XLSX,AMP wave 16K,W9,sample4,-,40,sample,0.1219
+Table_1.XLSX,AMP wave 16K,X9,sample4,+,40,sample,0.167
+Table_1.XLSX,AMP wave 16K,C10,sample5,-,90,sample,4.0741
+Table_1.XLSX,AMP wave 16K,D10,sample5,+,90,sample,10.6311
+Table_1.XLSX,AMP wave 16K,E10,sample5,-,85,sample,3.3721
+Table_1.XLSX,AMP wave 16K,F10,sample5,+,85,sample,7.071
+Table_1.XLSX,AMP wave 16K,G10,sample5,-,80,sample,3.2881
+Table_1.XLSX,AMP wave 16K,H10,sample5,+,80,sample,5.4359
+Table_1.XLSX,AMP wave 16K,I10,sample5,-,75,sample,1.5051
+Table_1.XLSX,AMP wave 16K,J10,sample5,+,75,sample,2.87
+Table_1.XLSX,AMP wave 16K,K10,sample5,-,70,sample,0.8455
+Table_1.XLSX,AMP wave 16K,L10,sample5,+,70,sample,3.9
+Table_1.XLSX,AMP wave 16K,M10,sample5,-,65,sample,0.455
+Table_1.XLSX,AMP wave 16K,N10,sample5,+,65,sample,2.2228
+Table_1.XLSX,AMP wave 16K,O10,sample5,-,60,sample,0.3249
+Table_1.XLSX,AMP wave 16K,P10,sample5,+,60,sample,1.543
+Table_1.XLSX,AMP wave 16K,Q10,sample5,-,55,sample,1.9203
+Table_1.XLSX,AMP wave 16K,R10,sample5,+,55,sample,2.0524
+Table_1.XLSX,AMP wave 16K,S10,sample5,-,50,sample,1.8126
+Table_1.XLSX,AMP wave 16K,T10,sample5,+,50,sample,1.9203
+Table_1.XLSX,AMP wave 16K,U10,sample5,-,45,sample,0.7767
+Table_1.XLSX,AMP wave 16K,V10,sample5,+,45,sample,2.0678
+Table_1.XLSX,AMP wave 16K,W10,sample5,-,40,sample,1.4327
+Table_1.XLSX,AMP wave 16K,X10,sample5,+,40,sample,0.2026
+Table_1.XLSX,AMP wave 16K,C11,sample6,-,90,sample,3.976
+Table_1.XLSX,AMP wave 16K,D11,sample6,+,90,sample,10.6454
+Table_1.XLSX,AMP wave 16K,E11,sample6,-,85,sample,2.4716
+Table_1.XLSX,AMP wave 16K,F11,sample6,+,85,sample,6.9224
+Table_1.XLSX,AMP wave 16K,G11,sample6,-,80,sample,2.4329
+Table_1.XLSX,AMP wave 16K,H11,sample6,+,80,sample,4.4394
+Table_1.XLSX,AMP wave 16K,I11,sample6,-,75,sample,2.8964
+Table_1.XLSX,AMP wave 16K,J11,sample6,+,75,sample,1.5868
+Table_1.XLSX,AMP wave 16K,K11,sample6,-,70,sample,0.82
+Table_1.XLSX,AMP wave 16K,L11,sample6,+,70,sample,4.1775
+Table_1.XLSX,AMP wave 16K,M11,sample6,-,65,sample,3.0941
+Table_1.XLSX,AMP wave 16K,N11,sample6,+,65,sample,2.3741
+Table_1.XLSX,AMP wave 16K,O11,sample6,-,60,sample,1.5413
+Table_1.XLSX,AMP wave 16K,P11,sample6,+,60,sample,0.7817
+Table_1.XLSX,AMP wave 16K,Q11,sample6,-,55,sample,1.6197
+Table_1.XLSX,AMP wave 16K,R11,sample6,+,55,sample,0.4089
+Table_1.XLSX,AMP wave 16K,S11,sample6,-,50,sample,1.5551
+Table_1.XLSX,AMP wave 16K,T11,sample6,+,50,sample,1.6197
+Table_1.XLSX,AMP wave 16K,U11,sample6,-,45,sample,1.4724
+Table_1.XLSX,AMP wave 16K,V11,sample6,+,45,sample,1.684
+Table_1.XLSX,AMP wave 16K,W11,sample6,-,40,sample,0.9162
+Table_1.XLSX,AMP wave 16K,X11,sample6,+,40,sample,0.7075
+Table_1.XLSX,AMP wave 16K,C12,sample7,-,90,sample,3.4036
+Table_1.XLSX,AMP wave 16K,D12,sample7,+,90,sample,7.0141
+Table_1.XLSX,AMP wave 16K,E12,sample7,-,85,sample,4.0211
+Table_1.XLSX,AMP wave 16K,F12,sample7,+,85,sample,5.9761
+Table_1.XLSX,AMP wave 16K,G12,sample7,-,80,sample,1.6044
+Table_1.XLSX,AMP wave 16K,H12,sample7,+,80,sample,5.8635
+Table_1.XLSX,AMP wave 16K,I12,sample7,-,75,sample,1.2266
+Table_1.XLSX,AMP wave 16K,J12,sample7,+,75,sample,2.2573
+Table_1.XLSX,AMP wave 16K,K12,sample7,-,70,sample,1.1124
+Table_1.XLSX,AMP wave 16K,L12,sample7,+,70,sample,3.8533
+Table_1.XLSX,AMP wave 16K,M12,sample7,-,65,sample,0.3058
+Table_1.XLSX,AMP wave 16K,N12,sample7,+,65,sample,1.3974
+Table_1.XLSX,AMP wave 16K,O12,sample7,-,60,sample,0.4074
+Table_1.XLSX,AMP wave 16K,P12,sample7,+,60,sample,1.9203
+Table_1.XLSX,AMP wave 16K,Q12,sample7,-,55,sample,1.0446
+Table_1.XLSX,AMP wave 16K,R12,sample7,+,55,sample,1.1479
+Table_1.XLSX,AMP wave 16K,S12,sample7,-,50,sample,1.8459
+Table_1.XLSX,AMP wave 16K,T12,sample7,+,50,sample,2.0446
+Table_1.XLSX,AMP wave 16K,U12,sample7,-,45,sample,1.1333
+Table_1.XLSX,AMP wave 16K,V12,sample7,+,45,sample,2.6154
+Table_1.XLSX,AMP wave 16K,W12,sample7,-,40,sample,1.8221
+Table_1.XLSX,AMP wave 16K,X12,sample7,+,40,sample,0.7388
+Table_1.XLSX,AMP wave 16K,C13,sample8,-,90,sample,3.7024
+Table_1.XLSX,AMP wave 16K,D13,sample8,+,90,sample,9.0771
+Table_1.XLSX,AMP wave 16K,E13,sample8,-,85,sample,3.5698
+Table_1.XLSX,AMP wave 16K,F13,sample8,+,85,sample,5.0932
+Table_1.XLSX,AMP wave 16K,G13,sample8,-,80,sample,0.2481
+Table_1.XLSX,AMP wave 16K,H13,sample8,+,80,sample,4.6581
+Table_1.XLSX,AMP wave 16K,I13,sample8,-,75,sample,2.9737
+Table_1.XLSX,AMP wave 16K,J13,sample8,+,75,sample,2.2338
+Table_1.XLSX,AMP wave 16K,K13,sample8,-,70,sample,1.4925
+Table_1.XLSX,AMP wave 16K,L13,sample8,+,70,sample,3.7969
+Table_1.XLSX,AMP wave 16K,M13,sample8,-,65,sample,3.6834
+Table_1.XLSX,AMP wave 16K,N13,sample8,+,65,sample,1.8553
+Table_1.XLSX,AMP wave 16K,O13,sample8,-,60,sample,1.6729
+Table_1.XLSX,AMP wave 16K,P13,sample8,+,60,sample,2.1002
+Table_1.XLSX,AMP wave 16K,Q13,sample8,-,55,sample,1.328
+Table_1.XLSX,AMP wave 16K,R13,sample8,+,55,sample,1.2984
+Table_1.XLSX,AMP wave 16K,S13,sample8,-,50,sample,0.0645
+Table_1.XLSX,AMP wave 16K,T13,sample8,+,50,sample,1.328
+Table_1.XLSX,AMP wave 16K,U13,sample8,-,45,sample,1.2631
+Table_1.XLSX,AMP wave 16K,V13,sample8,+,45,sample,2.3361
+Table_1.XLSX,AMP wave 16K,W13,sample8,-,40,sample,1.5667
+Table_1.XLSX,AMP wave 16K,X13,sample8,+,40,sample,1.2551
+Table_1.XLSX,AMP wave 16K,C14,sample9,-,90,sample,4.8765
+Table_1.XLSX,AMP wave 16K,D14,sample9,+,90,sample,8.4234
+Table_1.XLSX,AMP wave 16K,E14,sample9,-,85,sample,2.2911
+Table_1.XLSX,AMP wave 16K,F14,sample9,+,85,sample,6.3024
+Table_1.XLSX,AMP wave 16K,G14,sample9,-,80,sample,0.7001
+Table_1.XLSX,AMP wave 16K,H14,sample9,+,80,sample,4.4614
+Table_1.XLSX,AMP wave 16K,I14,sample9,-,75,sample,2.027
+Table_1.XLSX,AMP wave 16K,J14,sample9,+,75,sample,2.6845
+Table_1.XLSX,AMP wave 16K,K14,sample9,-,70,sample,1.8673
+Table_1.XLSX,AMP wave 16K,L14,sample9,+,70,sample,4.1067
+Table_1.XLSX,AMP wave 16K,M14,sample9,-,65,sample,2.4583
+Table_1.XLSX,AMP wave 16K,N14,sample9,+,65,sample,1.0785
+Table_1.XLSX,AMP wave 16K,O14,sample9,-,60,sample,0.1161
+Table_1.XLSX,AMP wave 16K,P14,sample9,+,60,sample,0.6637
+Table_1.XLSX,AMP wave 16K,Q14,sample9,-,55,sample,1.9272
+Table_1.XLSX,AMP wave 16K,R14,sample9,+,55,sample,1.9739
+Table_1.XLSX,AMP wave 16K,S14,sample9,-,50,sample,0.8179
+Table_1.XLSX,AMP wave 16K,T14,sample9,+,50,sample,1.9272
+Table_1.XLSX,AMP wave 16K,U14,sample9,-,45,sample,0.8115
+Table_1.XLSX,AMP wave 16K,V14,sample9,+,45,sample,0.8163
+Table_1.XLSX,AMP wave 16K,W14,sample9,-,40,sample,0.4183
+Table_1.XLSX,AMP wave 16K,X14,sample9,+,40,sample,1.358
+Table_1.XLSX,AMP wave 16K,C15,sample10,-,90,sample,2.9721
+Table_1.XLSX,AMP wave 16K,D15,sample10,+,90,sample,12.71
+Table_1.XLSX,AMP wave 16K,E15,sample10,-,85,sample,2.9093
+Table_1.XLSX,AMP wave 16K,F15,sample10,+,85,sample,9.906
+Table_1.XLSX,AMP wave 16K,G15,sample10,-,80,sample,1.7847
+Table_1.XLSX,AMP wave 16K,H15,sample10,+,80,sample,6.8413
+Table_1.XLSX,AMP wave 16K,I15,sample10,-,75,sample,2.0875
+Table_1.XLSX,AMP wave 16K,J15,sample10,+,75,sample,0.94
+Table_1.XLSX,AMP wave 16K,K15,sample10,-,70,sample,1.2755
+Table_1.XLSX,AMP wave 16K,L15,sample10,+,70,sample,3.8737
+Table_1.XLSX,AMP wave 16K,M15,sample10,-,65,sample,0.2412
+Table_1.XLSX,AMP wave 16K,N15,sample10,+,65,sample,2.2977
+Table_1.XLSX,AMP wave 16K,O15,sample10,-,60,sample,1.185
+Table_1.XLSX,AMP wave 16K,P15,sample10,+,60,sample,2.7617
+Table_1.XLSX,AMP wave 16K,Q15,sample10,-,55,sample,1.3121
+Table_1.XLSX,AMP wave 16K,R15,sample10,+,55,sample,2.2792
+Table_1.XLSX,AMP wave 16K,S15,sample10,-,50,sample,1.5798
+Table_1.XLSX,AMP wave 16K,T15,sample10,+,50,sample,1.3121
+Table_1.XLSX,AMP wave 16K,U15,sample10,-,45,sample,0.4574
+Table_1.XLSX,AMP wave 16K,V15,sample10,+,45,sample,1.2291
+Table_1.XLSX,AMP wave 16K,W15,sample10,-,40,sample,1.2809
+Table_1.XLSX,AMP wave 16K,X15,sample10,+,40,sample,0.6449
+Table_1.XLSX,AMP wave 16K,C16,sample11,-,90,sample,3.9697
+Table_1.XLSX,AMP wave 16K,D16,sample11,+,90,sample,6.0021
+Table_1.XLSX,AMP wave 16K,E16,sample11,-,85,sample,3.15
+Table_1.XLSX,AMP wave 16K,F16,sample11,+,85,sample,5.5879
+Table_1.XLSX,AMP wave 16K,G16,sample11,-,80,sample,3.4451
+Table_1.XLSX,AMP wave 16K,H16,sample11,+,80,sample,5.3233
+Table_1.XLSX,AMP wave 16K,I16,sample11,-,75,sample,1.4013
+Table_1.XLSX,AMP wave 16K,J16,sample11,+,75,sample,2.593
+Table_1.XLSX,AMP wave 16K,K16,sample11,-,70,sample,1.6421
+Table_1.XLSX,AMP wave 16K,L16,sample11,+,70,sample,4.3343
+Table_1.XLSX,AMP wave 16K,M16,sample11,-,65,sample,1.857
+Table_1.XLSX,AMP wave 16K,N16,sample11,+,65,sample,1.354
+Table_1.XLSX,AMP wave 16K,O16,sample11,-,60,sample,1.5178
+Table_1.XLSX,AMP wave 16K,P16,sample11,+,60,sample,1.7672
+Table_1.XLSX,AMP wave 16K,Q16,sample11,-,55,sample,1.0132
+Table_1.XLSX,AMP wave 16K,R16,sample11,+,55,sample,2.3026
+Table_1.XLSX,AMP wave 16K,S16,sample11,-,50,sample,2.6103
+Table_1.XLSX,AMP wave 16K,T16,sample11,+,50,sample,3.0132
+Table_1.XLSX,AMP wave 16K,U16,sample11,-,45,sample,0.1006
+Table_1.XLSX,AMP wave 16K,V16,sample11,+,45,sample,0.3051
+Table_1.XLSX,AMP wave 16K,W16,sample11,-,40,sample,0.4643
+Table_1.XLSX,AMP wave 16K,X16,sample11,+,40,sample,1.4755
+Table_1.XLSX,AMP wave 16K,C17,sample12,-,90,sample,3.8253
+Table_1.XLSX,AMP wave 16K,D17,sample12,+,90,sample,4.7275
+Table_1.XLSX,AMP wave 16K,E17,sample12,-,85,sample,0.178
+Table_1.XLSX,AMP wave 16K,F17,sample12,+,85,sample,6.8735
+Table_1.XLSX,AMP wave 16K,G17,sample12,-,80,sample,3.3335
+Table_1.XLSX,AMP wave 16K,H17,sample12,+,80,sample,6.1465
+Table_1.XLSX,AMP wave 16K,I17,sample12,-,75,sample,1.4447
+Table_1.XLSX,AMP wave 16K,J17,sample12,+,75,sample,1.8931
+Table_1.XLSX,AMP wave 16K,K17,sample12,-,70,sample,0.8682
+Table_1.XLSX,AMP wave 16K,L17,sample12,+,70,sample,4.1691
+Table_1.XLSX,AMP wave 16K,M17,sample12,-,65,sample,2.5514
+Table_1.XLSX,AMP wave 16K,N17,sample12,+,65,sample,2.92
+Table_1.XLSX,AMP wave 16K,O17,sample12,-,60,sample,1.5288
+Table_1.XLSX,AMP wave 16K,P17,sample12,+,60,sample,1.2424
+Table_1.XLSX,AMP wave 16K,Q17,sample12,-,55,sample,0.7656
+Table_1.XLSX,AMP wave 16K,R17,sample12,+,55,sample,2.2775
+Table_1.XLSX,AMP wave 16K,S17,sample12,-,50,sample,0.3219
+Table_1.XLSX,AMP wave 16K,T17,sample12,+,50,sample,0.7656
+Table_1.XLSX,AMP wave 16K,U17,sample12,-,45,sample,1.9048
+Table_1.XLSX,AMP wave 16K,V17,sample12,+,45,sample,0.9623
+Table_1.XLSX,AMP wave 16K,W17,sample12,-,40,sample,0.4808
+Table_1.XLSX,AMP wave 16K,X17,sample12,+,40,sample,1.3489
+Table_1.XLSX,AMP wave 16K,C18,sample13,-,90,sample,3.8853
+Table_1.XLSX,AMP wave 16K,D18,sample13,+,90,sample,8.8211
+Table_1.XLSX,AMP wave 16K,E18,sample13,-,85,sample,2.0269
+Table_1.XLSX,AMP wave 16K,F18,sample13,+,85,sample,5.2724
+Table_1.XLSX,AMP wave 16K,G18,sample13,-,80,sample,3.142
+Table_1.XLSX,AMP wave 16K,H18,sample13,+,80,sample,5.8657
+Table_1.XLSX,AMP wave 16K,I18,sample13,-,75,sample,1.6199
+Table_1.XLSX,AMP wave 16K,J18,sample13,+,75,sample,3.7454
+Table_1.XLSX,AMP wave 16K,K18,sample13,-,70,sample,1.7911
+Table_1.XLSX,AMP wave 16K,L18,sample13,+,70,sample,3.9881
+Table_1.XLSX,AMP wave 16K,M18,sample13,-,65,sample,1.3391
+Table_1.XLSX,AMP wave 16K,N18,sample13,+,65,sample,2.6235
+Table_1.XLSX,AMP wave 16K,O18,sample13,-,60,sample,1.8655
+Table_1.XLSX,AMP wave 16K,P18,sample13,+,60,sample,1.4325
+Table_1.XLSX,AMP wave 16K,Q18,sample13,-,55,sample,2.0596
+Table_1.XLSX,AMP wave 16K,R18,sample13,+,55,sample,1.6679
+Table_1.XLSX,AMP wave 16K,S18,sample13,-,50,sample,1.5179
+Table_1.XLSX,AMP wave 16K,T18,sample13,+,50,sample,2.0596
+Table_1.XLSX,AMP wave 16K,U18,sample13,-,45,sample,0.7048
+Table_1.XLSX,AMP wave 16K,V18,sample13,+,45,sample,1.8131
+Table_1.XLSX,AMP wave 16K,W18,sample13,-,40,sample,0.82
+Table_1.XLSX,AMP wave 16K,X18,sample13,+,40,sample,0.273
+Table_1.XLSX,AMP wave 16K,C19,sample14,-,90,sample,3.7114
+Table_1.XLSX,AMP wave 16K,D19,sample14,+,90,sample,6.055
+Table_1.XLSX,AMP wave 16K,E19,sample14,-,85,sample,2.2441
+Table_1.XLSX,AMP wave 16K,F19,sample14,+,85,sample,8.4777
+Table_1.XLSX,AMP wave 16K,G19,sample14,-,80,sample,3.7445
+Table_1.XLSX,AMP wave 16K,H19,sample14,+,80,sample,5.2684
+Table_1.XLSX,AMP wave 16K,I19,sample14,-,75,sample,1.355
+Table_1.XLSX,AMP wave 16K,J19,sample14,+,75,sample,2.1881
+Table_1.XLSX,AMP wave 16K,K19,sample14,-,70,sample,1.3379
+Table_1.XLSX,AMP wave 16K,L19,sample14,+,70,sample,3.9872
+Table_1.XLSX,AMP wave 16K,M19,sample14,-,65,sample,2.4821
+Table_1.XLSX,AMP wave 16K,N19,sample14,+,65,sample,1.8182
+Table_1.XLSX,AMP wave 16K,O19,sample14,-,60,sample,0.8353
+Table_1.XLSX,AMP wave 16K,P19,sample14,+,60,sample,2.5358
+Table_1.XLSX,AMP wave 16K,Q19,sample14,-,55,sample,1.4299
+Table_1.XLSX,AMP wave 16K,R19,sample14,+,55,sample,2.9142
+Table_1.XLSX,AMP wave 16K,S19,sample14,-,50,sample,1.5974
+Table_1.XLSX,AMP wave 16K,T19,sample14,+,50,sample,3.4299
+Table_1.XLSX,AMP wave 16K,U19,sample14,-,45,sample,1.6959
+Table_1.XLSX,AMP wave 16K,V19,sample14,+,45,sample,1.4671
+Table_1.XLSX,AMP wave 16K,W19,sample14,-,40,sample,0.267
+Table_1.XLSX,AMP wave 16K,X19,sample14,+,40,sample,1.2927
+Table_1.XLSX,AMP wave 16K,C20,sample15,-,90,sample,3.8649
+Table_1.XLSX,AMP wave 16K,D20,sample15,+,90,sample,6.8771
+Table_1.XLSX,AMP wave 16K,E20,sample15,-,85,sample,1.4957
+Table_1.XLSX,AMP wave 16K,F20,sample15,+,85,sample,7.9557
+Table_1.XLSX,AMP wave 16K,G20,sample15,-,80,sample,2.2144
+Table_1.XLSX,AMP wave 16K,H20,sample15,+,80,sample,6.1829
+Table_1.XLSX,AMP wave 16K,I20,sample15,-,75,sample,1.5847
+Table_1.XLSX,AMP wave 16K,J20,sample15,+,75,sample,1.2232
+Table_1.XLSX,AMP wave 16K,K20,sample15,-,70,sample,1.7571
+Table_1.XLSX,AMP wave 16K,L20,sample15,+,70,sample,3.6455
+Table_1.XLSX,AMP wave 16K,M20,sample15,-,65,sample,1.07
+Table_1.XLSX,AMP wave 16K,N20,sample15,+,65,sample,1.5948
+Table_1.XLSX,AMP wave 16K,O20,sample15,-,60,sample,1.9126
+Table_1.XLSX,AMP wave 16K,P20,sample15,+,60,sample,1.8004
+Table_1.XLSX,AMP wave 16K,Q20,sample15,-,55,sample,0.8768
+Table_1.XLSX,AMP wave 16K,R20,sample15,+,55,sample,0.6427
+Table_1.XLSX,AMP wave 16K,S20,sample15,-,50,sample,1.657
+Table_1.XLSX,AMP wave 16K,T20,sample15,+,50,sample,0.8768
+Table_1.XLSX,AMP wave 16K,U20,sample15,-,45,sample,1.3482
+Table_1.XLSX,AMP wave 16K,V20,sample15,+,45,sample,0.1856
+Table_1.XLSX,AMP wave 16K,W20,sample15,-,40,sample,0.4297
+Table_1.XLSX,AMP wave 16K,X20,sample15,+,40,sample,1.5386
+Table_1.XLSX,AMP wave 16K,C21,sample16,-,90,sample,3.5817
+Table_1.XLSX,AMP wave 16K,D21,sample16,+,90,sample,8.8657
+Table_1.XLSX,AMP wave 16K,E21,sample16,-,85,sample,0.407
+Table_1.XLSX,AMP wave 16K,F21,sample16,+,85,sample,7.0913
+Table_1.XLSX,AMP wave 16K,G21,sample16,-,80,sample,2.9369
+Table_1.XLSX,AMP wave 16K,H21,sample16,+,80,sample,5.0084
+Table_1.XLSX,AMP wave 16K,I21,sample16,-,75,sample,1.653
+Table_1.XLSX,AMP wave 16K,J21,sample16,+,75,sample,5.4045
+Table_1.XLSX,AMP wave 16K,K21,sample16,-,70,sample,1.5398
+Table_1.XLSX,AMP wave 16K,L21,sample16,+,70,sample,4.0571
+Table_1.XLSX,AMP wave 16K,M21,sample16,-,65,sample,1.9459
+Table_1.XLSX,AMP wave 16K,N21,sample16,+,65,sample,0.8119
+Table_1.XLSX,AMP wave 16K,O21,sample16,-,60,sample,1.9388
+Table_1.XLSX,AMP wave 16K,P21,sample16,+,60,sample,1.698
+Table_1.XLSX,AMP wave 16K,Q21,sample16,-,55,sample,1.4635
+Table_1.XLSX,AMP wave 16K,R21,sample16,+,55,sample,3.2736
+Table_1.XLSX,AMP wave 16K,S21,sample16,-,50,sample,0.6704
+Table_1.XLSX,AMP wave 16K,T21,sample16,+,50,sample,1.4635
+Table_1.XLSX,AMP wave 16K,U21,sample16,-,45,sample,0.6037
+Table_1.XLSX,AMP wave 16K,V21,sample16,+,45,sample,2.2272
+Table_1.XLSX,AMP wave 16K,W21,sample16,-,40,sample,1.0742
+Table_1.XLSX,AMP wave 16K,X21,sample16,+,40,sample,0.4908
+Table_1.XLSX,AMP wave 16K,C22,sample17,-,90,sample,2.8175
+Table_1.XLSX,AMP wave 16K,D22,sample17,+,90,sample,5.3465
+Table_1.XLSX,AMP wave 16K,E22,sample17,-,85,sample,3.4822
+Table_1.XLSX,AMP wave 16K,F22,sample17,+,85,sample,6.8045
+Table_1.XLSX,AMP wave 16K,G22,sample17,-,80,sample,2.3825
+Table_1.XLSX,AMP wave 16K,H22,sample17,+,80,sample,5.5361
+Table_1.XLSX,AMP wave 16K,I22,sample17,-,75,sample,0.7132
+Table_1.XLSX,AMP wave 16K,J22,sample17,+,75,sample,2.3931
+Table_1.XLSX,AMP wave 16K,K22,sample17,-,70,sample,1.0773
+Table_1.XLSX,AMP wave 16K,L22,sample17,+,70,sample,4.5185
+Table_1.XLSX,AMP wave 16K,M22,sample17,-,65,sample,3.0438
+Table_1.XLSX,AMP wave 16K,N22,sample17,+,65,sample,2.5255
+Table_1.XLSX,AMP wave 16K,O22,sample17,-,60,sample,1.2326
+Table_1.XLSX,AMP wave 16K,P22,sample17,+,60,sample,1.2666
+Table_1.XLSX,AMP wave 16K,Q22,sample17,-,55,sample,2.0922
+Table_1.XLSX,AMP wave 16K,R22,sample17,+,55,sample,2.0112
+Table_1.XLSX,AMP wave 16K,S22,sample17,-,50,sample,0.6649
+Table_1.XLSX,AMP wave 16K,T22,sample17,+,50,sample,2.0922
+Table_1.XLSX,AMP wave 16K,U22,sample17,-,45,sample,1.8384
+Table_1.XLSX,AMP wave 16K,V22,sample17,+,45,sample,2.0043
+Table_1.XLSX,AMP wave 16K,W22,sample17,-,40,sample,0.3516
+Table_1.XLSX,AMP wave 16K,X22,sample17,+,40,sample,0.7233
+Table_1.XLSX,AMP wave 16K,C23,sample18,-,90,sample,3.4053
+Table_1.XLSX,AMP wave 16K,D23,sample18,+,90,sample,10.4638
+Table_1.XLSX,AMP wave 16K,E23,sample18,-,85,sample,2.0264
+Table_1.XLSX,AMP wave 16K,F23,sample18,+,85,sample,8.91
+Table_1.XLSX,AMP wave 16K,G23,sample18,-,80,sample,3.0211
+Table_1.XLSX,AMP wave 16K,H23,sample18,+,80,sample,3.8565
+Table_1.XLSX,AMP wave 16K,I23,sample18,-,75,sample,0.4723
+Table_1.XLSX,AMP wave 16K,J23,sample18,+,75,sample,2.2344
+Table_1.XLSX,AMP wave 16K,K23,sample18,-,70,sample,0.9595
+Table_1.XLSX,AMP wave 16K,L23,sample18,+,70,sample,4.1244
+Table_1.XLSX,AMP wave 16K,M23,sample18,-,65,sample,2.1589
+Table_1.XLSX,AMP wave 16K,N23,sample18,+,65,sample,2.5318
+Table_1.XLSX,AMP wave 16K,O23,sample18,-,60,sample,4.6644
+Table_1.XLSX,AMP wave 16K,P23,sample18,+,60,sample,2.0423
+Table_1.XLSX,AMP wave 16K,Q23,sample18,-,55,sample,1.4813
+Table_1.XLSX,AMP wave 16K,R23,sample18,+,55,sample,2.7127
+Table_1.XLSX,AMP wave 16K,S23,sample18,-,50,sample,0.9063
+Table_1.XLSX,AMP wave 16K,T23,sample18,+,50,sample,1.4813
+Table_1.XLSX,AMP wave 16K,U23,sample18,-,45,sample,1.8367
+Table_1.XLSX,AMP wave 16K,V23,sample18,+,45,sample,2.1578
+Table_1.XLSX,AMP wave 16K,W23,sample18,-,40,sample,0.2064
+Table_1.XLSX,AMP wave 16K,X23,sample18,+,40,sample,1.4993
+Table_1.XLSX,AMP wave 16K,C24,sample19,-,90,sample,3.8394
+Table_1.XLSX,AMP wave 16K,D24,sample19,+,90,sample,9.0644
+Table_1.XLSX,AMP wave 16K,E24,sample19,-,85,sample,3.8125
+Table_1.XLSX,AMP wave 16K,F24,sample19,+,85,sample,7.6679
+Table_1.XLSX,AMP wave 16K,G24,sample19,-,80,sample,2.2282
+Table_1.XLSX,AMP wave 16K,H24,sample19,+,80,sample,4.1228
+Table_1.XLSX,AMP wave 16K,I24,sample19,-,75,sample,0.2578
+Table_1.XLSX,AMP wave 16K,J24,sample19,+,75,sample,2.0937
+Table_1.XLSX,AMP wave 16K,K24,sample19,-,70,sample,0.4796
+Table_1.XLSX,AMP wave 16K,L24,sample19,+,70,sample,3.8449
+Table_1.XLSX,AMP wave 16K,M24,sample19,-,65,sample,2.8243
+Table_1.XLSX,AMP wave 16K,N24,sample19,+,65,sample,1.7936
+Table_1.XLSX,AMP wave 16K,O24,sample19,-,60,sample,2.7488
+Table_1.XLSX,AMP wave 16K,P24,sample19,+,60,sample,0.9732
+Table_1.XLSX,AMP wave 16K,Q24,sample19,-,55,sample,2.2586
+Table_1.XLSX,AMP wave 16K,R24,sample19,+,55,sample,1.2008
+Table_1.XLSX,AMP wave 16K,S24,sample19,-,50,sample,1.4618
+Table_1.XLSX,AMP wave 16K,T24,sample19,+,50,sample,2.2586
+Table_1.XLSX,AMP wave 16K,U24,sample19,-,45,sample,1.2438
+Table_1.XLSX,AMP wave 16K,V24,sample19,+,45,sample,1.3849
+Table_1.XLSX,AMP wave 16K,W24,sample19,-,40,sample,0.7088
+Table_1.XLSX,AMP wave 16K,X24,sample19,+,40,sample,2.0978
+Table_1.XLSX,AMP wave 16K,C25,sample20,-,90,sample,3.8522
+Table_1.XLSX,AMP wave 16K,D25,sample20,+,90,sample,11.22
+Table_1.XLSX,AMP wave 16K,E25,sample20,-,85,sample,1.681
+Table_1.XLSX,AMP wave 16K,F25,sample20,+,85,sample,6.8658
+Table_1.XLSX,AMP wave 16K,G25,sample20,-,80,sample,3.7587
+Table_1.XLSX,AMP wave 16K,H25,sample20,+,80,sample,5.7122
+Table_1.XLSX,AMP wave 16K,I25,sample20,-,75,sample,2.9237
+Table_1.XLSX,AMP wave 16K,J25,sample20,+,75,sample,2.2149
+Table_1.XLSX,AMP wave 16K,K25,sample20,-,70,sample,1.2687
+Table_1.XLSX,AMP wave 16K,L25,sample20,+,70,sample,4.13
+Table_1.XLSX,AMP wave 16K,M25,sample20,-,65,sample,1.9212
+Table_1.XLSX,AMP wave 16K,N25,sample20,+,65,sample,3.49
+Table_1.XLSX,AMP wave 16K,O25,sample20,-,60,sample,2.5401
+Table_1.XLSX,AMP wave 16K,P25,sample20,+,60,sample,1.9629
+Table_1.XLSX,AMP wave 16K,Q25,sample20,-,55,sample,1.6665
+Table_1.XLSX,AMP wave 16K,R25,sample20,+,55,sample,0.7035
+Table_1.XLSX,AMP wave 16K,S25,sample20,-,50,sample,1.8379
+Table_1.XLSX,AMP wave 16K,T25,sample20,+,50,sample,1.6665
+Table_1.XLSX,AMP wave 16K,U25,sample20,-,45,sample,1.9942
+Table_1.XLSX,AMP wave 16K,V25,sample20,+,45,sample,1.9743
+Table_1.XLSX,AMP wave 16K,W25,sample20,-,40,sample,1.5196
+Table_1.XLSX,AMP wave 16K,X25,sample20,+,40,sample,0.8265
+Table_1.XLSX,AMP wave 16K,C26,sample21,-,90,sample,4.0341
+Table_1.XLSX,AMP wave 16K,D26,sample21,+,90,sample,7.4765
+Table_1.XLSX,AMP wave 16K,E26,sample21,-,85,sample,3.5934
+Table_1.XLSX,AMP wave 16K,F26,sample21,+,85,sample,7.0585
+Table_1.XLSX,AMP wave 16K,G26,sample21,-,80,sample,0.5075
+Table_1.XLSX,AMP wave 16K,H26,sample21,+,80,sample,4.8166
+Table_1.XLSX,AMP wave 16K,I26,sample21,-,75,sample,1.2973
+Table_1.XLSX,AMP wave 16K,J26,sample21,+,75,sample,0.6428
+Table_1.XLSX,AMP wave 16K,K26,sample21,-,70,sample,1.2567
+Table_1.XLSX,AMP wave 16K,L26,sample21,+,70,sample,4.2134
+Table_1.XLSX,AMP wave 16K,M26,sample21,-,65,sample,1.3464
+Table_1.XLSX,AMP wave 16K,N26,sample21,+,65,sample,2.3271
+Table_1.XLSX,AMP wave 16K,O26,sample21,-,60,sample,1.8111
+Table_1.XLSX,AMP wave 16K,P26,sample21,+,60,sample,4.527
+Table_1.XLSX,AMP wave 16K,Q26,sample21,-,55,sample,2.6303
+Table_1.XLSX,AMP wave 16K,R26,sample21,+,55,sample,1.8847
+Table_1.XLSX,AMP wave 16K,S26,sample21,-,50,sample,1.2614
+Table_1.XLSX,AMP wave 16K,T26,sample21,+,50,sample,2.6303
+Table_1.XLSX,AMP wave 16K,U26,sample21,-,45,sample,1.4422
+Table_1.XLSX,AMP wave 16K,V26,sample21,+,45,sample,1.5616
+Table_1.XLSX,AMP wave 16K,W26,sample21,-,40,sample,1.5671
+Table_1.XLSX,AMP wave 16K,X26,sample21,+,40,sample,0.8378
+Table_1.XLSX,AMP wave 16K,C27,sample22,-,90,sample,4.8922
+Table_1.XLSX,AMP wave 16K,D27,sample22,+,90,sample,10.1208
+Table_1.XLSX,AMP wave 16K,E27,sample22,-,85,sample,3.3435
+Table_1.XLSX,AMP wave 16K,F27,sample22,+,85,sample,8.9934
+Table_1.XLSX,AMP wave 16K,G27,sample22,-,80,sample,5.4124
+Table_1.XLSX,AMP wave 16K,H27,sample22,+,80,sample,4.7717
+Table_1.XLSX,AMP wave 16K,I27,sample22,-,75,sample,2.576
+Table_1.XLSX,AMP wave 16K,J27,sample22,+,75,sample,3.8569
+Table_1.XLSX,AMP wave 16K,K27,sample22,-,70,sample,1.1671
+Table_1.XLSX,AMP wave 16K,L27,sample22,+,70,sample,3.782
+Table_1.XLSX,AMP wave 16K,M27,sample22,-,65,sample,2.2655
+Table_1.XLSX,AMP wave 16K,N27,sample22,+,65,sample,2.333
+Table_1.XLSX,AMP wave 16K,O27,sample22,-,60,sample,0.3091
+Table_1.XLSX,AMP wave 16K,P27,sample22,+,60,sample,1.7419
+Table_1.XLSX,AMP wave 16K,Q27,sample22,-,55,sample,1.2053
+Table_1.XLSX,AMP wave 16K,R27,sample22,+,55,sample,1.8289
+Table_1.XLSX,AMP wave 16K,S27,sample22,-,50,sample,1.0386
+Table_1.XLSX,AMP wave 16K,T27,sample22,+,50,sample,1.2053
+Table_1.XLSX,AMP wave 16K,U27,sample22,-,45,sample,1.7658
+Table_1.XLSX,AMP wave 16K,V27,sample22,+,45,sample,1.5957
+Table_1.XLSX,AMP wave 16K,W27,sample22,-,40,sample,1.2638
+Table_1.XLSX,AMP wave 16K,X27,sample22,+,40,sample,1.2646
+Table_1.XLSX,AMP wave 16K,C28,sample23,-,90,sample,2.8386
+Table_1.XLSX,AMP wave 16K,D28,sample23,+,90,sample,5.7334
+Table_1.XLSX,AMP wave 16K,E28,sample23,-,85,sample,3.1992
+Table_1.XLSX,AMP wave 16K,F28,sample23,+,85,sample,7.5521
+Table_1.XLSX,AMP wave 16K,G28,sample23,-,80,sample,2.1225
+Table_1.XLSX,AMP wave 16K,H28,sample23,+,80,sample,5.4074
+Table_1.XLSX,AMP wave 16K,I28,sample23,-,75,sample,1.9184
+Table_1.XLSX,AMP wave 16K,J28,sample23,+,75,sample,1.5181
+Table_1.XLSX,AMP wave 16K,K28,sample23,-,70,sample,1.6394
+Table_1.XLSX,AMP wave 16K,L28,sample23,+,70,sample,4.17
+Table_1.XLSX,AMP wave 16K,M28,sample23,-,65,sample,1.9117
+Table_1.XLSX,AMP wave 16K,N28,sample23,+,65,sample,1.8876
+Table_1.XLSX,AMP wave 16K,O28,sample23,-,60,sample,1.1131
+Table_1.XLSX,AMP wave 16K,P28,sample23,+,60,sample,1.3019
+Table_1.XLSX,AMP wave 16K,Q28,sample23,-,55,sample,0.1554
+Table_1.XLSX,AMP wave 16K,R28,sample23,+,55,sample,1.841
+Table_1.XLSX,AMP wave 16K,S28,sample23,-,50,sample,0.292
+Table_1.XLSX,AMP wave 16K,T28,sample23,+,50,sample,1.1554
+Table_1.XLSX,AMP wave 16K,U28,sample23,-,45,sample,1.059
+Table_1.XLSX,AMP wave 16K,V28,sample23,+,45,sample,1.0436
+Table_1.XLSX,AMP wave 16K,W28,sample23,-,40,sample,0.9646
+Table_1.XLSX,AMP wave 16K,X28,sample23,+,40,sample,0.8712
+Table_1.XLSX,AMP wave 16K,C29,sample24,-,90,sample,4.0758
+Table_1.XLSX,AMP wave 16K,D29,sample24,+,90,sample,8.67
+Table_1.XLSX,AMP wave 16K,E29,sample24,-,85,sample,1.602
+Table_1.XLSX,AMP wave 16K,F29,sample24,+,85,sample,7.2416
+Table_1.XLSX,AMP wave 16K,G29,sample24,-,80,sample,0.9194
+Table_1.XLSX,AMP wave 16K,H29,sample24,+,80,sample,2.9963
+Table_1.XLSX,AMP wave 16K,I29,sample24,-,75,sample,3.2365
+Table_1.XLSX,AMP wave 16K,J29,sample24,+,75,sample,3.4235
+Table_1.XLSX,AMP wave 16K,K29,sample24,-,70,sample,1.3057
+Table_1.XLSX,AMP wave 16K,L29,sample24,+,70,sample,4.3596
+Table_1.XLSX,AMP wave 16K,M29,sample24,-,65,sample,3.5155
+Table_1.XLSX,AMP wave 16K,N29,sample24,+,65,sample,2.4614
+Table_1.XLSX,AMP wave 16K,O29,sample24,-,60,sample,1.3191
+Table_1.XLSX,AMP wave 16K,P29,sample24,+,60,sample,2.4436
+Table_1.XLSX,AMP wave 16K,Q29,sample24,-,55,sample,2.1103
+Table_1.XLSX,AMP wave 16K,R29,sample24,+,55,sample,1.5852
+Table_1.XLSX,AMP wave 16K,S29,sample24,-,50,sample,2.3389
+Table_1.XLSX,AMP wave 16K,T29,sample24,+,50,sample,2.1103
+Table_1.XLSX,AMP wave 16K,U29,sample24,-,45,sample,2.0673
+Table_1.XLSX,AMP wave 16K,V29,sample24,+,45,sample,0.7682
+Table_1.XLSX,AMP wave 16K,W29,sample24,-,40,sample,0.6602
+Table_1.XLSX,AMP wave 16K,X29,sample24,+,40,sample,0.5698
+Table_1.XLSX,AMP wave 16K,C30,P-value,-,90,cached,8.08606062361296e-11
+Table_1.XLSX,AMP wave 16K,E30,P-value,-,85,cached,1.19462879515804e-10
+Table_1.XLSX,AMP wave 16K,G30,P-value,-,80,cached,1.38888925695435e-09
+Table_1.XLSX,AMP wave 16K,I30,P-value,-,75,cached,0.0266171422445357
+Table_1.XLSX,AMP wave 16K,K30,P-value,-,70,cached,1.51425941253045e-20
+Table_1.XLSX,AMP wave 16K,M30,P-value,-,65,cached,0.249709840061214
+Table_1.XLSX,AMP wave 16K,O30,P-value,-,60,cached,0.158694513477199
+Table_1.XLSX,AMP wave 16K,Q30,P-value,-,55,cached,0.113810422103785
+Table_1.XLSX,AMP wave 16K,S30,P-value,-,50,cached,0.0142674072823692
+Table_1.XLSX,AMP wave 16K,U30,P-value,-,45,cached,0.0872950034649834
+Table_1.XLSX,AMP wave 16K,W30,P-value,-,40,cached,0.327966999399374
+Table_1.XLSX,Latency wave 8K,C3,Mean,-,90,cached,1.8384375
+Table_1.XLSX,Latency wave 8K,D3,Mean,+,90,cached,1.66443333333333
+Table_1.XLSX,Latency wave 8K,E3,Mean,-,85,cached,1.92514583333333
+Table_1.XLSX,Latency wave 8K,F3,Mean,+,85,cached,1.71497083333333
+Table_1.XLSX,Latency wave 8K,G3,Mean,-,80,cached,2.03676666666667
+Table_1.XLSX,Latency wave 8K,H3,Mean,+,80,cached,1.8805125
+Table_1.XLSX,Latency wave 8K,I3,Mean,-,75,cached,2.13592083333333
+Table_1.XLSX,Latency wave 8K,J3,Mean,+,75,cached,1.90543333333333
+Table_1.XLSX,Latency wave 8K,K3,Mean,-,70,cached,2.187725
+Table_1.XLSX,Latency wave 8K,L3,Mean,+,70,cached,2.04349166666667
+Table_1.XLSX,Latency wave 8K,M3,Mean,-,65,cached,2.259075
+Table_1.XLSX,Latency wave 8K,N3,Mean,+,65,cached,2.06549166666667
+Table_1.XLSX,Latency wave 8K,O3,Mean,-,60,cached,2.3159125
+Table_1.XLSX,Latency wave 8K,P3,Mean,+,60,cached,2.07083333333333
+Table_1.XLSX,Latency wave 8K,Q3,Mean,-,55,cached,2.35722083333333
+Table_1.XLSX,Latency wave 8K,R3,Mean,+,55,cached,2.1456125
+Table_1.XLSX,Latency wave 8K,S3,Mean,-,50,cached,2.401575
+Table_1.XLSX,Latency wave 8K,T3,Mean,+,50,cached,2.18910416666667
+Table_1.XLSX,Latency wave 8K,U3,Mean,-,45,cached,2.4159875
+Table_1.XLSX,Latency wave 8K,V3,Mean,+,45,cached,2.25595
+Table_1.XLSX,Latency wave 8K,W3,Mean,-,40,cached,2.5527375
+Table_1.XLSX,Latency wave 8K,X3,Mean,+,40,cached,2.35892083333333
+Table_1.XLSX,Latency wave 8K,C4,SEM,-,90,cached,0.111511443945847
+Table_1.XLSX,Latency wave 8K,D4,SEM,+,90,cached,0.169495990896398
+Table_1.XLSX,Latency wave 8K,E4,SEM,-,85,cached,0.113185592905079
+Table_1.XLSX,Latency wave 8K,F4,SEM,+,85,cached,0.187710697895239
+Table_1.XLSX,Latency wave 8K,G4,SEM,-,80,cached,0.0994772810467015
+Table_1.XLSX,Latency wave 8K,H4,SEM,+,80,cached,0.0924172521209289
+Table_1.XLSX,Latency wave 8K,I4,SEM,-,75,cached,0.056732656476137
+Table_1.XLSX,Latency wave 8K,J4,SEM,+,75,cached,0.114817797323088
+Table_1.XLSX,Latency wave 8K,K4,SEM,-,70,cached,0.071190972816132
+Table_1.XLSX,Latency wave 8K,L4,SEM,+,70,cached,0.0456179987348731
+Table_1.XLSX,Latency wave 8K,M4,SEM,-,65,cached,0.0931454473223681
+Table_1.XLSX,Latency wave 8K,N4,SEM,+,65,cached,0.066340730301834
+Table_1.XLSX,Latency wave 8K,O4,SEM,-,60,cached,0.0854341326743312
+Table_1.XLSX,Latency wave 8K,P4,SEM,+,60,cached,0.0919993530748101
+Table_1.XLSX,Latency wave 8K,Q4,SEM,-,55,cached,0.0987657587827929
+Table_1.XLSX,Latency wave 8K,R4,SEM,+,55,cached,0.0765267799845304
+Table_1.XLSX,Latency wave 8K,S4,SEM,-,50,cached,0.0625899868855501
+Table_1.XLSX,Latency wave 8K,T4,SEM,+,50,cached,0.0904861944949212
+Table_1.XLSX,Latency wave 8K,U4,SEM,-,45,cached,0.062107508272239
+Table_1.XLSX,Latency wave 8K,V4,SEM,+,45,cached,0.0799436540701447
+Table_1.XLSX,Latency wave 8K,W4,SEM,-,40,cached,0.0793349688083081
+Table_1.XLSX,Latency wave 8K,X4,SEM,+,40,cached,0.0831288516551627
+Table_1.XLSX,Latency wave 8K,C5,SD,-,90,cached,0.546292276296585
+Table_1.XLSX,Latency wave 8K,D5,SD,+,90,cached,0.830357382287193
+Table_1.XLSX,Latency wave 8K,E5,SD,-,85,cached,0.554493897703645
+Table_1.XLSX,Latency wave 8K,F5,SD,+,85,cached,0.919590858210119
+Table_1.XLSX,Latency wave 8K,G5,SD,-,80,cached,0.48733715912771
+Table_1.XLSX,Latency wave 8K,H5,SD,+,80,cached,0.452750222252845
+Table_1.XLSX,Latency wave 8K,I5,SD,-,75,cached,0.277932120238278
+Table_1.XLSX,Latency wave 8K,J5,SD,+,75,cached,0.562490033663722
+Table_1.XLSX,Latency wave 8K,K5,SD,-,70,cached,0.348763115383743
+Table_1.XLSX,Latency wave 8K,L5,SD,+,70,cached,0.223481639974729
+Table_1.XLSX,Latency wave 8K,M5,SD,-,65,cached,0.456317635606183
+Table_1.XLSX,Latency wave 8K,N5,SD,+,65,cached,0.325001876806175
+Table_1.XLSX,Latency wave 8K,O5,SD,-,60,cached,0.418540063338705
+Table_1.XLSX,Latency wave 8K,P5,SD,+,60,cached,0.450702943398871
+Table_1.XLSX,Latency wave 8K,Q5,SD,-,55,cached,0.483851426153298
+Table_1.XLSX,Latency wave 8K,R5,SD,+,55,cached,0.374903125240664
+Table_1.XLSX,Latency wave 8K,S5,SD,-,50,cached,0.306627061754177
+Table_1.XLSX,Latency wave 8K,T5,SD,+,50,cached,0.443290010557587
+Table_1.XLSX,Latency wave 8K,U5,SD,-,45,cached,0.304263408925341
+Table_1.XLSX,Latency wave 8K,V5,SD,+,45,cached,0.391642321290851
+Table_1.XLSX,Latency wave 8K,W5,SD,-,40,cached,0.388660384679953
+Table_1.XLSX,Latency wave 8K,X5,SD,+,40,cached,0.407246538917328
+Table_1.XLSX,Latency wave 8K,C6,sample1,-,90,sample,1.2902
+Table_1.XLSX,Latency wave 8K,D6,sample1,+,90,sample,0.6597
+Table_1.XLSX,Latency wave 8K,E6,sample1,-,85,sample,1.7606
+Table_1.XLSX,Latency wave 8K,F6,sample1,+,85,sample,0.9326
+Table_1.XLSX,Latency wave 8K,G6,sample1,-,80,sample,1.8221
+Table_1.XLSX,Latency wave 8K,H6,sample1,+,80,sample,1.8854
+Table_1.XLSX,Latency wave 8K,I6,sample1,-,75,sample,2.0013
+Table_1.XLSX,Latency wave 8K,J6,sample1,+,75,sample,2.0566
+Table_1.XLSX,Latency wave 8K,K6,sample1,-,70,sample,2.471
+Table_1.XLSX,Latency wave 8K,L6,sample1,+,70,sample,2.1641
+Table_1.XLSX,Latency wave 8K,M6,sample1,-,65,sample,2.2835
+Table_1.XLSX,Latency wave 8K,N6,sample1,+,65,sample,1.7948
+Table_1.XLSX,Latency wave 8K,O6,sample1,-,60,sample,2.7662
+Table_1.XLSX,Latency wave 8K,P6,sample1,+,60,sample,2.1341
+Table_1.XLSX,Latency wave 8K,Q6,sample1,-,55,sample,2.1728
+Table_1.XLSX,Latency wave 8K,R6,sample1,+,55,sample,2.5291
+Table_1.XLSX,Latency wave 8K,S6,sample1,-,50,sample,2.4951
+Table_1.XLSX,Latency wave 8K,T6,sample1,+,50,sample,2.5998
+Table_1.XLSX,Latency wave 8K,U6,sample1,-,45,sample,2.7765
+Table_1.XLSX,Latency wave 8K,V6,sample1,+,45,sample,1.9952
+Table_1.XLSX,Latency wave 8K,W6,sample1,-,40,sample,1.6605
+Table_1.XLSX,Latency wave 8K,X6,sample1,+,40,sample,2.2642
+Table_1.XLSX,Latency wave 8K,C7,sample2,-,90,sample,1.9914
+Table_1.XLSX,Latency wave 8K,D7,sample2,+,90,sample,0.786
+Table_1.XLSX,Latency wave 8K,E7,sample2,-,85,sample,1.8215
+Table_1.XLSX,Latency wave 8K,F7,sample2,+,85,sample,1.1663
+Table_1.XLSX,Latency wave 8K,G7,sample2,-,80,sample,2.0775
+Table_1.XLSX,Latency wave 8K,H7,sample2,+,80,sample,1.6824
+Table_1.XLSX,Latency wave 8K,I7,sample2,-,75,sample,1.8343
+Table_1.XLSX,Latency wave 8K,J7,sample2,+,75,sample,1.759
+Table_1.XLSX,Latency wave 8K,K7,sample2,-,70,sample,2.4632
+Table_1.XLSX,Latency wave 8K,L7,sample2,+,70,sample,1.9912
+Table_1.XLSX,Latency wave 8K,M7,sample2,-,65,sample,2.3261
+Table_1.XLSX,Latency wave 8K,N7,sample2,+,65,sample,1.877
+Table_1.XLSX,Latency wave 8K,O7,sample2,-,60,sample,3.1281
+Table_1.XLSX,Latency wave 8K,P7,sample2,+,60,sample,2.3813
+Table_1.XLSX,Latency wave 8K,Q7,sample2,-,55,sample,3.0685
+Table_1.XLSX,Latency wave 8K,R7,sample2,+,55,sample,1.7359
+Table_1.XLSX,Latency wave 8K,S7,sample2,-,50,sample,2.5551
+Table_1.XLSX,Latency wave 8K,T7,sample2,+,50,sample,2.3118
+Table_1.XLSX,Latency wave 8K,U7,sample2,-,45,sample,2.7201
+Table_1.XLSX,Latency wave 8K,V7,sample2,+,45,sample,1.6467
+Table_1.XLSX,Latency wave 8K,W7,sample2,-,40,sample,2.21
+Table_1.XLSX,Latency wave 8K,X7,sample2,+,40,sample,3.0432
+Table_1.XLSX,Latency wave 8K,C8,sample3,-,90,sample,1.6807
+Table_1.XLSX,Latency wave 8K,D8,sample3,+,90,sample,2.1615
+Table_1.XLSX,Latency wave 8K,E8,sample3,-,85,sample,2.2806
+Table_1.XLSX,Latency wave 8K,F8,sample3,+,85,sample,2.6833
+Table_1.XLSX,Latency wave 8K,G8,sample3,-,80,sample,2.4276
+Table_1.XLSX,Latency wave 8K,H8,sample3,+,80,sample,1.6366
+Table_1.XLSX,Latency wave 8K,I8,sample3,-,75,sample,2.0441
+Table_1.XLSX,Latency wave 8K,J8,sample3,+,75,sample,2.1663
+Table_1.XLSX,Latency wave 8K,K8,sample3,-,70,sample,2.0848
+Table_1.XLSX,Latency wave 8K,L8,sample3,+,70,sample,1.9338
+Table_1.XLSX,Latency wave 8K,M8,sample3,-,65,sample,2.6256
+Table_1.XLSX,Latency wave 8K,N8,sample3,+,65,sample,1.8888
+Table_1.XLSX,Latency wave 8K,O8,sample3,-,60,sample,2.5166
+Table_1.XLSX,Latency wave 8K,P8,sample3,+,60,sample,2.173
+Table_1.XLSX,Latency wave 8K,Q8,sample3,-,55,sample,2.7374
+Table_1.XLSX,Latency wave 8K,R8,sample3,+,55,sample,1.6524
+Table_1.XLSX,Latency wave 8K,S8,sample3,-,50,sample,2.0386
+Table_1.XLSX,Latency wave 8K,T8,sample3,+,50,sample,2.5633
+Table_1.XLSX,Latency wave 8K,U8,sample3,-,45,sample,2.1547
+Table_1.XLSX,Latency wave 8K,V8,sample3,+,45,sample,2.6512
+Table_1.XLSX,Latency wave 8K,W8,sample3,-,40,sample,2.7221
+Table_1.XLSX,Latency wave 8K,X8,sample3,+,40,sample,2.2274
+Table_1.XLSX,Latency wave 8K,C9,sample4,-,90,sample,2.145
+Table_1.XLSX,Latency wave 8K,D9,sample4,+,90,sample,0.9715
+Table_1.XLSX,Latency wave 8K,E9,sample4,-,85,sample,3.1801
+Table_1.XLSX,Latency wave 8K,F9,sample4,+,85,sample,1.917
+Table_1.XLSX,Latency wave 8K,G9,sample4,-,80,sample,2.5746
+Table_1.XLSX,Latency wave 8K,H9,sample4,+,80,sample,1.7656
+Table_1.XLSX,Latency wave 8K,I9,sample4,-,75,sample,1.9944
+Table_1.XLSX,Latency wave 8K,J9,sample4,+,75,sample,2.1282
+Table_1.XLSX,Latency wave 8K,K9,sample4,-,70,sample,1.7592
+Table_1.XLSX,Latency wave 8K,L9,sample4,+,70,sample,1.9416
+Table_1.XLSX,Latency wave 8K,M9,sample4,-,65,sample,1.8558
+Table_1.XLSX,Latency wave 8K,N9,sample4,+,65,sample,2.3523
+Table_1.XLSX,Latency wave 8K,O9,sample4,-,60,sample,2.5954
+Table_1.XLSX,Latency wave 8K,P9,sample4,+,60,sample,2.0492
+Table_1.XLSX,Latency wave 8K,Q9,sample4,-,55,sample,3.026
+Table_1.XLSX,Latency wave 8K,R9,sample4,+,55,sample,2.3738
+Table_1.XLSX,Latency wave 8K,S9,sample4,-,50,sample,2.8564
+Table_1.XLSX,Latency wave 8K,T9,sample4,+,50,sample,1.1576
+Table_1.XLSX,Latency wave 8K,U9,sample4,-,45,sample,2.1618
+Table_1.XLSX,Latency wave 8K,V9,sample4,+,45,sample,1.5609
+Table_1.XLSX,Latency wave 8K,W9,sample4,-,40,sample,3.1021
+Table_1.XLSX,Latency wave 8K,X9,sample4,+,40,sample,2.0161
+Table_1.XLSX,Latency wave 8K,C10,sample5,-,90,sample,0.4966
+Table_1.XLSX,Latency wave 8K,D10,sample5,+,90,sample,1.9393
+Table_1.XLSX,Latency wave 8K,E10,sample5,-,85,sample,1.3789
+Table_1.XLSX,Latency wave 8K,F10,sample5,+,85,sample,1.6695
+Table_1.XLSX,Latency wave 8K,G10,sample5,-,80,sample,1.7679
+Table_1.XLSX,Latency wave 8K,H10,sample5,+,80,sample,2.3724
+Table_1.XLSX,Latency wave 8K,I10,sample5,-,75,sample,1.9275
+Table_1.XLSX,Latency wave 8K,J10,sample5,+,75,sample,2.2363
+Table_1.XLSX,Latency wave 8K,K10,sample5,-,70,sample,2.3999
+Table_1.XLSX,Latency wave 8K,L10,sample5,+,70,sample,1.6696
+Table_1.XLSX,Latency wave 8K,M10,sample5,-,65,sample,2.366
+Table_1.XLSX,Latency wave 8K,N10,sample5,+,65,sample,2.2169
+Table_1.XLSX,Latency wave 8K,O10,sample5,-,60,sample,2.0444
+Table_1.XLSX,Latency wave 8K,P10,sample5,+,60,sample,1.9714
+Table_1.XLSX,Latency wave 8K,Q10,sample5,-,55,sample,2.357
+Table_1.XLSX,Latency wave 8K,R10,sample5,+,55,sample,2.0482
+Table_1.XLSX,Latency wave 8K,S10,sample5,-,50,sample,2.3607
+Table_1.XLSX,Latency wave 8K,T10,sample5,+,50,sample,1.8507
+Table_1.XLSX,Latency wave 8K,U10,sample5,-,45,sample,2.9213
+Table_1.XLSX,Latency wave 8K,V10,sample5,+,45,sample,2.6186
+Table_1.XLSX,Latency wave 8K,W10,sample5,-,40,sample,2.1608
+Table_1.XLSX,Latency wave 8K,X10,sample5,+,40,sample,2.5419
+Table_1.XLSX,Latency wave 8K,C11,sample6,-,90,sample,1.8838
+Table_1.XLSX,Latency wave 8K,D11,sample6,+,90,sample,0.5834
+Table_1.XLSX,Latency wave 8K,E11,sample6,-,85,sample,1.8409
+Table_1.XLSX,Latency wave 8K,F11,sample6,+,85,sample,0.9595
+Table_1.XLSX,Latency wave 8K,G11,sample6,-,80,sample,2.7158
+Table_1.XLSX,Latency wave 8K,H11,sample6,+,80,sample,1.1336
+Table_1.XLSX,Latency wave 8K,I11,sample6,-,75,sample,1.9834
+Table_1.XLSX,Latency wave 8K,J11,sample6,+,75,sample,1.9584
+Table_1.XLSX,Latency wave 8K,K11,sample6,-,70,sample,2.4641
+Table_1.XLSX,Latency wave 8K,L11,sample6,+,70,sample,1.7734
+Table_1.XLSX,Latency wave 8K,M11,sample6,-,65,sample,1.7816
+Table_1.XLSX,Latency wave 8K,N11,sample6,+,65,sample,2.0074
+Table_1.XLSX,Latency wave 8K,O11,sample6,-,60,sample,1.8889
+Table_1.XLSX,Latency wave 8K,P11,sample6,+,60,sample,1.6768
+Table_1.XLSX,Latency wave 8K,Q11,sample6,-,55,sample,2.6056
+Table_1.XLSX,Latency wave 8K,R11,sample6,+,55,sample,1.9224
+Table_1.XLSX,Latency wave 8K,S11,sample6,-,50,sample,1.7418
+Table_1.XLSX,Latency wave 8K,T11,sample6,+,50,sample,2.3047
+Table_1.XLSX,Latency wave 8K,U11,sample6,-,45,sample,2.6076
+Table_1.XLSX,Latency wave 8K,V11,sample6,+,45,sample,2.2987
+Table_1.XLSX,Latency wave 8K,W11,sample6,-,40,sample,3.2339
+Table_1.XLSX,Latency wave 8K,X11,sample6,+,40,sample,2.7164
+Table_1.XLSX,Latency wave 8K,C12,sample7,-,90,sample,1.6712
+Table_1.XLSX,Latency wave 8K,D12,sample7,+,90,sample,1.4728
+Table_1.XLSX,Latency wave 8K,E12,sample7,-,85,sample,2.2038
+Table_1.XLSX,Latency wave 8K,F12,sample7,+,85,sample,2.4868
+Table_1.XLSX,Latency wave 8K,G12,sample7,-,80,sample,1.7438
+Table_1.XLSX,Latency wave 8K,H12,sample7,+,80,sample,2.1118
+Table_1.XLSX,Latency wave 8K,I12,sample7,-,75,sample,2.2272
+Table_1.XLSX,Latency wave 8K,J12,sample7,+,75,sample,2.3948
+Table_1.XLSX,Latency wave 8K,K12,sample7,-,70,sample,2.503
+Table_1.XLSX,Latency wave 8K,L12,sample7,+,70,sample,2.345
+Table_1.XLSX,Latency wave 8K,M12,sample7,-,65,sample,2.5774
+Table_1.XLSX,Latency wave 8K,N12,sample7,+,65,sample,1.8468
+Table_1.XLSX,Latency wave 8K,O12,sample7,-,60,sample,2.265
+Table_1.XLSX,Latency wave 8K,P12,sample7,+,60,sample,2.8493
+Table_1.XLSX,Latency wave 8K,Q12,sample7,-,55,sample,1.6253
+Table_1.XLSX,Latency wave 8K,R12,sample7,+,55,sample,1.4012
+Table_1.XLSX,Latency wave 8K,S12,sample7,-,50,sample,2.4248
+Table_1.XLSX,Latency wave 8K,T12,sample7,+,50,sample,2.9935
+Table_1.XLSX,Latency wave 8K,U12,sample7,-,45,sample,2.209
+Table_1.XLSX,Latency wave 8K,V12,sample7,+,45,sample,2.5538
+Table_1.XLSX,Latency wave 8K,W12,sample7,-,40,sample,3.0203
+Table_1.XLSX,Latency wave 8K,X12,sample7,+,40,sample,2.2773
+Table_1.XLSX,Latency wave 8K,C13,sample8,-,90,sample,2.1375
+Table_1.XLSX,Latency wave 8K,D13,sample8,+,90,sample,1.079
+Table_1.XLSX,Latency wave 8K,E13,sample8,-,85,sample,2.3179
+Table_1.XLSX,Latency wave 8K,F13,sample8,+,85,sample,0.9129
+Table_1.XLSX,Latency wave 8K,G13,sample8,-,80,sample,2.5599
+Table_1.XLSX,Latency wave 8K,H13,sample8,+,80,sample,1.2862
+Table_1.XLSX,Latency wave 8K,I13,sample8,-,75,sample,2.0855
+Table_1.XLSX,Latency wave 8K,J13,sample8,+,75,sample,2.0696
+Table_1.XLSX,Latency wave 8K,K13,sample8,-,70,sample,1.8855
+Table_1.XLSX,Latency wave 8K,L13,sample8,+,70,sample,2.2658
+Table_1.XLSX,Latency wave 8K,M13,sample8,-,65,sample,2.9922
+Table_1.XLSX,Latency wave 8K,N13,sample8,+,65,sample,2.096
+Table_1.XLSX,Latency wave 8K,O13,sample8,-,60,sample,2.6014
+Table_1.XLSX,Latency wave 8K,P13,sample8,+,60,sample,2.6467
+Table_1.XLSX,Latency wave 8K,Q13,sample8,-,55,sample,1.7875
+Table_1.XLSX,Latency wave 8K,R13,sample8,+,55,sample,2.0053
+Table_1.XLSX,Latency wave 8K,S13,sample8,-,50,sample,2.7585
+Table_1.XLSX,Latency wave 8K,T13,sample8,+,50,sample,1.899
+Table_1.XLSX,Latency wave 8K,U13,sample8,-,45,sample,1.8806
+Table_1.XLSX,Latency wave 8K,V13,sample8,+,45,sample,2.0393
+Table_1.XLSX,Latency wave 8K,W13,sample8,-,40,sample,2.7762
+Table_1.XLSX,Latency wave 8K,X13,sample8,+,40,sample,2.2082
+Table_1.XLSX,Latency wave 8K,C14,sample9,-,90,sample,1.3173
+Table_1.XLSX,Latency wave 8K,D14,sample9,+,90,sample,2.275
+Table_1.XLSX,Latency wave 8K,E14,sample9,-,85,sample,2.0786
+Table_1.XLSX,Latency wave 8K,F14,sample9,+,85,sample,2.0526
+Table_1.XLSX,Latency wave 8K,G14,sample9,-,80,sample,1.7497
+Table_1.XLSX,Latency wave 8K,H14,sample9,+,80,sample,1.8474
+Table_1.XLSX,Latency wave 8K,I14,sample9,-,75,sample,1.7845
+Table_1.XLSX,Latency wave 8K,J14,sample9,+,75,sample,1.7639
+Table_1.XLSX,Latency wave 8K,K14,sample9,-,70,sample,2.0247
+Table_1.XLSX,Latency wave 8K,L14,sample9,+,70,sample,2.5342
+Table_1.XLSX,Latency wave 8K,M14,sample9,-,65,sample,2.4905
+Table_1.XLSX,Latency wave 8K,N14,sample9,+,65,sample,1.9163
+Table_1.XLSX,Latency wave 8K,O14,sample9,-,60,sample,3.1855
+Table_1.XLSX,Latency wave 8K,P14,sample9,+,60,sample,2.2219
+Table_1.XLSX,Latency wave 8K,Q14,sample9,-,55,sample,2.355
+Table_1.XLSX,Latency wave 8K,R14,sample9,+,55,sample,2.6409
+Table_1.XLSX,Latency wave 8K,S14,sample9,-,50,sample,2.0094
+Table_1.XLSX,Latency wave 8K,T14,sample9,+,50,sample,2.6833
+Table_1.XLSX,Latency wave 8K,U14,sample9,-,45,sample,2.4939
+Table_1.XLSX,Latency wave 8K,V14,sample9,+,45,sample,2.5147
+Table_1.XLSX,Latency wave 8K,W14,sample9,-,40,sample,2.3281
+Table_1.XLSX,Latency wave 8K,X14,sample9,+,40,sample,2.7321
+Table_1.XLSX,Latency wave 8K,C15,sample10,-,90,sample,1.8387
+Table_1.XLSX,Latency wave 8K,D15,sample10,+,90,sample,1.8375
+Table_1.XLSX,Latency wave 8K,E15,sample10,-,85,sample,2.4546
+Table_1.XLSX,Latency wave 8K,F15,sample10,+,85,sample,1.3735
+Table_1.XLSX,Latency wave 8K,G15,sample10,-,80,sample,1.927
+Table_1.XLSX,Latency wave 8K,H15,sample10,+,80,sample,1.9539
+Table_1.XLSX,Latency wave 8K,I15,sample10,-,75,sample,2.3897
+Table_1.XLSX,Latency wave 8K,J15,sample10,+,75,sample,2.0584
+Table_1.XLSX,Latency wave 8K,K15,sample10,-,70,sample,2.4415
+Table_1.XLSX,Latency wave 8K,L15,sample10,+,70,sample,2.3566
+Table_1.XLSX,Latency wave 8K,M15,sample10,-,65,sample,1.8159
+Table_1.XLSX,Latency wave 8K,N15,sample10,+,65,sample,2.6166
+Table_1.XLSX,Latency wave 8K,O15,sample10,-,60,sample,2.4073
+Table_1.XLSX,Latency wave 8K,P15,sample10,+,60,sample,2.1465
+Table_1.XLSX,Latency wave 8K,Q15,sample10,-,55,sample,1.9292
+Table_1.XLSX,Latency wave 8K,R15,sample10,+,55,sample,2.038
+Table_1.XLSX,Latency wave 8K,S15,sample10,-,50,sample,2.2001
+Table_1.XLSX,Latency wave 8K,T15,sample10,+,50,sample,2.0625
+Table_1.XLSX,Latency wave 8K,U15,sample10,-,45,sample,2.1901
+Table_1.XLSX,Latency wave 8K,V15,sample10,+,45,sample,2.6758
+Table_1.XLSX,Latency wave 8K,W15,sample10,-,40,sample,2.4204
+Table_1.XLSX,Latency wave 8K,X15,sample10,+,40,sample,2.9744
+Table_1.XLSX,Latency wave 8K,C16,sample11,-,90,sample,2.747
+Table_1.XLSX,Latency wave 8K,D16,sample11,+,90,sample,2.0478
+Table_1.XLSX,Latency wave 8K,E16,sample11,-,85,sample,0.9113
+Table_1.XLSX,Latency wave 8K,F16,sample11,+,85,sample,1.894
+Table_1.XLSX,Latency wave 8K,G16,sample11,-,80,sample,0.8955
+Table_1.XLSX,Latency wave 8K,H16,sample11,+,80,sample,2.6071
+Table_1.XLSX,Latency wave 8K,I16,sample11,-,75,sample,2.1438
+Table_1.XLSX,Latency wave 8K,J16,sample11,+,75,sample,2.379
+Table_1.XLSX,Latency wave 8K,K16,sample11,-,70,sample,2.4201
+Table_1.XLSX,Latency wave 8K,L16,sample11,+,70,sample,2.1599
+Table_1.XLSX,Latency wave 8K,M16,sample11,-,65,sample,2.2441
+Table_1.XLSX,Latency wave 8K,N16,sample11,+,65,sample,1.61
+Table_1.XLSX,Latency wave 8K,O16,sample11,-,60,sample,1.9082
+Table_1.XLSX,Latency wave 8K,P16,sample11,+,60,sample,2.7019
+Table_1.XLSX,Latency wave 8K,Q16,sample11,-,55,sample,1.6718
+Table_1.XLSX,Latency wave 8K,R16,sample11,+,55,sample,2.2977
+Table_1.XLSX,Latency wave 8K,S16,sample11,-,50,sample,2.8462
+Table_1.XLSX,Latency wave 8K,T16,sample11,+,50,sample,1.5573
+Table_1.XLSX,Latency wave 8K,U16,sample11,-,45,sample,1.9595
+Table_1.XLSX,Latency wave 8K,V16,sample11,+,45,sample,2.3899
+Table_1.XLSX,Latency wave 8K,W16,sample11,-,40,sample,3.1235
+Table_1.XLSX,Latency wave 8K,X16,sample11,+,40,sample,2.2089
+Table_1.XLSX,Latency wave 8K,C17,sample12,-,90,sample,1.5676
+Table_1.XLSX,Latency wave 8K,D17,sample12,+,90,sample,0.9131
+Table_1.XLSX,Latency wave 8K,E17,sample12,-,85,sample,1.7625
+Table_1.XLSX,Latency wave 8K,F17,sample12,+,85,sample,1.4118
+Table_1.XLSX,Latency wave 8K,G17,sample12,-,80,sample,2.0824
+Table_1.XLSX,Latency wave 8K,H17,sample12,+,80,sample,1.445
+Table_1.XLSX,Latency wave 8K,I17,sample12,-,75,sample,2.2529
+Table_1.XLSX,Latency wave 8K,J17,sample12,+,75,sample,2.1969
+Table_1.XLSX,Latency wave 8K,K17,sample12,-,70,sample,2.4563
+Table_1.XLSX,Latency wave 8K,L17,sample12,+,70,sample,2.1033
+Table_1.XLSX,Latency wave 8K,M17,sample12,-,65,sample,2.0789
+Table_1.XLSX,Latency wave 8K,N17,sample12,+,65,sample,2.0114
+Table_1.XLSX,Latency wave 8K,O17,sample12,-,60,sample,1.9102
+Table_1.XLSX,Latency wave 8K,P17,sample12,+,60,sample,1.5607
+Table_1.XLSX,Latency wave 8K,Q17,sample12,-,55,sample,2.2136
+Table_1.XLSX,Latency wave 8K,R17,sample12,+,55,sample,2.0446
+Table_1.XLSX,Latency wave 8K,S17,sample12,-,50,sample,2.6141
+Table_1.XLSX,Latency wave 8K,T17,sample12,+,50,sample,2.5231
+Table_1.XLSX,Latency wave 8K,U17,sample12,-,45,sample,2.3582
+Table_1.XLSX,Latency wave 8K,V17,sample12,+,45,sample,2.3653
+Table_1.XLSX,Latency wave 8K,W17,sample12,-,40,sample,2.9556
+Table_1.XLSX,Latency wave 8K,X17,sample12,+,40,sample,2.5895
+Table_1.XLSX,Latency wave 8K,C18,sample13,-,90,sample,2.6508
+Table_1.XLSX,Latency wave 8K,D18,sample13,+,90,sample,0.8793
+Table_1.XLSX,Latency wave 8K,E18,sample13,-,85,sample,1.4994
+Table_1.XLSX,Latency wave 8K,F18,sample13,+,85,sample,0.6649
+Table_1.XLSX,Latency wave 8K,G18,sample13,-,80,sample,1.8359
+Table_1.XLSX,Latency wave 8K,H18,sample13,+,80,sample,1.8693
+Table_1.XLSX,Latency wave 8K,I18,sample13,-,75,sample,2.8728
+Table_1.XLSX,Latency wave 8K,J18,sample13,+,75,sample,1.7357
+Table_1.XLSX,Latency wave 8K,K18,sample13,-,70,sample,1.9382
+Table_1.XLSX,Latency wave 8K,L18,sample13,+,70,sample,1.791
+Table_1.XLSX,Latency wave 8K,M18,sample13,-,65,sample,1.7952
+Table_1.XLSX,Latency wave 8K,N18,sample13,+,65,sample,1.7926
+Table_1.XLSX,Latency wave 8K,O18,sample13,-,60,sample,1.8507
+Table_1.XLSX,Latency wave 8K,P18,sample13,+,60,sample,1.1576
+Table_1.XLSX,Latency wave 8K,Q18,sample13,-,55,sample,2.7114
+Table_1.XLSX,Latency wave 8K,R18,sample13,+,55,sample,2.3903
+Table_1.XLSX,Latency wave 8K,S18,sample13,-,50,sample,2.2009
+Table_1.XLSX,Latency wave 8K,T18,sample13,+,50,sample,2.0951
+Table_1.XLSX,Latency wave 8K,U18,sample13,-,45,sample,2.3991
+Table_1.XLSX,Latency wave 8K,V18,sample13,+,45,sample,2.3118
+Table_1.XLSX,Latency wave 8K,W18,sample13,-,40,sample,2.5263
+Table_1.XLSX,Latency wave 8K,X18,sample13,+,40,sample,1.5429
+Table_1.XLSX,Latency wave 8K,C19,sample14,-,90,sample,2.2022
+Table_1.XLSX,Latency wave 8K,D19,sample14,+,90,sample,0.8237
+Table_1.XLSX,Latency wave 8K,E19,sample14,-,85,sample,2.6617
+Table_1.XLSX,Latency wave 8K,F19,sample14,+,85,sample,1.1392
+Table_1.XLSX,Latency wave 8K,G19,sample14,-,80,sample,2.2976
+Table_1.XLSX,Latency wave 8K,H19,sample14,+,80,sample,2.5563
+Table_1.XLSX,Latency wave 8K,I19,sample14,-,75,sample,2.0685
+Table_1.XLSX,Latency wave 8K,J19,sample14,+,75,sample,2.4556
+Table_1.XLSX,Latency wave 8K,K19,sample14,-,70,sample,2.4497
+Table_1.XLSX,Latency wave 8K,L19,sample14,+,70,sample,2.0099
+Table_1.XLSX,Latency wave 8K,M19,sample14,-,65,sample,1.9223
+Table_1.XLSX,Latency wave 8K,N19,sample14,+,65,sample,2.5908
+Table_1.XLSX,Latency wave 8K,O19,sample14,-,60,sample,2.5573
+Table_1.XLSX,Latency wave 8K,P19,sample14,+,60,sample,1.9563
+Table_1.XLSX,Latency wave 8K,Q19,sample14,-,55,sample,2.0826
+Table_1.XLSX,Latency wave 8K,R19,sample14,+,55,sample,2.2453
+Table_1.XLSX,Latency wave 8K,S19,sample14,-,50,sample,2.1333
+Table_1.XLSX,Latency wave 8K,T19,sample14,+,50,sample,2.3749
+Table_1.XLSX,Latency wave 8K,U19,sample14,-,45,sample,2.4419
+Table_1.XLSX,Latency wave 8K,V19,sample14,+,45,sample,2.2467
+Table_1.XLSX,Latency wave 8K,W19,sample14,-,40,sample,2.4753
+Table_1.XLSX,Latency wave 8K,X19,sample14,+,40,sample,2.0187
+Table_1.XLSX,Latency wave 8K,C20,sample15,-,90,sample,1.8369
+Table_1.XLSX,Latency wave 8K,D20,sample15,+,90,sample,2.6866
+Table_1.XLSX,Latency wave 8K,E20,sample15,-,85,sample,2.0485
+Table_1.XLSX,Latency wave 8K,F20,sample15,+,85,sample,1.0378
+Table_1.XLSX,Latency wave 8K,G20,sample15,-,80,sample,2.6286
+Table_1.XLSX,Latency wave 8K,H20,sample15,+,80,sample,1.4019
+Table_1.XLSX,Latency wave 8K,I20,sample15,-,75,sample,2.3302
+Table_1.XLSX,Latency wave 8K,J20,sample15,+,75,sample,2.2138
+Table_1.XLSX,Latency wave 8K,K20,sample15,-,70,sample,2.3184
+Table_1.XLSX,Latency wave 8K,L20,sample15,+,70,sample,2.1478
+Table_1.XLSX,Latency wave 8K,M20,sample15,-,65,sample,3.6117
+Table_1.XLSX,Latency wave 8K,N20,sample15,+,65,sample,2.4107
+Table_1.XLSX,Latency wave 8K,O20,sample15,-,60,sample,2.4527
+Table_1.XLSX,Latency wave 8K,P20,sample15,+,60,sample,1.9149
+Table_1.XLSX,Latency wave 8K,Q20,sample15,-,55,sample,2.1991
+Table_1.XLSX,Latency wave 8K,R20,sample15,+,55,sample,2.7909
+Table_1.XLSX,Latency wave 8K,S20,sample15,-,50,sample,2.4745
+Table_1.XLSX,Latency wave 8K,T20,sample15,+,50,sample,2.476
+Table_1.XLSX,Latency wave 8K,U20,sample15,-,45,sample,2.145
+Table_1.XLSX,Latency wave 8K,V20,sample15,+,45,sample,2.3652
+Table_1.XLSX,Latency wave 8K,W20,sample15,-,40,sample,3.0235
+Table_1.XLSX,Latency wave 8K,X20,sample15,+,40,sample,2.0377
+Table_1.XLSX,Latency wave 8K,C21,sample16,-,90,sample,1.6025
+Table_1.XLSX,Latency wave 8K,D21,sample16,+,90,sample,2.3123
+Table_1.XLSX,Latency wave 8K,E21,sample16,-,85,sample,0.8747
+Table_1.XLSX,Latency wave 8K,F21,sample16,+,85,sample,3.9603
+Table_1.XLSX,Latency wave 8K,G21,sample16,-,80,sample,2.1487
+Table_1.XLSX,Latency wave 8K,H21,sample16,+,80,sample,1.0909
+Table_1.XLSX,Latency wave 8K,I21,sample16,-,75,sample,1.875
+Table_1.XLSX,Latency wave 8K,J21,sample16,+,75,sample,2.1166
+Table_1.XLSX,Latency wave 8K,K21,sample16,-,70,sample,2.4171
+Table_1.XLSX,Latency wave 8K,L21,sample16,+,70,sample,2.0922
+Table_1.XLSX,Latency wave 8K,M21,sample16,-,65,sample,2.0058
+Table_1.XLSX,Latency wave 8K,N21,sample16,+,65,sample,1.9464
+Table_1.XLSX,Latency wave 8K,O21,sample16,-,60,sample,2.3591
+Table_1.XLSX,Latency wave 8K,P21,sample16,+,60,sample,2.8619
+Table_1.XLSX,Latency wave 8K,Q21,sample16,-,55,sample,3.2093
+Table_1.XLSX,Latency wave 8K,R21,sample16,+,55,sample,1.8676
+Table_1.XLSX,Latency wave 8K,S21,sample16,-,50,sample,2.4927
+Table_1.XLSX,Latency wave 8K,T21,sample16,+,50,sample,2.2009
+Table_1.XLSX,Latency wave 8K,U21,sample16,-,45,sample,2.4424
+Table_1.XLSX,Latency wave 8K,V21,sample16,+,45,sample,2.1563
+Table_1.XLSX,Latency wave 8K,W21,sample16,-,40,sample,2.6639
+Table_1.XLSX,Latency wave 8K,X21,sample16,+,40,sample,1.7456
+Table_1.XLSX,Latency wave 8K,C22,sample17,-,90,sample,2.273
+Table_1.XLSX,Latency wave 8K,D22,sample17,+,90,sample,1.9802
+Table_1.XLSX,Latency wave 8K,E22,sample17,-,85,sample,2.322
+Table_1.XLSX,Latency wave 8K,F22,sample17,+,85,sample,2.6173
+Table_1.XLSX,Latency wave 8K,G22,sample17,-,80,sample,1.7932
+Table_1.XLSX,Latency wave 8K,H22,sample17,+,80,sample,2.2719
+Table_1.XLSX,Latency wave 8K,I22,sample17,-,75,sample,2.1856
+Table_1.XLSX,Latency wave 8K,J22,sample17,+,75,sample,2.0947
+Table_1.XLSX,Latency wave 8K,K22,sample17,-,70,sample,1.4607
+Table_1.XLSX,Latency wave 8K,L22,sample17,+,70,sample,1.6537
+Table_1.XLSX,Latency wave 8K,M22,sample17,-,65,sample,2.529
+Table_1.XLSX,Latency wave 8K,N22,sample17,+,65,sample,2.073
+Table_1.XLSX,Latency wave 8K,O22,sample17,-,60,sample,2.4925
+Table_1.XLSX,Latency wave 8K,P22,sample17,+,60,sample,1.9586
+Table_1.XLSX,Latency wave 8K,Q22,sample17,-,55,sample,2.9895
+Table_1.XLSX,Latency wave 8K,R22,sample17,+,55,sample,2.4458
+Table_1.XLSX,Latency wave 8K,S22,sample17,-,50,sample,2.4256
+Table_1.XLSX,Latency wave 8K,T22,sample17,+,50,sample,2.7114
+Table_1.XLSX,Latency wave 8K,U22,sample17,-,45,sample,2.4206
+Table_1.XLSX,Latency wave 8K,V22,sample17,+,45,sample,1.6072
+Table_1.XLSX,Latency wave 8K,W22,sample17,-,40,sample,2.4179
+Table_1.XLSX,Latency wave 8K,X22,sample17,+,40,sample,2.3161
+Table_1.XLSX,Latency wave 8K,C23,sample18,-,90,sample,1.0804
+Table_1.XLSX,Latency wave 8K,D23,sample18,+,90,sample,1.1988
+Table_1.XLSX,Latency wave 8K,E23,sample18,-,85,sample,1.9849
+Table_1.XLSX,Latency wave 8K,F23,sample18,+,85,sample,1.2416
+Table_1.XLSX,Latency wave 8K,G23,sample18,-,80,sample,2.7479
+Table_1.XLSX,Latency wave 8K,H23,sample18,+,80,sample,1.7683
+Table_1.XLSX,Latency wave 8K,I23,sample18,-,75,sample,2.4255
+Table_1.XLSX,Latency wave 8K,J23,sample18,+,75,sample,2.0597
+Table_1.XLSX,Latency wave 8K,K23,sample18,-,70,sample,1.9277
+Table_1.XLSX,Latency wave 8K,L23,sample18,+,70,sample,1.9463
+Table_1.XLSX,Latency wave 8K,M23,sample18,-,65,sample,2.3135
+Table_1.XLSX,Latency wave 8K,N23,sample18,+,65,sample,2.3375
+Table_1.XLSX,Latency wave 8K,O23,sample18,-,60,sample,2.2625
+Table_1.XLSX,Latency wave 8K,P23,sample18,+,60,sample,1.6143
+Table_1.XLSX,Latency wave 8K,Q23,sample18,-,55,sample,1.9909
+Table_1.XLSX,Latency wave 8K,R23,sample18,+,55,sample,2.3604
+Table_1.XLSX,Latency wave 8K,S23,sample18,-,50,sample,2.0151
+Table_1.XLSX,Latency wave 8K,T23,sample18,+,50,sample,2.3903
+Table_1.XLSX,Latency wave 8K,U23,sample18,-,45,sample,2.3643
+Table_1.XLSX,Latency wave 8K,V23,sample18,+,45,sample,2.7266
+Table_1.XLSX,Latency wave 8K,W23,sample18,-,40,sample,2.4743
+Table_1.XLSX,Latency wave 8K,X23,sample18,+,40,sample,1.9642
+Table_1.XLSX,Latency wave 8K,C24,sample19,-,90,sample,1.098
+Table_1.XLSX,Latency wave 8K,D24,sample19,+,90,sample,0.9694
+Table_1.XLSX,Latency wave 8K,E24,sample19,-,85,sample,2.3077
+Table_1.XLSX,Latency wave 8K,F24,sample19,+,85,sample,3.1282
+Table_1.XLSX,Latency wave 8K,G24,sample19,-,80,sample,1.1953
+Table_1.XLSX,Latency wave 8K,H24,sample19,+,80,sample,2.8383
+Table_1.XLSX,Latency wave 8K,I24,sample19,-,75,sample,1.9578
+Table_1.XLSX,Latency wave 8K,J24,sample19,+,75,sample,2.0508
+Table_1.XLSX,Latency wave 8K,K24,sample19,-,70,sample,2.6622
+Table_1.XLSX,Latency wave 8K,L24,sample19,+,70,sample,1.8711
+Table_1.XLSX,Latency wave 8K,M24,sample19,-,65,sample,1.457
+Table_1.XLSX,Latency wave 8K,N24,sample19,+,65,sample,2.2734
+Table_1.XLSX,Latency wave 8K,O24,sample19,-,60,sample,2.0847
+Table_1.XLSX,Latency wave 8K,P24,sample19,+,60,sample,1.6887
+Table_1.XLSX,Latency wave 8K,Q24,sample19,-,55,sample,2.3055
+Table_1.XLSX,Latency wave 8K,R24,sample19,+,55,sample,1.6
+Table_1.XLSX,Latency wave 8K,S24,sample19,-,50,sample,2.3318
+Table_1.XLSX,Latency wave 8K,T24,sample19,+,50,sample,2.1504
+Table_1.XLSX,Latency wave 8K,U24,sample19,-,45,sample,2.4355
+Table_1.XLSX,Latency wave 8K,V24,sample19,+,45,sample,2.0435
+Table_1.XLSX,Latency wave 8K,W24,sample19,-,40,sample,2.6171
+Table_1.XLSX,Latency wave 8K,X24,sample19,+,40,sample,1.8885
+Table_1.XLSX,Latency wave 8K,C25,sample20,-,90,sample,2.6143
+Table_1.XLSX,Latency wave 8K,D25,sample20,+,90,sample,2.623
+Table_1.XLSX,Latency wave 8K,E25,sample20,-,85,sample,1.3855
+Table_1.XLSX,Latency wave 8K,F25,sample20,+,85,sample,3.3419
+Table_1.XLSX,Latency wave 8K,G25,sample20,-,80,sample,1.7183
+Table_1.XLSX,Latency wave 8K,H25,sample20,+,80,sample,1.4887
+Table_1.XLSX,Latency wave 8K,I25,sample20,-,75,sample,1.6865
+Table_1.XLSX,Latency wave 8K,J25,sample20,+,75,sample,1.8974
+Table_1.XLSX,Latency wave 8K,K25,sample20,-,70,sample,2.5348
+Table_1.XLSX,Latency wave 8K,L25,sample20,+,70,sample,2.3006
+Table_1.XLSX,Latency wave 8K,M25,sample20,-,65,sample,2.5479
+Table_1.XLSX,Latency wave 8K,N25,sample20,+,65,sample,1.3798
+Table_1.XLSX,Latency wave 8K,O25,sample20,-,60,sample,2.4753
+Table_1.XLSX,Latency wave 8K,P25,sample20,+,60,sample,2.1025
+Table_1.XLSX,Latency wave 8K,Q25,sample20,-,55,sample,1.4048
+Table_1.XLSX,Latency wave 8K,R25,sample20,+,55,sample,2.4258
+Table_1.XLSX,Latency wave 8K,S25,sample20,-,50,sample,2.5029
+Table_1.XLSX,Latency wave 8K,T25,sample20,+,50,sample,2.2664
+Table_1.XLSX,Latency wave 8K,U25,sample20,-,45,sample,2.2556
+Table_1.XLSX,Latency wave 8K,V25,sample20,+,45,sample,2.2603
+Table_1.XLSX,Latency wave 8K,W25,sample20,-,40,sample,2.165
+Table_1.XLSX,Latency wave 8K,X25,sample20,+,40,sample,2.7441
+Table_1.XLSX,Latency wave 8K,C26,sample21,-,90,sample,2.3564
+Table_1.XLSX,Latency wave 8K,D26,sample21,+,90,sample,2.2274
+Table_1.XLSX,Latency wave 8K,E26,sample21,-,85,sample,1.1338
+Table_1.XLSX,Latency wave 8K,F26,sample21,+,85,sample,1.5065
+Table_1.XLSX,Latency wave 8K,G26,sample21,-,80,sample,2.571
+Table_1.XLSX,Latency wave 8K,H26,sample21,+,80,sample,2.0157
+Table_1.XLSX,Latency wave 8K,I26,sample21,-,75,sample,2.6958
+Table_1.XLSX,Latency wave 8K,J26,sample21,+,75,sample,0.3323
+Table_1.XLSX,Latency wave 8K,K26,sample21,-,70,sample,1.6949
+Table_1.XLSX,Latency wave 8K,L26,sample21,+,70,sample,2.1766
+Table_1.XLSX,Latency wave 8K,M26,sample21,-,65,sample,2.469
+Table_1.XLSX,Latency wave 8K,N26,sample21,+,65,sample,1.6016
+Table_1.XLSX,Latency wave 8K,O26,sample21,-,60,sample,2.5348
+Table_1.XLSX,Latency wave 8K,P26,sample21,+,60,sample,2.5791
+Table_1.XLSX,Latency wave 8K,Q26,sample21,-,55,sample,2.5028
+Table_1.XLSX,Latency wave 8K,R26,sample21,+,55,sample,1.8787
+Table_1.XLSX,Latency wave 8K,S26,sample21,-,50,sample,2.8857
+Table_1.XLSX,Latency wave 8K,T26,sample21,+,50,sample,2.3062
+Table_1.XLSX,Latency wave 8K,U26,sample21,-,45,sample,2.9349
+Table_1.XLSX,Latency wave 8K,V26,sample21,+,45,sample,2.2341
+Table_1.XLSX,Latency wave 8K,W26,sample21,-,40,sample,2.2312
+Table_1.XLSX,Latency wave 8K,X26,sample21,+,40,sample,2.336
+Table_1.XLSX,Latency wave 8K,C27,sample22,-,90,sample,2.284
+Table_1.XLSX,Latency wave 8K,D27,sample22,+,90,sample,0.9516
+Table_1.XLSX,Latency wave 8K,E27,sample22,-,85,sample,2.4456
+Table_1.XLSX,Latency wave 8K,F27,sample22,+,85,sample,1.2782
+Table_1.XLSX,Latency wave 8K,G27,sample22,-,80,sample,1.6216
+Table_1.XLSX,Latency wave 8K,H27,sample22,+,80,sample,2.184
+Table_1.XLSX,Latency wave 8K,I27,sample22,-,75,sample,2.0825
+Table_1.XLSX,Latency wave 8K,J27,sample22,+,75,sample,1.0809
+Table_1.XLSX,Latency wave 8K,K27,sample22,-,70,sample,1.9784
+Table_1.XLSX,Latency wave 8K,L27,sample22,+,70,sample,2.0351
+Table_1.XLSX,Latency wave 8K,M27,sample22,-,65,sample,1.8346
+Table_1.XLSX,Latency wave 8K,N27,sample22,+,65,sample,2.0466
+Table_1.XLSX,Latency wave 8K,O27,sample22,-,60,sample,1.8885
+Table_1.XLSX,Latency wave 8K,P27,sample22,+,60,sample,1.2703
+Table_1.XLSX,Latency wave 8K,Q27,sample22,-,55,sample,2.3379
+Table_1.XLSX,Latency wave 8K,R27,sample22,+,55,sample,1.7624
+Table_1.XLSX,Latency wave 8K,S27,sample22,-,50,sample,2.842
+Table_1.XLSX,Latency wave 8K,T27,sample22,+,50,sample,1.4027
+Table_1.XLSX,Latency wave 8K,U27,sample22,-,45,sample,2.6185
+Table_1.XLSX,Latency wave 8K,V27,sample22,+,45,sample,2.5543
+Table_1.XLSX,Latency wave 8K,W27,sample22,-,40,sample,2.0896
+Table_1.XLSX,Latency wave 8K,X27,sample22,+,40,sample,2.7567
+Table_1.XLSX,Latency wave 8K,C28,sample23,-,90,sample,1.5185
+Table_1.XLSX,Latency wave 8K,D28,sample23,+,90,sample,3.1488
+Table_1.XLSX,Latency wave 8K,E28,sample23,-,85,sample,1.9374
+Table_1.XLSX,Latency wave 8K,F28,sample23,+,85,sample,0.1218
+Table_1.XLSX,Latency wave 8K,G28,sample23,-,80,sample,2.4221
+Table_1.XLSX,Latency wave 8K,H28,sample23,+,80,sample,1.9988
+Table_1.XLSX,Latency wave 8K,I28,sample23,-,75,sample,2.3801
+Table_1.XLSX,Latency wave 8K,J28,sample23,+,75,sample,0.3007
+Table_1.XLSX,Latency wave 8K,K28,sample23,-,70,sample,1.492
+Table_1.XLSX,Latency wave 8K,L28,sample23,+,70,sample,1.8858
+Table_1.XLSX,Latency wave 8K,M28,sample23,-,65,sample,1.9858
+Table_1.XLSX,Latency wave 8K,N28,sample23,+,65,sample,2.5534
+Table_1.XLSX,Latency wave 8K,O28,sample23,-,60,sample,1.3691
+Table_1.XLSX,Latency wave 8K,P28,sample23,+,60,sample,2.0904
+Table_1.XLSX,Latency wave 8K,Q28,sample23,-,55,sample,2.4519
+Table_1.XLSX,Latency wave 8K,R28,sample23,+,55,sample,2.2678
+Table_1.XLSX,Latency wave 8K,S28,sample23,-,50,sample,2.2426
+Table_1.XLSX,Latency wave 8K,T28,sample23,+,50,sample,2.1147
+Table_1.XLSX,Latency wave 8K,U28,sample23,-,45,sample,2.0797
+Table_1.XLSX,Latency wave 8K,V28,sample23,+,45,sample,2.9009
+Table_1.XLSX,Latency wave 8K,W28,sample23,-,40,sample,2.5402
+Table_1.XLSX,Latency wave 8K,X28,sample23,+,40,sample,2.4216
+Table_1.XLSX,Latency wave 8K,C29,sample24,-,90,sample,1.8385
+Table_1.XLSX,Latency wave 8K,D29,sample24,+,90,sample,3.4187
+Table_1.XLSX,Latency wave 8K,E29,sample24,-,85,sample,1.611
+Table_1.XLSX,Latency wave 8K,F29,sample24,+,85,sample,1.6618
+Table_1.XLSX,Latency wave 8K,G29,sample24,-,80,sample,1.5584
+Table_1.XLSX,Latency wave 8K,H29,sample24,+,80,sample,1.9208
+Table_1.XLSX,Latency wave 8K,I29,sample24,-,75,sample,2.0332
+Table_1.XLSX,Latency wave 8K,J29,sample24,+,75,sample,2.2248
+Table_1.XLSX,Latency wave 8K,K29,sample24,-,70,sample,2.258
+Table_1.XLSX,Latency wave 8K,L29,sample24,+,70,sample,1.8952
+Table_1.XLSX,Latency wave 8K,M29,sample24,-,65,sample,2.3084
+Table_1.XLSX,Latency wave 8K,N29,sample24,+,65,sample,2.3317
+Table_1.XLSX,Latency wave 8K,O29,sample24,-,60,sample,2.0375
+Table_1.XLSX,Latency wave 8K,P29,sample24,+,60,sample,1.9926
+Table_1.XLSX,Latency wave 8K,Q29,sample24,-,55,sample,2.8379
+Table_1.XLSX,Latency wave 8K,R29,sample24,+,55,sample,2.7702
+Table_1.XLSX,Latency wave 8K,S29,sample24,-,50,sample,2.1899
+Table_1.XLSX,Latency wave 8K,T29,sample24,+,50,sample,1.5429
+Table_1.XLSX,Latency wave 8K,U29,sample24,-,45,sample,3.0129
+Table_1.XLSX,Latency wave 8K,V29,sample24,+,45,sample,1.4258
+Table_1.XLSX,Latency wave 8K,W29,sample24,-,40,sample,2.3279
+Table_1.XLSX,Latency wave 8K,X29,sample24,+,40,sample,3.0424
+Table_1.XLSX,Latency wave 8K,C30,p-value,-,90,cached,0.401001046530254
+Table_1.XLSX,Latency wave 8K,E30,p-value,-,85,cached,0.380389612165147
+Table_1.XLSX,Latency wave 8K,G30,p-value,-,80,cached,0.373984239494161
+Table_1.XLSX,Latency wave 8K,I30,p-value,-,75,cached,0.127340805199635
+Table_1.XLSX,Latency wave 8K,K30,p-value,-,70,cached,0.0668457650313943
+Table_1.XLSX,Latency wave 8K,M30,p-value,-,65,cached,0.1295991806725
+Table_1.XLSX,Latency wave 8K,O30,p-value,-,60,cached,0.0206294718589267
+Table_1.XLSX,Latency wave 8K,Q30,p-value,-,55,cached,0.103810654156191
+Table_1.XLSX,Latency wave 8K,S30,p-value,-,50,cached,0.114110975676918
+Table_1.XLSX,Latency wave 8K,U30,p-value,-,45,cached,0.1778954245781
+Table_1.XLSX,Latency wave 8K,W30,p-value,-,40,cached,0.151424226530316
+Table_1.XLSX,Latency wave 16K,C3,Mean,-,90,cached,1.6742
+Table_1.XLSX,Latency wave 16K,D3,Mean,+,90,cached,1.5709625
+Table_1.XLSX,Latency wave 16K,E3,Mean,-,85,cached,1.72595833333333
+Table_1.XLSX,Latency wave 16K,F3,Mean,+,85,cached,1.6877375
+Table_1.XLSX,Latency wave 16K,G3,Mean,-,80,cached,1.78807916666667
+Table_1.XLSX,Latency wave 16K,H3,Mean,+,80,cached,1.70775833333333
+Table_1.XLSX,Latency wave 16K,I3,Mean,-,75,cached,1.7893625
+Table_1.XLSX,Latency wave 16K,J3,Mean,+,75,cached,1.72530833333333
+Table_1.XLSX,Latency wave 16K,K3,Mean,-,70,cached,1.816825
+Table_1.XLSX,Latency wave 16K,L3,Mean,+,70,cached,1.77241666666667
+Table_1.XLSX,Latency wave 16K,M3,Mean,-,65,cached,1.85540833333333
+Table_1.XLSX,Latency wave 16K,N3,Mean,+,65,cached,1.7866125
+Table_1.XLSX,Latency wave 16K,O3,Mean,-,60,cached,1.90838333333333
+Table_1.XLSX,Latency wave 16K,P3,Mean,+,60,cached,1.81927083333333
+Table_1.XLSX,Latency wave 16K,Q3,Mean,-,55,cached,1.95457916666667
+Table_1.XLSX,Latency wave 16K,R3,Mean,+,55,cached,1.93838333333333
+Table_1.XLSX,Latency wave 16K,S3,Mean,-,50,cached,1.99385416666667
+Table_1.XLSX,Latency wave 16K,T3,Mean,+,50,cached,1.94445
+Table_1.XLSX,Latency wave 16K,U3,Mean,-,45,cached,2.0069875
+Table_1.XLSX,Latency wave 16K,V3,Mean,+,45,cached,1.9804875
+Table_1.XLSX,Latency wave 16K,W3,Mean,-,40,cached,2.06350416666667
+Table_1.XLSX,Latency wave 16K,X3,Mean,+,40,cached,1.99585833333333
+Table_1.XLSX,Latency wave 16K,C4,SEM,-,90,cached,0.0728313338365143
+Table_1.XLSX,Latency wave 16K,D4,SEM,+,90,cached,0.0784688768295283
+Table_1.XLSX,Latency wave 16K,E4,SEM,-,85,cached,0.0602699533730479
+Table_1.XLSX,Latency wave 16K,F4,SEM,+,85,cached,0.0686329559186697
+Table_1.XLSX,Latency wave 16K,G4,SEM,-,80,cached,0.0775854423768428
+Table_1.XLSX,Latency wave 16K,H4,SEM,+,80,cached,0.0786271991505232
+Table_1.XLSX,Latency wave 16K,I4,SEM,-,75,cached,0.0849612031690416
+Table_1.XLSX,Latency wave 16K,J4,SEM,+,75,cached,0.0854161379799828
+Table_1.XLSX,Latency wave 16K,K4,SEM,-,70,cached,0.0721915299866376
+Table_1.XLSX,Latency wave 16K,L4,SEM,+,70,cached,0.0942778741825805
+Table_1.XLSX,Latency wave 16K,M4,SEM,-,65,cached,0.0863211997481858
+Table_1.XLSX,Latency wave 16K,N4,SEM,+,65,cached,0.0938427043701127
+Table_1.XLSX,Latency wave 16K,O4,SEM,-,60,cached,0.0926132023069384
+Table_1.XLSX,Latency wave 16K,P4,SEM,+,60,cached,0.0683654588179594
+Table_1.XLSX,Latency wave 16K,Q4,SEM,-,55,cached,0.071609553998631
+Table_1.XLSX,Latency wave 16K,R4,SEM,+,55,cached,0.0740375374012699
+Table_1.XLSX,Latency wave 16K,S4,SEM,-,50,cached,0.0690176584154969
+Table_1.XLSX,Latency wave 16K,T4,SEM,+,50,cached,0.0907386160864015
+Table_1.XLSX,Latency wave 16K,U4,SEM,-,45,cached,0.0856285740420911
+Table_1.XLSX,Latency wave 16K,V4,SEM,+,45,cached,0.0915109554921736
+Table_1.XLSX,Latency wave 16K,W4,SEM,-,40,cached,0.101417733399026
+Table_1.XLSX,Latency wave 16K,X4,SEM,+,40,cached,0.08159530946057
+Table_1.XLSX,Latency wave 16K,C5,SD,-,90,cached,0.356799210371519
+Table_1.XLSX,Latency wave 16K,D5,SD,+,90,cached,0.384417417843293
+Table_1.XLSX,Latency wave 16K,E5,SD,-,85,cached,0.295261265170601
+Table_1.XLSX,Latency wave 16K,F5,SD,+,85,cached,0.336231443079344
+Table_1.XLSX,Latency wave 16K,G5,SD,-,80,cached,0.380089490582742
+Table_1.XLSX,Latency wave 16K,H5,SD,+,80,cached,0.385193035645952
+Table_1.XLSX,Latency wave 16K,I5,SD,-,75,cached,0.41622319139417
+Table_1.XLSX,Latency wave 16K,J5,SD,+,75,cached,0.41845190770024
+Table_1.XLSX,Latency wave 16K,K5,SD,-,70,cached,0.353664824436188
+Table_1.XLSX,Latency wave 16K,L5,SD,+,70,cached,0.461865371563267
+Table_1.XLSX,Latency wave 16K,M5,SD,-,65,cached,0.422885786735838
+Table_1.XLSX,Latency wave 16K,N5,SD,+,65,cached,0.459733483579252
+Table_1.XLSX,Latency wave 16K,O5,SD,-,60,cached,0.453710178194298
+Table_1.XLSX,Latency wave 16K,P5,SD,+,60,cached,0.334920980270513
+Table_1.XLSX,Latency wave 16K,Q5,SD,-,55,cached,0.350813736009851
+Table_1.XLSX,Latency wave 16K,R5,SD,+,55,cached,0.36270837689067
+Table_1.XLSX,Latency wave 16K,S5,SD,-,50,cached,0.338116092719348
+Table_1.XLSX,Latency wave 16K,T5,SD,+,50,cached,0.444526618755966
+Table_1.XLSX,Latency wave 16K,U5,SD,-,45,cached,0.419492627610504
+Table_1.XLSX,Latency wave 16K,V5,SD,+,45,cached,0.448310293660735
+Table_1.XLSX,Latency wave 16K,W5,SD,-,40,cached,0.496843395394467
+Table_1.XLSX,Latency wave 16K,X5,SD,+,40,cached,0.399733747165773
+Table_1.XLSX,Latency wave 16K,C6,sample1,-,90,sample,1.7667
+Table_1.XLSX,Latency wave 16K,D6,sample1,+,90,sample,1.8334
+Table_1.XLSX,Latency wave 16K,E6,sample1,-,85,sample,2.0209
+Table_1.XLSX,Latency wave 16K,F6,sample1,+,85,sample,1.3881
+Table_1.XLSX,Latency wave 16K,G6,sample1,-,80,sample,1.8241
+Table_1.XLSX,Latency wave 16K,H6,sample1,+,80,sample,1.8153
+Table_1.XLSX,Latency wave 16K,I6,sample1,-,75,sample,2.7764
+Table_1.XLSX,Latency wave 16K,J6,sample1,+,75,sample,1.8797
+Table_1.XLSX,Latency wave 16K,K6,sample1,-,70,sample,1.6904
+Table_1.XLSX,Latency wave 16K,L6,sample1,+,70,sample,2.0036
+Table_1.XLSX,Latency wave 16K,M6,sample1,-,65,sample,1.9935
+Table_1.XLSX,Latency wave 16K,N6,sample1,+,65,sample,2.3528
+Table_1.XLSX,Latency wave 16K,O6,sample1,-,60,sample,2.6268
+Table_1.XLSX,Latency wave 16K,P6,sample1,+,60,sample,1.956
+Table_1.XLSX,Latency wave 16K,Q6,sample1,-,55,sample,1.744
+Table_1.XLSX,Latency wave 16K,R6,sample1,+,55,sample,1.6189
+Table_1.XLSX,Latency wave 16K,S6,sample1,-,50,sample,2.1481
+Table_1.XLSX,Latency wave 16K,T6,sample1,+,50,sample,2.8428
+Table_1.XLSX,Latency wave 16K,U6,sample1,-,45,sample,2.0018
+Table_1.XLSX,Latency wave 16K,V6,sample1,+,45,sample,1.2502
+Table_1.XLSX,Latency wave 16K,W6,sample1,-,40,sample,2.323
+Table_1.XLSX,Latency wave 16K,X6,sample1,+,40,sample,2.2038
+Table_1.XLSX,Latency wave 16K,C7,sample2,-,90,sample,1.7956
+Table_1.XLSX,Latency wave 16K,D7,sample2,+,90,sample,1.4951
+Table_1.XLSX,Latency wave 16K,E7,sample2,-,85,sample,2.1255
+Table_1.XLSX,Latency wave 16K,F7,sample2,+,85,sample,1.6745
+Table_1.XLSX,Latency wave 16K,G7,sample2,-,80,sample,2.2014
+Table_1.XLSX,Latency wave 16K,H7,sample2,+,80,sample,1.5373
+Table_1.XLSX,Latency wave 16K,I7,sample2,-,75,sample,1.3944
+Table_1.XLSX,Latency wave 16K,J7,sample2,+,75,sample,1.0673
+Table_1.XLSX,Latency wave 16K,K7,sample2,-,70,sample,1.7699
+Table_1.XLSX,Latency wave 16K,L7,sample2,+,70,sample,2.0327
+Table_1.XLSX,Latency wave 16K,M7,sample2,-,65,sample,2.0981
+Table_1.XLSX,Latency wave 16K,N7,sample2,+,65,sample,2.183
+Table_1.XLSX,Latency wave 16K,O7,sample2,-,60,sample,1.8898
+Table_1.XLSX,Latency wave 16K,P7,sample2,+,60,sample,2.2978
+Table_1.XLSX,Latency wave 16K,Q7,sample2,-,55,sample,2.4598
+Table_1.XLSX,Latency wave 16K,R7,sample2,+,55,sample,1.8391
+Table_1.XLSX,Latency wave 16K,S7,sample2,-,50,sample,1.9201
+Table_1.XLSX,Latency wave 16K,T7,sample2,+,50,sample,1.3875
+Table_1.XLSX,Latency wave 16K,U7,sample2,-,45,sample,1.8376
+Table_1.XLSX,Latency wave 16K,V7,sample2,+,45,sample,2.294
+Table_1.XLSX,Latency wave 16K,W7,sample2,-,40,sample,2.6408
+Table_1.XLSX,Latency wave 16K,X7,sample2,+,40,sample,2.5408
+Table_1.XLSX,Latency wave 16K,C8,sample3,-,90,sample,1.8258
+Table_1.XLSX,Latency wave 16K,D8,sample3,+,90,sample,1.9125
+Table_1.XLSX,Latency wave 16K,E8,sample3,-,85,sample,2.0443
+Table_1.XLSX,Latency wave 16K,F8,sample3,+,85,sample,1.4981
+Table_1.XLSX,Latency wave 16K,G8,sample3,-,80,sample,1.1389
+Table_1.XLSX,Latency wave 16K,H8,sample3,+,80,sample,1.1952
+Table_1.XLSX,Latency wave 16K,I8,sample3,-,75,sample,1.6181
+Table_1.XLSX,Latency wave 16K,J8,sample3,+,75,sample,0.9856
+Table_1.XLSX,Latency wave 16K,K8,sample3,-,70,sample,1.5534
+Table_1.XLSX,Latency wave 16K,L8,sample3,+,70,sample,1.505
+Table_1.XLSX,Latency wave 16K,M8,sample3,-,65,sample,1.5397
+Table_1.XLSX,Latency wave 16K,N8,sample3,+,65,sample,1.7593
+Table_1.XLSX,Latency wave 16K,O8,sample3,-,60,sample,1.695
+Table_1.XLSX,Latency wave 16K,P8,sample3,+,60,sample,2.6167
+Table_1.XLSX,Latency wave 16K,Q8,sample3,-,55,sample,1.5916
+Table_1.XLSX,Latency wave 16K,R8,sample3,+,55,sample,2.0161
+Table_1.XLSX,Latency wave 16K,S8,sample3,-,50,sample,2.1473
+Table_1.XLSX,Latency wave 16K,T8,sample3,+,50,sample,2.3496
+Table_1.XLSX,Latency wave 16K,U8,sample3,-,45,sample,1.633
+Table_1.XLSX,Latency wave 16K,V8,sample3,+,45,sample,1.308
+Table_1.XLSX,Latency wave 16K,W8,sample3,-,40,sample,2.1371
+Table_1.XLSX,Latency wave 16K,X8,sample3,+,40,sample,2.1953
+Table_1.XLSX,Latency wave 16K,C9,sample4,-,90,sample,1.5348
+Table_1.XLSX,Latency wave 16K,D9,sample4,+,90,sample,1.6916
+Table_1.XLSX,Latency wave 16K,E9,sample4,-,85,sample,1.7227
+Table_1.XLSX,Latency wave 16K,F9,sample4,+,85,sample,1.5721
+Table_1.XLSX,Latency wave 16K,G9,sample4,-,80,sample,1.0265
+Table_1.XLSX,Latency wave 16K,H9,sample4,+,80,sample,2.4178
+Table_1.XLSX,Latency wave 16K,I9,sample4,-,75,sample,1.0057
+Table_1.XLSX,Latency wave 16K,J9,sample4,+,75,sample,1.8213
+Table_1.XLSX,Latency wave 16K,K9,sample4,-,70,sample,1.892
+Table_1.XLSX,Latency wave 16K,L9,sample4,+,70,sample,1.8382
+Table_1.XLSX,Latency wave 16K,M9,sample4,-,65,sample,1.5293
+Table_1.XLSX,Latency wave 16K,N9,sample4,+,65,sample,1.8529
+Table_1.XLSX,Latency wave 16K,O9,sample4,-,60,sample,2.5549
+Table_1.XLSX,Latency wave 16K,P9,sample4,+,60,sample,1.8692
+Table_1.XLSX,Latency wave 16K,Q9,sample4,-,55,sample,1.7122
+Table_1.XLSX,Latency wave 16K,R9,sample4,+,55,sample,2.4091
+Table_1.XLSX,Latency wave 16K,S9,sample4,-,50,sample,1.5475
+Table_1.XLSX,Latency wave 16K,T9,sample4,+,50,sample,1.5924
+Table_1.XLSX,Latency wave 16K,U9,sample4,-,45,sample,1.2869
+Table_1.XLSX,Latency wave 16K,V9,sample4,+,45,sample,1.4469
+Table_1.XLSX,Latency wave 16K,W9,sample4,-,40,sample,2.3786
+Table_1.XLSX,Latency wave 16K,X9,sample4,+,40,sample,1.5899
+Table_1.XLSX,Latency wave 16K,C10,sample5,-,90,sample,1.6918
+Table_1.XLSX,Latency wave 16K,D10,sample5,+,90,sample,1.0851
+Table_1.XLSX,Latency wave 16K,E10,sample5,-,85,sample,2.0903
+Table_1.XLSX,Latency wave 16K,F10,sample5,+,85,sample,1.9325
+Table_1.XLSX,Latency wave 16K,G10,sample5,-,80,sample,1.6022
+Table_1.XLSX,Latency wave 16K,H10,sample5,+,80,sample,1.72
+Table_1.XLSX,Latency wave 16K,I10,sample5,-,75,sample,1.2693
+Table_1.XLSX,Latency wave 16K,J10,sample5,+,75,sample,2.4884
+Table_1.XLSX,Latency wave 16K,K10,sample5,-,70,sample,1.8988
+Table_1.XLSX,Latency wave 16K,L10,sample5,+,70,sample,1.121
+Table_1.XLSX,Latency wave 16K,M10,sample5,-,65,sample,2.0554
+Table_1.XLSX,Latency wave 16K,N10,sample5,+,65,sample,1.6071
+Table_1.XLSX,Latency wave 16K,O10,sample5,-,60,sample,1.1495
+Table_1.XLSX,Latency wave 16K,P10,sample5,+,60,sample,1.8034
+Table_1.XLSX,Latency wave 16K,Q10,sample5,-,55,sample,2.4637
+Table_1.XLSX,Latency wave 16K,R10,sample5,+,55,sample,2.4836
+Table_1.XLSX,Latency wave 16K,S10,sample5,-,50,sample,1.657
+Table_1.XLSX,Latency wave 16K,T10,sample5,+,50,sample,2.3791
+Table_1.XLSX,Latency wave 16K,U10,sample5,-,45,sample,2.4639
+Table_1.XLSX,Latency wave 16K,V10,sample5,+,45,sample,2.6681
+Table_1.XLSX,Latency wave 16K,W10,sample5,-,40,sample,1.6632
+Table_1.XLSX,Latency wave 16K,X10,sample5,+,40,sample,2.6463
+Table_1.XLSX,Latency wave 16K,C11,sample6,-,90,sample,1.3619
+Table_1.XLSX,Latency wave 16K,D11,sample6,+,90,sample,2.0746
+Table_1.XLSX,Latency wave 16K,E11,sample6,-,85,sample,1.8887
+Table_1.XLSX,Latency wave 16K,F11,sample6,+,85,sample,1.8768
+Table_1.XLSX,Latency wave 16K,G11,sample6,-,80,sample,1.6659
+Table_1.XLSX,Latency wave 16K,H11,sample6,+,80,sample,2.3586
+Table_1.XLSX,Latency wave 16K,I11,sample6,-,75,sample,1.7185
+Table_1.XLSX,Latency wave 16K,J11,sample6,+,75,sample,1.8942
+Table_1.XLSX,Latency wave 16K,K11,sample6,-,70,sample,2.2088
+Table_1.XLSX,Latency wave 16K,L11,sample6,+,70,sample,0.8344
+Table_1.XLSX,Latency wave 16K,M11,sample6,-,65,sample,1.9021
+Table_1.XLSX,Latency wave 16K,N11,sample6,+,65,sample,1.255
+Table_1.XLSX,Latency wave 16K,O11,sample6,-,60,sample,1.4356
+Table_1.XLSX,Latency wave 16K,P11,sample6,+,60,sample,1.0853
+Table_1.XLSX,Latency wave 16K,Q11,sample6,-,55,sample,1.4892
+Table_1.XLSX,Latency wave 16K,R11,sample6,+,55,sample,1.6009
+Table_1.XLSX,Latency wave 16K,S11,sample6,-,50,sample,1.7474
+Table_1.XLSX,Latency wave 16K,T11,sample6,+,50,sample,2.4677
+Table_1.XLSX,Latency wave 16K,U11,sample6,-,45,sample,1.5701
+Table_1.XLSX,Latency wave 16K,V11,sample6,+,45,sample,2.3051
+Table_1.XLSX,Latency wave 16K,W11,sample6,-,40,sample,2.4239
+Table_1.XLSX,Latency wave 16K,X11,sample6,+,40,sample,2.0654
+Table_1.XLSX,Latency wave 16K,C12,sample7,-,90,sample,2.031
+Table_1.XLSX,Latency wave 16K,D12,sample7,+,90,sample,1.7535
+Table_1.XLSX,Latency wave 16K,E12,sample7,-,85,sample,1.7586
+Table_1.XLSX,Latency wave 16K,F12,sample7,+,85,sample,1.9775
+Table_1.XLSX,Latency wave 16K,G12,sample7,-,80,sample,2.166
+Table_1.XLSX,Latency wave 16K,H12,sample7,+,80,sample,1.6811
+Table_1.XLSX,Latency wave 16K,I12,sample7,-,75,sample,1.3672
+Table_1.XLSX,Latency wave 16K,J12,sample7,+,75,sample,1.9534
+Table_1.XLSX,Latency wave 16K,K12,sample7,-,70,sample,1.7354
+Table_1.XLSX,Latency wave 16K,L12,sample7,+,70,sample,1.6309
+Table_1.XLSX,Latency wave 16K,M12,sample7,-,65,sample,2.3226
+Table_1.XLSX,Latency wave 16K,N12,sample7,+,65,sample,1.1954
+Table_1.XLSX,Latency wave 16K,O12,sample7,-,60,sample,1.872
+Table_1.XLSX,Latency wave 16K,P12,sample7,+,60,sample,2.0067
+Table_1.XLSX,Latency wave 16K,Q12,sample7,-,55,sample,2.1349
+Table_1.XLSX,Latency wave 16K,R12,sample7,+,55,sample,1.9542
+Table_1.XLSX,Latency wave 16K,S12,sample7,-,50,sample,1.5769
+Table_1.XLSX,Latency wave 16K,T12,sample7,+,50,sample,1.883
+Table_1.XLSX,Latency wave 16K,U12,sample7,-,45,sample,1.3738
+Table_1.XLSX,Latency wave 16K,V12,sample7,+,45,sample,2.7123
+Table_1.XLSX,Latency wave 16K,W12,sample7,-,40,sample,2.5543
+Table_1.XLSX,Latency wave 16K,X12,sample7,+,40,sample,2.0481
+Table_1.XLSX,Latency wave 16K,C13,sample8,-,90,sample,0.9191
+Table_1.XLSX,Latency wave 16K,D13,sample8,+,90,sample,1.6675
+Table_1.XLSX,Latency wave 16K,E13,sample8,-,85,sample,1.9871
+Table_1.XLSX,Latency wave 16K,F13,sample8,+,85,sample,1.7534
+Table_1.XLSX,Latency wave 16K,G13,sample8,-,80,sample,1.828
+Table_1.XLSX,Latency wave 16K,H13,sample8,+,80,sample,2.1944
+Table_1.XLSX,Latency wave 16K,I13,sample8,-,75,sample,1.8285
+Table_1.XLSX,Latency wave 16K,J13,sample8,+,75,sample,1.4082
+Table_1.XLSX,Latency wave 16K,K13,sample8,-,70,sample,1.3945
+Table_1.XLSX,Latency wave 16K,L13,sample8,+,70,sample,2.2976
+Table_1.XLSX,Latency wave 16K,M13,sample8,-,65,sample,2.0349
+Table_1.XLSX,Latency wave 16K,N13,sample8,+,65,sample,1.429
+Table_1.XLSX,Latency wave 16K,O13,sample8,-,60,sample,2.4272
+Table_1.XLSX,Latency wave 16K,P13,sample8,+,60,sample,1.5816
+Table_1.XLSX,Latency wave 16K,Q13,sample8,-,55,sample,1.5715
+Table_1.XLSX,Latency wave 16K,R13,sample8,+,55,sample,1.6786
+Table_1.XLSX,Latency wave 16K,S13,sample8,-,50,sample,1.7567
+Table_1.XLSX,Latency wave 16K,T13,sample8,+,50,sample,1.8381
+Table_1.XLSX,Latency wave 16K,U13,sample8,-,45,sample,2.2357
+Table_1.XLSX,Latency wave 16K,V13,sample8,+,45,sample,2.4013
+Table_1.XLSX,Latency wave 16K,W13,sample8,-,40,sample,1.6556
+Table_1.XLSX,Latency wave 16K,X13,sample8,+,40,sample,2.1022
+Table_1.XLSX,Latency wave 16K,C14,sample9,-,90,sample,1.8275
+Table_1.XLSX,Latency wave 16K,D14,sample9,+,90,sample,1.8576
+Table_1.XLSX,Latency wave 16K,E14,sample9,-,85,sample,1.2209
+Table_1.XLSX,Latency wave 16K,F14,sample9,+,85,sample,1.9993
+Table_1.XLSX,Latency wave 16K,G14,sample9,-,80,sample,1.8708
+Table_1.XLSX,Latency wave 16K,H14,sample9,+,80,sample,1.9378
+Table_1.XLSX,Latency wave 16K,I14,sample9,-,75,sample,2.1373
+Table_1.XLSX,Latency wave 16K,J14,sample9,+,75,sample,1.8334
+Table_1.XLSX,Latency wave 16K,K14,sample9,-,70,sample,1.6666
+Table_1.XLSX,Latency wave 16K,L14,sample9,+,70,sample,1.1182
+Table_1.XLSX,Latency wave 16K,M14,sample9,-,65,sample,2.7583
+Table_1.XLSX,Latency wave 16K,N14,sample9,+,65,sample,1.7934
+Table_1.XLSX,Latency wave 16K,O14,sample9,-,60,sample,2.1163
+Table_1.XLSX,Latency wave 16K,P14,sample9,+,60,sample,1.5942
+Table_1.XLSX,Latency wave 16K,Q14,sample9,-,55,sample,1.8762
+Table_1.XLSX,Latency wave 16K,R14,sample9,+,55,sample,1.574
+Table_1.XLSX,Latency wave 16K,S14,sample9,-,50,sample,1.8364
+Table_1.XLSX,Latency wave 16K,T14,sample9,+,50,sample,2.0142
+Table_1.XLSX,Latency wave 16K,U14,sample9,-,45,sample,1.7114
+Table_1.XLSX,Latency wave 16K,V14,sample9,+,45,sample,2.0089
+Table_1.XLSX,Latency wave 16K,W14,sample9,-,40,sample,1.7717
+Table_1.XLSX,Latency wave 16K,X14,sample9,+,40,sample,1.3641
+Table_1.XLSX,Latency wave 16K,C15,sample10,-,90,sample,1.1756
+Table_1.XLSX,Latency wave 16K,D15,sample10,+,90,sample,1.7307
+Table_1.XLSX,Latency wave 16K,E15,sample10,-,85,sample,1.2842
+Table_1.XLSX,Latency wave 16K,F15,sample10,+,85,sample,1.5575
+Table_1.XLSX,Latency wave 16K,G15,sample10,-,80,sample,1.3892
+Table_1.XLSX,Latency wave 16K,H15,sample10,+,80,sample,1.697
+Table_1.XLSX,Latency wave 16K,I15,sample10,-,75,sample,1.5379
+Table_1.XLSX,Latency wave 16K,J15,sample10,+,75,sample,1.4521
+Table_1.XLSX,Latency wave 16K,K15,sample10,-,70,sample,1.6595
+Table_1.XLSX,Latency wave 16K,L15,sample10,+,70,sample,1.508
+Table_1.XLSX,Latency wave 16K,M15,sample10,-,65,sample,2.2945
+Table_1.XLSX,Latency wave 16K,N15,sample10,+,65,sample,1.0051
+Table_1.XLSX,Latency wave 16K,O15,sample10,-,60,sample,2.0869
+Table_1.XLSX,Latency wave 16K,P15,sample10,+,60,sample,2.0299
+Table_1.XLSX,Latency wave 16K,Q15,sample10,-,55,sample,1.9871
+Table_1.XLSX,Latency wave 16K,R15,sample10,+,55,sample,2.4123
+Table_1.XLSX,Latency wave 16K,S15,sample10,-,50,sample,1.4455
+Table_1.XLSX,Latency wave 16K,T15,sample10,+,50,sample,2.6314
+Table_1.XLSX,Latency wave 16K,U15,sample10,-,45,sample,2.3534
+Table_1.XLSX,Latency wave 16K,V15,sample10,+,45,sample,2.5158
+Table_1.XLSX,Latency wave 16K,W15,sample10,-,40,sample,2.6492
+Table_1.XLSX,Latency wave 16K,X15,sample10,+,40,sample,2.0934
+Table_1.XLSX,Latency wave 16K,C16,sample11,-,90,sample,1.4325
+Table_1.XLSX,Latency wave 16K,D16,sample11,+,90,sample,1.1292
+Table_1.XLSX,Latency wave 16K,E16,sample11,-,85,sample,1.6102
+Table_1.XLSX,Latency wave 16K,F16,sample11,+,85,sample,1.2415
+Table_1.XLSX,Latency wave 16K,G16,sample11,-,80,sample,1.6934
+Table_1.XLSX,Latency wave 16K,H16,sample11,+,80,sample,1.0597
+Table_1.XLSX,Latency wave 16K,I16,sample11,-,75,sample,2.1584
+Table_1.XLSX,Latency wave 16K,J16,sample11,+,75,sample,1.4281
+Table_1.XLSX,Latency wave 16K,K16,sample11,-,70,sample,1.5232
+Table_1.XLSX,Latency wave 16K,L16,sample11,+,70,sample,2.3577
+Table_1.XLSX,Latency wave 16K,M16,sample11,-,65,sample,1.1622
+Table_1.XLSX,Latency wave 16K,N16,sample11,+,65,sample,1.5443
+Table_1.XLSX,Latency wave 16K,O16,sample11,-,60,sample,1.728
+Table_1.XLSX,Latency wave 16K,P16,sample11,+,60,sample,1.8363
+Table_1.XLSX,Latency wave 16K,Q16,sample11,-,55,sample,2.1599
+Table_1.XLSX,Latency wave 16K,R16,sample11,+,55,sample,2.4506
+Table_1.XLSX,Latency wave 16K,S16,sample11,-,50,sample,2.6324
+Table_1.XLSX,Latency wave 16K,T16,sample11,+,50,sample,1.471
+Table_1.XLSX,Latency wave 16K,U16,sample11,-,45,sample,2.4411
+Table_1.XLSX,Latency wave 16K,V16,sample11,+,45,sample,1.2194
+Table_1.XLSX,Latency wave 16K,W16,sample11,-,40,sample,2.015
+Table_1.XLSX,Latency wave 16K,X16,sample11,+,40,sample,2.6692
+Table_1.XLSX,Latency wave 16K,C17,sample12,-,90,sample,1.8763
+Table_1.XLSX,Latency wave 16K,D17,sample12,+,90,sample,1.5188
+Table_1.XLSX,Latency wave 16K,E17,sample12,-,85,sample,1.4254
+Table_1.XLSX,Latency wave 16K,F17,sample12,+,85,sample,1.5157
+Table_1.XLSX,Latency wave 16K,G17,sample12,-,80,sample,2.1239
+Table_1.XLSX,Latency wave 16K,H17,sample12,+,80,sample,1.4046
+Table_1.XLSX,Latency wave 16K,I17,sample12,-,75,sample,2.161
+Table_1.XLSX,Latency wave 16K,J17,sample12,+,75,sample,1.3378
+Table_1.XLSX,Latency wave 16K,K17,sample12,-,70,sample,2.7363
+Table_1.XLSX,Latency wave 16K,L17,sample12,+,70,sample,2.5504
+Table_1.XLSX,Latency wave 16K,M17,sample12,-,65,sample,1.1027
+Table_1.XLSX,Latency wave 16K,N17,sample12,+,65,sample,1.7773
+Table_1.XLSX,Latency wave 16K,O17,sample12,-,60,sample,0.6323
+Table_1.XLSX,Latency wave 16K,P17,sample12,+,60,sample,1.6556
+Table_1.XLSX,Latency wave 16K,Q17,sample12,-,55,sample,1.8273
+Table_1.XLSX,Latency wave 16K,R17,sample12,+,55,sample,1.8369
+Table_1.XLSX,Latency wave 16K,S17,sample12,-,50,sample,2.4347
+Table_1.XLSX,Latency wave 16K,T17,sample12,+,50,sample,2.209
+Table_1.XLSX,Latency wave 16K,U17,sample12,-,45,sample,1.0864
+Table_1.XLSX,Latency wave 16K,V17,sample12,+,45,sample,2.1066
+Table_1.XLSX,Latency wave 16K,W17,sample12,-,40,sample,0.9652
+Table_1.XLSX,Latency wave 16K,X17,sample12,+,40,sample,2.3503
+Table_1.XLSX,Latency wave 16K,C18,sample13,-,90,sample,2.1195
+Table_1.XLSX,Latency wave 16K,D18,sample13,+,90,sample,1.5269
+Table_1.XLSX,Latency wave 16K,E18,sample13,-,85,sample,1.3149
+Table_1.XLSX,Latency wave 16K,F18,sample13,+,85,sample,1.6839
+Table_1.XLSX,Latency wave 16K,G18,sample13,-,80,sample,1.9789
+Table_1.XLSX,Latency wave 16K,H18,sample13,+,80,sample,1.5597
+Table_1.XLSX,Latency wave 16K,I18,sample13,-,75,sample,2.4072
+Table_1.XLSX,Latency wave 16K,J18,sample13,+,75,sample,1.5607
+Table_1.XLSX,Latency wave 16K,K18,sample13,-,70,sample,1.5586
+Table_1.XLSX,Latency wave 16K,L18,sample13,+,70,sample,2.3119
+Table_1.XLSX,Latency wave 16K,M18,sample13,-,65,sample,1.5089
+Table_1.XLSX,Latency wave 16K,N18,sample13,+,65,sample,1.8639
+Table_1.XLSX,Latency wave 16K,O18,sample13,-,60,sample,1.2535
+Table_1.XLSX,Latency wave 16K,P18,sample13,+,60,sample,1.4099
+Table_1.XLSX,Latency wave 16K,Q18,sample13,-,55,sample,1.6329
+Table_1.XLSX,Latency wave 16K,R18,sample13,+,55,sample,1.9036
+Table_1.XLSX,Latency wave 16K,S18,sample13,-,50,sample,2.4473
+Table_1.XLSX,Latency wave 16K,T18,sample13,+,50,sample,1.636
+Table_1.XLSX,Latency wave 16K,U18,sample13,-,45,sample,2.2237
+Table_1.XLSX,Latency wave 16K,V18,sample13,+,45,sample,1.7259
+Table_1.XLSX,Latency wave 16K,W18,sample13,-,40,sample,2.8652
+Table_1.XLSX,Latency wave 16K,X18,sample13,+,40,sample,1.7667
+Table_1.XLSX,Latency wave 16K,C19,sample14,-,90,sample,1.0411
+Table_1.XLSX,Latency wave 16K,D19,sample14,+,90,sample,1.3339
+Table_1.XLSX,Latency wave 16K,E19,sample14,-,85,sample,2.0582
+Table_1.XLSX,Latency wave 16K,F19,sample14,+,85,sample,1.005
+Table_1.XLSX,Latency wave 16K,G19,sample14,-,80,sample,1.5956
+Table_1.XLSX,Latency wave 16K,H19,sample14,+,80,sample,2.093
+Table_1.XLSX,Latency wave 16K,I19,sample14,-,75,sample,1.9444
+Table_1.XLSX,Latency wave 16K,J19,sample14,+,75,sample,2.0444
+Table_1.XLSX,Latency wave 16K,K19,sample14,-,70,sample,1.7241
+Table_1.XLSX,Latency wave 16K,L19,sample14,+,70,sample,1.9706
+Table_1.XLSX,Latency wave 16K,M19,sample14,-,65,sample,1.186
+Table_1.XLSX,Latency wave 16K,N19,sample14,+,65,sample,1.9456
+Table_1.XLSX,Latency wave 16K,O19,sample14,-,60,sample,1.9296
+Table_1.XLSX,Latency wave 16K,P19,sample14,+,60,sample,1.9407
+Table_1.XLSX,Latency wave 16K,Q19,sample14,-,55,sample,1.812
+Table_1.XLSX,Latency wave 16K,R19,sample14,+,55,sample,1.6082
+Table_1.XLSX,Latency wave 16K,S19,sample14,-,50,sample,2.2604
+Table_1.XLSX,Latency wave 16K,T19,sample14,+,50,sample,2.01
+Table_1.XLSX,Latency wave 16K,U19,sample14,-,45,sample,2.5133
+Table_1.XLSX,Latency wave 16K,V19,sample14,+,45,sample,1.9237
+Table_1.XLSX,Latency wave 16K,W19,sample14,-,40,sample,1.6504
+Table_1.XLSX,Latency wave 16K,X19,sample14,+,40,sample,1.6666
+Table_1.XLSX,Latency wave 16K,C20,sample15,-,90,sample,2.2303
+Table_1.XLSX,Latency wave 16K,D20,sample15,+,90,sample,2.441
+Table_1.XLSX,Latency wave 16K,E20,sample15,-,85,sample,1.4368
+Table_1.XLSX,Latency wave 16K,F20,sample15,+,85,sample,1.4355
+Table_1.XLSX,Latency wave 16K,G20,sample15,-,80,sample,1.572
+Table_1.XLSX,Latency wave 16K,H20,sample15,+,80,sample,2.0648
+Table_1.XLSX,Latency wave 16K,I20,sample15,-,75,sample,1.7184
+Table_1.XLSX,Latency wave 16K,J20,sample15,+,75,sample,2.5916
+Table_1.XLSX,Latency wave 16K,K20,sample15,-,70,sample,1.4385
+Table_1.XLSX,Latency wave 16K,L20,sample15,+,70,sample,1.528
+Table_1.XLSX,Latency wave 16K,M20,sample15,-,65,sample,1.5872
+Table_1.XLSX,Latency wave 16K,N20,sample15,+,65,sample,2.5585
+Table_1.XLSX,Latency wave 16K,O20,sample15,-,60,sample,1.9006
+Table_1.XLSX,Latency wave 16K,P20,sample15,+,60,sample,1.5499
+Table_1.XLSX,Latency wave 16K,Q20,sample15,-,55,sample,2.3715
+Table_1.XLSX,Latency wave 16K,R20,sample15,+,55,sample,2.0966
+Table_1.XLSX,Latency wave 16K,S20,sample15,-,50,sample,1.5768
+Table_1.XLSX,Latency wave 16K,T20,sample15,+,50,sample,1.6828
+Table_1.XLSX,Latency wave 16K,U20,sample15,-,45,sample,2.2595
+Table_1.XLSX,Latency wave 16K,V20,sample15,+,45,sample,2.3477
+Table_1.XLSX,Latency wave 16K,W20,sample15,-,40,sample,2.6455
+Table_1.XLSX,Latency wave 16K,X20,sample15,+,40,sample,1.1012
+Table_1.XLSX,Latency wave 16K,C21,sample16,-,90,sample,1.93
+Table_1.XLSX,Latency wave 16K,D21,sample16,+,90,sample,1.1621
+Table_1.XLSX,Latency wave 16K,E21,sample16,-,85,sample,1.8926
+Table_1.XLSX,Latency wave 16K,F21,sample16,+,85,sample,1.6022
+Table_1.XLSX,Latency wave 16K,G21,sample16,-,80,sample,2.661
+Table_1.XLSX,Latency wave 16K,H21,sample16,+,80,sample,1.8098
+Table_1.XLSX,Latency wave 16K,I21,sample16,-,75,sample,2.4965
+Table_1.XLSX,Latency wave 16K,J21,sample16,+,75,sample,1.8099
+Table_1.XLSX,Latency wave 16K,K21,sample16,-,70,sample,1.6968
+Table_1.XLSX,Latency wave 16K,L21,sample16,+,70,sample,1.9441
+Table_1.XLSX,Latency wave 16K,M21,sample16,-,65,sample,2.1617
+Table_1.XLSX,Latency wave 16K,N21,sample16,+,65,sample,1.4666
+Table_1.XLSX,Latency wave 16K,O21,sample16,-,60,sample,2.3552
+Table_1.XLSX,Latency wave 16K,P21,sample16,+,60,sample,1.5867
+Table_1.XLSX,Latency wave 16K,Q21,sample16,-,55,sample,2.6652
+Table_1.XLSX,Latency wave 16K,R21,sample16,+,55,sample,1.5002
+Table_1.XLSX,Latency wave 16K,S21,sample16,-,50,sample,2.0634
+Table_1.XLSX,Latency wave 16K,T21,sample16,+,50,sample,1.6089
+Table_1.XLSX,Latency wave 16K,U21,sample16,-,45,sample,2.2361
+Table_1.XLSX,Latency wave 16K,V21,sample16,+,45,sample,2.5413
+Table_1.XLSX,Latency wave 16K,W21,sample16,-,40,sample,1.7743
+Table_1.XLSX,Latency wave 16K,X21,sample16,+,40,sample,2.2354
+Table_1.XLSX,Latency wave 16K,C22,sample17,-,90,sample,1.566
+Table_1.XLSX,Latency wave 16K,D22,sample17,+,90,sample,1.358
+Table_1.XLSX,Latency wave 16K,E22,sample17,-,85,sample,1.913
+Table_1.XLSX,Latency wave 16K,F22,sample17,+,85,sample,1.846
+Table_1.XLSX,Latency wave 16K,G22,sample17,-,80,sample,1.8524
+Table_1.XLSX,Latency wave 16K,H22,sample17,+,80,sample,1.6694
+Table_1.XLSX,Latency wave 16K,I22,sample17,-,75,sample,1.9872
+Table_1.XLSX,Latency wave 16K,J22,sample17,+,75,sample,1.6365
+Table_1.XLSX,Latency wave 16K,K22,sample17,-,70,sample,1.5521
+Table_1.XLSX,Latency wave 16K,L22,sample17,+,70,sample,1.4612
+Table_1.XLSX,Latency wave 16K,M22,sample17,-,65,sample,2.1913
+Table_1.XLSX,Latency wave 16K,N22,sample17,+,65,sample,1.9222
+Table_1.XLSX,Latency wave 16K,O22,sample17,-,60,sample,2.1112
+Table_1.XLSX,Latency wave 16K,P22,sample17,+,60,sample,2.0548
+Table_1.XLSX,Latency wave 16K,Q22,sample17,-,55,sample,2.0301
+Table_1.XLSX,Latency wave 16K,R22,sample17,+,55,sample,1.2174
+Table_1.XLSX,Latency wave 16K,S22,sample17,-,50,sample,1.9474
+Table_1.XLSX,Latency wave 16K,T22,sample17,+,50,sample,1.1618
+Table_1.XLSX,Latency wave 16K,U22,sample17,-,45,sample,2.1449
+Table_1.XLSX,Latency wave 16K,V22,sample17,+,45,sample,1.7036
+Table_1.XLSX,Latency wave 16K,W22,sample17,-,40,sample,2.1257
+Table_1.XLSX,Latency wave 16K,X22,sample17,+,40,sample,1.6578
+Table_1.XLSX,Latency wave 16K,C23,sample18,-,90,sample,1.5023
+Table_1.XLSX,Latency wave 16K,D23,sample18,+,90,sample,1.2439
+Table_1.XLSX,Latency wave 16K,E23,sample18,-,85,sample,1.9381
+Table_1.XLSX,Latency wave 16K,F23,sample18,+,85,sample,1.985
+Table_1.XLSX,Latency wave 16K,G23,sample18,-,80,sample,1.451
+Table_1.XLSX,Latency wave 16K,H23,sample18,+,80,sample,1.9057
+Table_1.XLSX,Latency wave 16K,I23,sample18,-,75,sample,1.6676
+Table_1.XLSX,Latency wave 16K,J23,sample18,+,75,sample,1.1322
+Table_1.XLSX,Latency wave 16K,K23,sample18,-,70,sample,1.7297
+Table_1.XLSX,Latency wave 16K,L23,sample18,+,70,sample,2.1451
+Table_1.XLSX,Latency wave 16K,M23,sample18,-,65,sample,1.4362
+Table_1.XLSX,Latency wave 16K,N23,sample18,+,65,sample,1.0554
+Table_1.XLSX,Latency wave 16K,O23,sample18,-,60,sample,2.2258
+Table_1.XLSX,Latency wave 16K,P23,sample18,+,60,sample,2.414
+Table_1.XLSX,Latency wave 16K,Q23,sample18,-,55,sample,2.3478
+Table_1.XLSX,Latency wave 16K,R23,sample18,+,55,sample,2.3372
+Table_1.XLSX,Latency wave 16K,S23,sample18,-,50,sample,2.0993
+Table_1.XLSX,Latency wave 16K,T23,sample18,+,50,sample,2.4779
+Table_1.XLSX,Latency wave 16K,U23,sample18,-,45,sample,2.095
+Table_1.XLSX,Latency wave 16K,V23,sample18,+,45,sample,1.5214
+Table_1.XLSX,Latency wave 16K,W23,sample18,-,40,sample,2.6122
+Table_1.XLSX,Latency wave 16K,X23,sample18,+,40,sample,1.5379
+Table_1.XLSX,Latency wave 16K,C24,sample19,-,90,sample,1.4911
+Table_1.XLSX,Latency wave 16K,D24,sample19,+,90,sample,1.0128
+Table_1.XLSX,Latency wave 16K,E24,sample19,-,85,sample,1.3714
+Table_1.XLSX,Latency wave 16K,F24,sample19,+,85,sample,2.0867
+Table_1.XLSX,Latency wave 16K,G24,sample19,-,80,sample,1.5268
+Table_1.XLSX,Latency wave 16K,H24,sample19,+,80,sample,1.4824
+Table_1.XLSX,Latency wave 16K,I24,sample19,-,75,sample,1.529
+Table_1.XLSX,Latency wave 16K,J24,sample19,+,75,sample,2.0226
+Table_1.XLSX,Latency wave 16K,K24,sample19,-,70,sample,1.8032
+Table_1.XLSX,Latency wave 16K,L24,sample19,+,70,sample,1.7819
+Table_1.XLSX,Latency wave 16K,M24,sample19,-,65,sample,2.2343
+Table_1.XLSX,Latency wave 16K,N24,sample19,+,65,sample,2.0754
+Table_1.XLSX,Latency wave 16K,O24,sample19,-,60,sample,2.0624
+Table_1.XLSX,Latency wave 16K,P24,sample19,+,60,sample,1.7535
+Table_1.XLSX,Latency wave 16K,Q24,sample19,-,55,sample,1.5681
+Table_1.XLSX,Latency wave 16K,R24,sample19,+,55,sample,2.0726
+Table_1.XLSX,Latency wave 16K,S24,sample19,-,50,sample,2.5438
+Table_1.XLSX,Latency wave 16K,T24,sample19,+,50,sample,1.4522
+Table_1.XLSX,Latency wave 16K,U24,sample19,-,45,sample,2.4224
+Table_1.XLSX,Latency wave 16K,V24,sample19,+,45,sample,1.8146
+Table_1.XLSX,Latency wave 16K,W24,sample19,-,40,sample,1.8786
+Table_1.XLSX,Latency wave 16K,X24,sample19,+,40,sample,2.1821
+Table_1.XLSX,Latency wave 16K,C25,sample20,-,90,sample,1.4484
+Table_1.XLSX,Latency wave 16K,D25,sample20,+,90,sample,1.5038
+Table_1.XLSX,Latency wave 16K,E25,sample20,-,85,sample,1.6957
+Table_1.XLSX,Latency wave 16K,F25,sample20,+,85,sample,2.299
+Table_1.XLSX,Latency wave 16K,G25,sample20,-,80,sample,1.7674
+Table_1.XLSX,Latency wave 16K,H25,sample20,+,80,sample,2.1113
+Table_1.XLSX,Latency wave 16K,I25,sample20,-,75,sample,1.6128
+Table_1.XLSX,Latency wave 16K,J25,sample20,+,75,sample,1.937
+Table_1.XLSX,Latency wave 16K,K25,sample20,-,70,sample,1.5823
+Table_1.XLSX,Latency wave 16K,L25,sample20,+,70,sample,1.3293
+Table_1.XLSX,Latency wave 16K,M25,sample20,-,65,sample,1.936
+Table_1.XLSX,Latency wave 16K,N25,sample20,+,65,sample,1.4945
+Table_1.XLSX,Latency wave 16K,O25,sample20,-,60,sample,1.7582
+Table_1.XLSX,Latency wave 16K,P25,sample20,+,60,sample,1.9641
+Table_1.XLSX,Latency wave 16K,Q25,sample20,-,55,sample,2.0148
+Table_1.XLSX,Latency wave 16K,R25,sample20,+,55,sample,1.9206
+Table_1.XLSX,Latency wave 16K,S25,sample20,-,50,sample,1.6648
+Table_1.XLSX,Latency wave 16K,T25,sample20,+,50,sample,2.2465
+Table_1.XLSX,Latency wave 16K,U25,sample20,-,45,sample,1.9846
+Table_1.XLSX,Latency wave 16K,V25,sample20,+,45,sample,2.1917
+Table_1.XLSX,Latency wave 16K,W25,sample20,-,40,sample,0.9634
+Table_1.XLSX,Latency wave 16K,X25,sample20,+,40,sample,2.0466
+Table_1.XLSX,Latency wave 16K,C26,sample21,-,90,sample,1.6115
+Table_1.XLSX,Latency wave 16K,D26,sample21,+,90,sample,1.4629
+Table_1.XLSX,Latency wave 16K,E26,sample21,-,85,sample,1.3527
+Table_1.XLSX,Latency wave 16K,F26,sample21,+,85,sample,1.2509
+Table_1.XLSX,Latency wave 16K,G26,sample21,-,80,sample,2.2454
+Table_1.XLSX,Latency wave 16K,H26,sample21,+,80,sample,1.411
+Table_1.XLSX,Latency wave 16K,I26,sample21,-,75,sample,1.5988
+Table_1.XLSX,Latency wave 16K,J26,sample21,+,75,sample,1.3491
+Table_1.XLSX,Latency wave 16K,K26,sample21,-,70,sample,1.8161
+Table_1.XLSX,Latency wave 16K,L26,sample21,+,70,sample,1.7443
+Table_1.XLSX,Latency wave 16K,M26,sample21,-,65,sample,1.6448
+Table_1.XLSX,Latency wave 16K,N26,sample21,+,65,sample,2.0084
+Table_1.XLSX,Latency wave 16K,O26,sample21,-,60,sample,2.0848
+Table_1.XLSX,Latency wave 16K,P26,sample21,+,60,sample,1.7086
+Table_1.XLSX,Latency wave 16K,Q26,sample21,-,55,sample,2.3592
+Table_1.XLSX,Latency wave 16K,R26,sample21,+,55,sample,2.26
+Table_1.XLSX,Latency wave 16K,S26,sample21,-,50,sample,2.3296
+Table_1.XLSX,Latency wave 16K,T26,sample21,+,50,sample,1.7238
+Table_1.XLSX,Latency wave 16K,U26,sample21,-,45,sample,2.4676
+Table_1.XLSX,Latency wave 16K,V26,sample21,+,45,sample,1.8418
+Table_1.XLSX,Latency wave 16K,W26,sample21,-,40,sample,1.8855
+Table_1.XLSX,Latency wave 16K,X26,sample21,+,40,sample,1.9116
+Table_1.XLSX,Latency wave 16K,C27,sample22,-,90,sample,1.6256
+Table_1.XLSX,Latency wave 16K,D27,sample22,+,90,sample,2.365
+Table_1.XLSX,Latency wave 16K,E27,sample22,-,85,sample,1.4932
+Table_1.XLSX,Latency wave 16K,F27,sample22,+,85,sample,1.1808
+Table_1.XLSX,Latency wave 16K,G27,sample22,-,80,sample,1.5889
+Table_1.XLSX,Latency wave 16K,H27,sample22,+,80,sample,1.1093
+Table_1.XLSX,Latency wave 16K,I27,sample22,-,75,sample,1.3842
+Table_1.XLSX,Latency wave 16K,J27,sample22,+,75,sample,2.0399
+Table_1.XLSX,Latency wave 16K,K27,sample22,-,70,sample,2.7764
+Table_1.XLSX,Latency wave 16K,L27,sample22,+,70,sample,2.0572
+Table_1.XLSX,Latency wave 16K,M27,sample22,-,65,sample,2.0248
+Table_1.XLSX,Latency wave 16K,N27,sample22,+,65,sample,2.8007
+Table_1.XLSX,Latency wave 16K,O27,sample22,-,60,sample,2.153
+Table_1.XLSX,Latency wave 16K,P27,sample22,+,60,sample,1.9048
+Table_1.XLSX,Latency wave 16K,Q27,sample22,-,55,sample,1.9344
+Table_1.XLSX,Latency wave 16K,R27,sample22,+,55,sample,1.8479
+Table_1.XLSX,Latency wave 16K,S27,sample22,-,50,sample,2.1266
+Table_1.XLSX,Latency wave 16K,T27,sample22,+,50,sample,2.1099
+Table_1.XLSX,Latency wave 16K,U27,sample22,-,45,sample,1.5141
+Table_1.XLSX,Latency wave 16K,V27,sample22,+,45,sample,1.8629
+Table_1.XLSX,Latency wave 16K,W27,sample22,-,40,sample,1.9518
+Table_1.XLSX,Latency wave 16K,X27,sample22,+,40,sample,2.227
+Table_1.XLSX,Latency wave 16K,C28,sample23,-,90,sample,2.013
+Table_1.XLSX,Latency wave 16K,D28,sample23,+,90,sample,1.4754
+Table_1.XLSX,Latency wave 16K,E28,sample23,-,85,sample,2.0129
+Table_1.XLSX,Latency wave 16K,F28,sample23,+,85,sample,2.1351
+Table_1.XLSX,Latency wave 16K,G28,sample23,-,80,sample,1.7648
+Table_1.XLSX,Latency wave 16K,H28,sample23,+,80,sample,1.6488
+Table_1.XLSX,Latency wave 16K,I28,sample23,-,75,sample,1.6871
+Table_1.XLSX,Latency wave 16K,J28,sample23,+,75,sample,2.2316
+Table_1.XLSX,Latency wave 16K,K28,sample23,-,70,sample,2.1823
+Table_1.XLSX,Latency wave 16K,L28,sample23,+,70,sample,2.3362
+Table_1.XLSX,Latency wave 16K,M28,sample23,-,65,sample,2.2512
+Table_1.XLSX,Latency wave 16K,N28,sample23,+,65,sample,2.3683
+Table_1.XLSX,Latency wave 16K,O28,sample23,-,60,sample,1.7376
+Table_1.XLSX,Latency wave 16K,P28,sample23,+,60,sample,1.5023
+Table_1.XLSX,Latency wave 16K,Q28,sample23,-,55,sample,1.7465
+Table_1.XLSX,Latency wave 16K,R28,sample23,+,55,sample,1.4716
+Table_1.XLSX,Latency wave 16K,S28,sample23,-,50,sample,2.1034
+Table_1.XLSX,Latency wave 16K,T28,sample23,+,50,sample,2.0807
+Table_1.XLSX,Latency wave 16K,U28,sample23,-,45,sample,2.4253
+Table_1.XLSX,Latency wave 16K,V28,sample23,+,45,sample,2.1938
+Table_1.XLSX,Latency wave 16K,W28,sample23,-,40,sample,1.9959
+Table_1.XLSX,Latency wave 16K,X28,sample23,+,40,sample,2.1791
+Table_1.XLSX,Latency wave 16K,C29,sample24,-,90,sample,2.3634
+Table_1.XLSX,Latency wave 16K,D29,sample24,+,90,sample,1.0678
+Table_1.XLSX,Latency wave 16K,E29,sample24,-,85,sample,1.7647
+Table_1.XLSX,Latency wave 16K,F29,sample24,+,85,sample,2.0086
+Table_1.XLSX,Latency wave 16K,G29,sample24,-,80,sample,2.3794
+Table_1.XLSX,Latency wave 16K,H29,sample24,+,80,sample,1.1022
+Table_1.XLSX,Latency wave 16K,I29,sample24,-,75,sample,1.9388
+Table_1.XLSX,Latency wave 16K,J29,sample24,+,75,sample,1.5024
+Table_1.XLSX,Latency wave 16K,K29,sample24,-,70,sample,2.0149
+Table_1.XLSX,Latency wave 16K,L29,sample24,+,70,sample,1.1305
+Table_1.XLSX,Latency wave 16K,M29,sample24,-,65,sample,1.5741
+Table_1.XLSX,Latency wave 16K,N29,sample24,+,65,sample,1.5646
+Table_1.XLSX,Latency wave 16K,O29,sample24,-,60,sample,2.015
+Table_1.XLSX,Latency wave 16K,P29,sample24,+,60,sample,1.5405
+Table_1.XLSX,Latency wave 16K,Q29,sample24,-,55,sample,1.41
+Table_1.XLSX,Latency wave 16K,R29,sample24,+,55,sample,2.411
+Table_1.XLSX,Latency wave 16K,S29,sample24,-,50,sample,1.8397
+Table_1.XLSX,Latency wave 16K,T29,sample24,+,50,sample,1.4105
+Table_1.XLSX,Latency wave 16K,U29,sample24,-,45,sample,1.8861
+Table_1.XLSX,Latency wave 16K,V29,sample24,+,45,sample,1.6267
+Table_1.XLSX,Latency wave 16K,W29,sample24,-,40,sample,1.998
+Table_1.XLSX,Latency wave 16K,X29,sample24,+,40,sample,1.5198
+Table_1.XLSX,Latency wave 16K,C30,p-value,-,90,cached,0.326871556975605
+Table_1.XLSX,Latency wave 16K,E30,p-value,-,85,cached,0.666700074830515
+Table_1.XLSX,Latency wave 16K,G30,p-value,-,80,cached,0.522120570189853
+Table_1.XLSX,Latency wave 16K,I30,p-value,-,75,cached,0.619210320070683
+Table_1.XLSX,Latency wave 16K,K30,p-value,-,70,cached,0.692147799807869
+Table_1.XLSX,Latency wave 16K,M30,p-value,-,65,cached,0.594052305477078
+Table_1.XLSX,Latency wave 16K,O30,p-value,-,60,cached,0.392107094476759
+Table_1.XLSX,Latency wave 16K,Q30,p-value,-,55,cached,0.866898152112962
+Table_1.XLSX,Latency wave 16K,S30,p-value,-,50,cached,0.694379619258678
+Table_1.XLSX,Latency wave 16K,U30,p-value,-,45,cached,0.829828921392406
+Table_1.XLSX,Latency wave 16K,W30,p-value,-,40,cached,0.646467729234497
+Table_1.XLSX,ABR,C3,Mean,-,4K,cached,48.5416666666667
+Table_1.XLSX,ABR,D3,Mean,+,4K,cached,50.8333333333333
+Table_1.XLSX,ABR,E3,Mean,-,5K ,cached,37.9166666666667
+Table_1.XLSX,ABR,F3,Mean,+,5K ,cached,39.375
+Table_1.XLSX,ABR,G3,Mean,-,8K,cached,22.7083333333333
+Table_1.XLSX,ABR,H3,Mean,+,8K,cached,23.75
+Table_1.XLSX,ABR,I3,Mean,-,11K,cached,14.1666666666667
+Table_1.XLSX,ABR,J3,Mean,+,11K,cached,15.625
+Table_1.XLSX,ABR,K3,Mean,-,16K,cached,10.625
+Table_1.XLSX,ABR,L3,Mean,+,16K,cached,12.2916666666667
+Table_1.XLSX,ABR,M3,Mean,-,22K,cached,21.875
+Table_1.XLSX,ABR,N3,Mean,+,22K,cached,24.1666666666667
+Table_1.XLSX,ABR,O3,Mean,-,32K,cached,38.125
+Table_1.XLSX,ABR,P3,Mean,+,32K,cached,41.25
+Table_1.XLSX,ABR,C4,SEM,-,4K,cached,1.42693952253282
+Table_1.XLSX,ABR,D4,SEM,+,4K,cached,2.49395404193522
+Table_1.XLSX,ABR,E4,SEM,-,5K ,cached,1.20071938984098
+Table_1.XLSX,ABR,F4,SEM,+,5K ,cached,1.25226244529015
+Table_1.XLSX,ABR,G4,SEM,-,8K,cached,0.735928789744551
+Table_1.XLSX,ABR,H4,SEM,+,8K,cached,0.864455093510156
+Table_1.XLSX,ABR,I4,SEM,-,11K,cached,0.576303395673437
+Table_1.XLSX,ABR,J4,SEM,+,11K,cached,0.813857561514779
+Table_1.XLSX,ABR,K4,SEM,-,16K,cached,0.625
+Table_1.XLSX,ABR,L4,SEM,+,16K,cached,0.901848276601814
+Table_1.XLSX,ABR,M4,SEM,-,22K,cached,0.725599452327103
+Table_1.XLSX,ABR,N4,SEM,+,22K,cached,1.02798992457327
+Table_1.XLSX,ABR,O4,SEM,-,32K,cached,1.15832290684495
+Table_1.XLSX,ABR,P4,SEM,+,32K,cached,1.28572147456007
+Table_1.XLSX,ABR,C5,SD,-,4K,cached,6.99054744803213
+Table_1.XLSX,ABR,D5,SD,+,4K,cached,12.2178296893859
+Table_1.XLSX,ABR,E5,SD,-,5K ,cached,5.88229965875272
+Table_1.XLSX,ABR,F5,SD,+,5K ,cached,6.13480803002159
+Table_1.XLSX,ABR,G5,SD,-,8K,cached,3.60530004379623
+Table_1.XLSX,ABR,H5,SD,+,8K,cached,4.2349477692996
+Table_1.XLSX,ABR,I5,SD,-,11K,cached,2.8232985128664
+Table_1.XLSX,ABR,J5,SD,+,11K,cached,3.98707149803396
+Table_1.XLSX,ABR,K5,SD,-,16K,cached,3.06186217847897
+Table_1.XLSX,ABR,L5,SD,+,16K,cached,4.41813620616566
+Table_1.XLSX,ABR,M5,SD,-,22K,cached,3.55469683168866
+Table_1.XLSX,ABR,N5,SD,+,22K,cached,5.03610155185335
+Table_1.XLSX,ABR,O5,SD,-,32K,cached,5.67460015829501
+Table_1.XLSX,ABR,P5,SD,+,32K,cached,6.29872312802192
+Table_1.XLSX,ABR,C6,sample1,-,4K,sample,40
+Table_1.XLSX,ABR,D6,sample1,+,4K,sample,65
+Table_1.XLSX,ABR,E6,sample1,-,5K ,sample,35
+Table_1.XLSX,ABR,F6,sample1,+,5K ,sample,50
+Table_1.XLSX,ABR,G6,sample1,-,8K,sample,25
+Table_1.XLSX,ABR,H6,sample1,+,8K,sample,20
+Table_1.XLSX,ABR,I6,sample1,-,11K,sample,15
+Table_1.XLSX,ABR,J6,sample1,+,11K,sample,10
+Table_1.XLSX,ABR,K6,sample1,-,16K,sample,10
+Table_1.XLSX,ABR,L6,sample1,+,16K,sample,20
+Table_1.XLSX,ABR,M6,sample1,-,22K,sample,20
+Table_1.XLSX,ABR,N6,sample1,+,22K,sample,30
+Table_1.XLSX,ABR,O6,sample1,-,32K,sample,35
+Table_1.XLSX,ABR,P6,sample1,+,32K,sample,40
+Table_1.XLSX,ABR,C7,sample2,-,4K,sample,45
+Table_1.XLSX,ABR,D7,sample2,+,4K,sample,50
+Table_1.XLSX,ABR,E7,sample2,-,5K ,sample,35
+Table_1.XLSX,ABR,F7,sample2,+,5K ,sample,50
+Table_1.XLSX,ABR,G7,sample2,-,8K,sample,25
+Table_1.XLSX,ABR,H7,sample2,+,8K,sample,25
+Table_1.XLSX,ABR,I7,sample2,-,11K,sample,10
+Table_1.XLSX,ABR,J7,sample2,+,11K,sample,10
+Table_1.XLSX,ABR,K7,sample2,-,16K,sample,5
+Table_1.XLSX,ABR,L7,sample2,+,16K,sample,10
+Table_1.XLSX,ABR,M7,sample2,-,22K,sample,25
+Table_1.XLSX,ABR,N7,sample2,+,22K,sample,30
+Table_1.XLSX,ABR,O7,sample2,-,32K,sample,40
+Table_1.XLSX,ABR,P7,sample2,+,32K,sample,40
+Table_1.XLSX,ABR,C8,sample3,-,4K,sample,45
+Table_1.XLSX,ABR,D8,sample3,+,4K,sample,60
+Table_1.XLSX,ABR,E8,sample3,-,5K ,sample,35
+Table_1.XLSX,ABR,F8,sample3,+,5K ,sample,40
+Table_1.XLSX,ABR,G8,sample3,-,8K,sample,25
+Table_1.XLSX,ABR,H8,sample3,+,8K,sample,25
+Table_1.XLSX,ABR,I8,sample3,-,11K,sample,15
+Table_1.XLSX,ABR,J8,sample3,+,11K,sample,15
+Table_1.XLSX,ABR,K8,sample3,-,16K,sample,15
+Table_1.XLSX,ABR,L8,sample3,+,16K,sample,10
+Table_1.XLSX,ABR,M8,sample3,-,22K,sample,20
+Table_1.XLSX,ABR,N8,sample3,+,22K,sample,25
+Table_1.XLSX,ABR,O8,sample3,-,32K,sample,30
+Table_1.XLSX,ABR,P8,sample3,+,32K,sample,35
+Table_1.XLSX,ABR,C9,sample4,-,4K,sample,45
+Table_1.XLSX,ABR,D9,sample4,+,4K,sample,60
+Table_1.XLSX,ABR,E9,sample4,-,5K ,sample,40
+Table_1.XLSX,ABR,F9,sample4,+,5K ,sample,30
+Table_1.XLSX,ABR,G9,sample4,-,8K,sample,20
+Table_1.XLSX,ABR,H9,sample4,+,8K,sample,25
+Table_1.XLSX,ABR,I9,sample4,-,11K,sample,15
+Table_1.XLSX,ABR,J9,sample4,+,11K,sample,15
+Table_1.XLSX,ABR,K9,sample4,-,16K,sample,10
+Table_1.XLSX,ABR,L9,sample4,+,16K,sample,15
+Table_1.XLSX,ABR,M9,sample4,-,22K,sample,25
+Table_1.XLSX,ABR,N9,sample4,+,22K,sample,30
+Table_1.XLSX,ABR,O9,sample4,-,32K,sample,40
+Table_1.XLSX,ABR,P9,sample4,+,32K,sample,25
+Table_1.XLSX,ABR,C10,sample5,-,4K,sample,50
+Table_1.XLSX,ABR,D10,sample5,+,4K,sample,30
+Table_1.XLSX,ABR,E10,sample5,-,5K ,sample,30
+Table_1.XLSX,ABR,F10,sample5,+,5K ,sample,40
+Table_1.XLSX,ABR,G10,sample5,-,8K,sample,25
+Table_1.XLSX,ABR,H10,sample5,+,8K,sample,20
+Table_1.XLSX,ABR,I10,sample5,-,11K,sample,15
+Table_1.XLSX,ABR,J10,sample5,+,11K,sample,20
+Table_1.XLSX,ABR,K10,sample5,-,16K,sample,10
+Table_1.XLSX,ABR,L10,sample5,+,16K,sample,10
+Table_1.XLSX,ABR,M10,sample5,-,22K,sample,25
+Table_1.XLSX,ABR,N10,sample5,+,22K,sample,25
+Table_1.XLSX,ABR,O10,sample5,-,32K,sample,45
+Table_1.XLSX,ABR,P10,sample5,+,32K,sample,40
+Table_1.XLSX,ABR,C11,sample6,-,4K,sample,40
+Table_1.XLSX,ABR,D11,sample6,+,4K,sample,50
+Table_1.XLSX,ABR,E11,sample6,-,5K ,sample,50
+Table_1.XLSX,ABR,F11,sample6,+,5K ,sample,35
+Table_1.XLSX,ABR,G11,sample6,-,8K,sample,25
+Table_1.XLSX,ABR,H11,sample6,+,8K,sample,30
+Table_1.XLSX,ABR,I11,sample6,-,11K,sample,15
+Table_1.XLSX,ABR,J11,sample6,+,11K,sample,15
+Table_1.XLSX,ABR,K11,sample6,-,16K,sample,10
+Table_1.XLSX,ABR,L11,sample6,+,16K,sample,5
+Table_1.XLSX,ABR,M11,sample6,-,22K,sample,20
+Table_1.XLSX,ABR,N11,sample6,+,22K,sample,30
+Table_1.XLSX,ABR,O11,sample6,-,32K,sample,45
+Table_1.XLSX,ABR,P11,sample6,+,32K,sample,50
+Table_1.XLSX,ABR,C12,sample7,-,4K,sample,55
+Table_1.XLSX,ABR,D12,sample7,+,4K,sample,45
+Table_1.XLSX,ABR,E12,sample7,-,5K ,sample,30
+Table_1.XLSX,ABR,F12,sample7,+,5K ,sample,45
+Table_1.XLSX,ABR,G12,sample7,-,8K,sample,30
+Table_1.XLSX,ABR,H12,sample7,+,8K,sample,25
+Table_1.XLSX,ABR,I12,sample7,-,11K,sample,15
+Table_1.XLSX,ABR,J12,sample7,+,11K,sample,15
+Table_1.XLSX,ABR,K12,sample7,-,16K,sample,15
+Table_1.XLSX,ABR,L12,sample7,+,16K,sample,10
+Table_1.XLSX,ABR,M12,sample7,-,22K,sample,25
+Table_1.XLSX,ABR,N12,sample7,+,22K,sample,20
+Table_1.XLSX,ABR,O12,sample7,-,32K,sample,30
+Table_1.XLSX,ABR,P12,sample7,+,32K,sample,45
+Table_1.XLSX,ABR,C13,sample8,-,4K,sample,55
+Table_1.XLSX,ABR,D13,sample8,+,4K,sample,65
+Table_1.XLSX,ABR,E13,sample8,-,5K ,sample,40
+Table_1.XLSX,ABR,F13,sample8,+,5K ,sample,40
+Table_1.XLSX,ABR,G13,sample8,-,8K,sample,20
+Table_1.XLSX,ABR,H13,sample8,+,8K,sample,30
+Table_1.XLSX,ABR,I13,sample8,-,11K,sample,15
+Table_1.XLSX,ABR,J13,sample8,+,11K,sample,20
+Table_1.XLSX,ABR,K13,sample8,-,16K,sample,15
+Table_1.XLSX,ABR,L13,sample8,+,16K,sample,10
+Table_1.XLSX,ABR,M13,sample8,-,22K,sample,20
+Table_1.XLSX,ABR,N13,sample8,+,22K,sample,15
+Table_1.XLSX,ABR,O13,sample8,-,32K,sample,40
+Table_1.XLSX,ABR,P13,sample8,+,32K,sample,45
+Table_1.XLSX,ABR,C14,sample9,-,4K,sample,45
+Table_1.XLSX,ABR,D14,sample9,+,4K,sample,35
+Table_1.XLSX,ABR,E14,sample9,-,5K ,sample,40
+Table_1.XLSX,ABR,F14,sample9,+,5K ,sample,35
+Table_1.XLSX,ABR,G14,sample9,-,8K,sample,20
+Table_1.XLSX,ABR,H14,sample9,+,8K,sample,20
+Table_1.XLSX,ABR,I14,sample9,-,11K,sample,15
+Table_1.XLSX,ABR,J14,sample9,+,11K,sample,10
+Table_1.XLSX,ABR,K14,sample9,-,16K,sample,10
+Table_1.XLSX,ABR,L14,sample9,+,16K,sample,20
+Table_1.XLSX,ABR,M14,sample9,-,22K,sample,20
+Table_1.XLSX,ABR,N14,sample9,+,22K,sample,25
+Table_1.XLSX,ABR,O14,sample9,-,32K,sample,30
+Table_1.XLSX,ABR,P14,sample9,+,32K,sample,30
+Table_1.XLSX,ABR,C15,sample10,-,4K,sample,55
+Table_1.XLSX,ABR,D15,sample10,+,4K,sample,55
+Table_1.XLSX,ABR,E15,sample10,-,5K ,sample,30
+Table_1.XLSX,ABR,F15,sample10,+,5K ,sample,35
+Table_1.XLSX,ABR,G15,sample10,-,8K,sample,25
+Table_1.XLSX,ABR,H15,sample10,+,8K,sample,25
+Table_1.XLSX,ABR,I15,sample10,-,11K,sample,15
+Table_1.XLSX,ABR,J15,sample10,+,11K,sample,25
+Table_1.XLSX,ABR,K15,sample10,-,16K,sample,10
+Table_1.XLSX,ABR,L15,sample10,+,16K,sample,20
+Table_1.XLSX,ABR,M15,sample10,-,22K,sample,15
+Table_1.XLSX,ABR,N15,sample10,+,22K,sample,25
+Table_1.XLSX,ABR,O15,sample10,-,32K,sample,45
+Table_1.XLSX,ABR,P15,sample10,+,32K,sample,40
+Table_1.XLSX,ABR,C16,sample11,-,4K,sample,50
+Table_1.XLSX,ABR,D16,sample11,+,4K,sample,45
+Table_1.XLSX,ABR,E16,sample11,-,5K ,sample,35
+Table_1.XLSX,ABR,F16,sample11,+,5K ,sample,35
+Table_1.XLSX,ABR,G16,sample11,-,8K,sample,25
+Table_1.XLSX,ABR,H16,sample11,+,8K,sample,30
+Table_1.XLSX,ABR,I16,sample11,-,11K,sample,15
+Table_1.XLSX,ABR,J16,sample11,+,11K,sample,15
+Table_1.XLSX,ABR,K16,sample11,-,16K,sample,10
+Table_1.XLSX,ABR,L16,sample11,+,16K,sample,15
+Table_1.XLSX,ABR,M16,sample11,-,22K,sample,20
+Table_1.XLSX,ABR,N16,sample11,+,22K,sample,25
+Table_1.XLSX,ABR,O16,sample11,-,32K,sample,30
+Table_1.XLSX,ABR,P16,sample11,+,32K,sample,40
+Table_1.XLSX,ABR,C17,sample12,-,4K,sample,55
+Table_1.XLSX,ABR,D17,sample12,+,4K,sample,40
+Table_1.XLSX,ABR,E17,sample12,-,5K ,sample,35
+Table_1.XLSX,ABR,F17,sample12,+,5K ,sample,40
+Table_1.XLSX,ABR,G17,sample12,-,8K,sample,20
+Table_1.XLSX,ABR,H17,sample12,+,8K,sample,20
+Table_1.XLSX,ABR,I17,sample12,-,11K,sample,15
+Table_1.XLSX,ABR,J17,sample12,+,11K,sample,10
+Table_1.XLSX,ABR,K17,sample12,-,16K,sample,10
+Table_1.XLSX,ABR,L17,sample12,+,16K,sample,10
+Table_1.XLSX,ABR,M17,sample12,-,22K,sample,30
+Table_1.XLSX,ABR,N17,sample12,+,22K,sample,20
+Table_1.XLSX,ABR,O17,sample12,-,32K,sample,40
+Table_1.XLSX,ABR,P17,sample12,+,32K,sample,45
+Table_1.XLSX,ABR,C18,sample13,-,4K,sample,45
+Table_1.XLSX,ABR,D18,sample13,+,4K,sample,50
+Table_1.XLSX,ABR,E18,sample13,-,5K ,sample,40
+Table_1.XLSX,ABR,F18,sample13,+,5K ,sample,45
+Table_1.XLSX,ABR,G18,sample13,-,8K,sample,20
+Table_1.XLSX,ABR,H18,sample13,+,8K,sample,25
+Table_1.XLSX,ABR,I18,sample13,-,11K,sample,15
+Table_1.XLSX,ABR,J18,sample13,+,11K,sample,15
+Table_1.XLSX,ABR,K18,sample13,-,16K,sample,10
+Table_1.XLSX,ABR,L18,sample13,+,16K,sample,10
+Table_1.XLSX,ABR,M18,sample13,-,22K,sample,15
+Table_1.XLSX,ABR,N18,sample13,+,22K,sample,20
+Table_1.XLSX,ABR,O18,sample13,-,32K,sample,50
+Table_1.XLSX,ABR,P18,sample13,+,32K,sample,35
+Table_1.XLSX,ABR,C19,sample14,-,4K,sample,55
+Table_1.XLSX,ABR,D19,sample14,+,4K,sample,35
+Table_1.XLSX,ABR,E19,sample14,-,5K ,sample,50
+Table_1.XLSX,ABR,F19,sample14,+,5K ,sample,50
+Table_1.XLSX,ABR,G19,sample14,-,8K,sample,25
+Table_1.XLSX,ABR,H19,sample14,+,8K,sample,30
+Table_1.XLSX,ABR,I19,sample14,-,11K,sample,20
+Table_1.XLSX,ABR,J19,sample14,+,11K,sample,10
+Table_1.XLSX,ABR,K19,sample14,-,16K,sample,10
+Table_1.XLSX,ABR,L19,sample14,+,16K,sample,15
+Table_1.XLSX,ABR,M19,sample14,-,22K,sample,20
+Table_1.XLSX,ABR,N19,sample14,+,22K,sample,25
+Table_1.XLSX,ABR,O19,sample14,-,32K,sample,30
+Table_1.XLSX,ABR,P19,sample14,+,32K,sample,45
+Table_1.XLSX,ABR,C20,sample15,-,4K,sample,50
+Table_1.XLSX,ABR,D20,sample15,+,4K,sample,40
+Table_1.XLSX,ABR,E20,sample15,-,5K ,sample,40
+Table_1.XLSX,ABR,F20,sample15,+,5K ,sample,35
+Table_1.XLSX,ABR,G20,sample15,-,8K,sample,30
+Table_1.XLSX,ABR,H20,sample15,+,8K,sample,25
+Table_1.XLSX,ABR,I20,sample15,-,11K,sample,15
+Table_1.XLSX,ABR,J20,sample15,+,11K,sample,15
+Table_1.XLSX,ABR,K20,sample15,-,16K,sample,10
+Table_1.XLSX,ABR,L20,sample15,+,16K,sample,10
+Table_1.XLSX,ABR,M20,sample15,-,22K,sample,20
+Table_1.XLSX,ABR,N20,sample15,+,22K,sample,20
+Table_1.XLSX,ABR,O20,sample15,-,32K,sample,40
+Table_1.XLSX,ABR,P20,sample15,+,32K,sample,40
+Table_1.XLSX,ABR,C21,sample16,-,4K,sample,55
+Table_1.XLSX,ABR,D21,sample16,+,4K,sample,65
+Table_1.XLSX,ABR,E21,sample16,-,5K ,sample,50
+Table_1.XLSX,ABR,F21,sample16,+,5K ,sample,35
+Table_1.XLSX,ABR,G21,sample16,-,8K,sample,20
+Table_1.XLSX,ABR,H21,sample16,+,8K,sample,25
+Table_1.XLSX,ABR,I21,sample16,-,11K,sample,10
+Table_1.XLSX,ABR,J21,sample16,+,11K,sample,20
+Table_1.XLSX,ABR,K21,sample16,-,16K,sample,10
+Table_1.XLSX,ABR,L21,sample16,+,16K,sample,15
+Table_1.XLSX,ABR,M21,sample16,-,22K,sample,25
+Table_1.XLSX,ABR,N21,sample16,+,22K,sample,30
+Table_1.XLSX,ABR,O21,sample16,-,32K,sample,40
+Table_1.XLSX,ABR,P21,sample16,+,32K,sample,50
+Table_1.XLSX,ABR,C22,sample17,-,4K,sample,45
+Table_1.XLSX,ABR,D22,sample17,+,4K,sample,45
+Table_1.XLSX,ABR,E22,sample17,-,5K ,sample,30
+Table_1.XLSX,ABR,F22,sample17,+,5K ,sample,35
+Table_1.XLSX,ABR,G22,sample17,-,8K,sample,20
+Table_1.XLSX,ABR,H22,sample17,+,8K,sample,30
+Table_1.XLSX,ABR,I22,sample17,-,11K,sample,10
+Table_1.XLSX,ABR,J22,sample17,+,11K,sample,15
+Table_1.XLSX,ABR,K22,sample17,-,16K,sample,10
+Table_1.XLSX,ABR,L22,sample17,+,16K,sample,10
+Table_1.XLSX,ABR,M22,sample17,-,22K,sample,20
+Table_1.XLSX,ABR,N22,sample17,+,22K,sample,20
+Table_1.XLSX,ABR,O22,sample17,-,32K,sample,35
+Table_1.XLSX,ABR,P22,sample17,+,32K,sample,45
+Table_1.XLSX,ABR,C23,sample18,-,4K,sample,35
+Table_1.XLSX,ABR,D23,sample18,+,4K,sample,45
+Table_1.XLSX,ABR,E23,sample18,-,5K ,sample,40
+Table_1.XLSX,ABR,F23,sample18,+,5K ,sample,40
+Table_1.XLSX,ABR,G23,sample18,-,8K,sample,15
+Table_1.XLSX,ABR,H23,sample18,+,8K,sample,25
+Table_1.XLSX,ABR,I23,sample18,-,11K,sample,15
+Table_1.XLSX,ABR,J23,sample18,+,11K,sample,20
+Table_1.XLSX,ABR,K23,sample18,-,16K,sample,10
+Table_1.XLSX,ABR,L23,sample18,+,16K,sample,5
+Table_1.XLSX,ABR,M23,sample18,-,22K,sample,20
+Table_1.XLSX,ABR,N23,sample18,+,22K,sample,30
+Table_1.XLSX,ABR,O23,sample18,-,32K,sample,35
+Table_1.XLSX,ABR,P23,sample18,+,32K,sample,45
+Table_1.XLSX,ABR,C24,sample19,-,4K,sample,50
+Table_1.XLSX,ABR,D24,sample19,+,4K,sample,45
+Table_1.XLSX,ABR,E24,sample19,-,5K ,sample,35
+Table_1.XLSX,ABR,F24,sample19,+,5K ,sample,40
+Table_1.XLSX,ABR,G24,sample19,-,8K,sample,25
+Table_1.XLSX,ABR,H24,sample19,+,8K,sample,15
+Table_1.XLSX,ABR,I24,sample19,-,11K,sample,20
+Table_1.XLSX,ABR,J24,sample19,+,11K,sample,15
+Table_1.XLSX,ABR,K24,sample19,-,16K,sample,10
+Table_1.XLSX,ABR,L24,sample19,+,16K,sample,10
+Table_1.XLSX,ABR,M24,sample19,-,22K,sample,25
+Table_1.XLSX,ABR,N24,sample19,+,22K,sample,15
+Table_1.XLSX,ABR,O24,sample19,-,32K,sample,40
+Table_1.XLSX,ABR,P24,sample19,+,32K,sample,45
+Table_1.XLSX,ABR,C25,sample20,-,4K,sample,50
+Table_1.XLSX,ABR,D25,sample20,+,4K,sample,65
+Table_1.XLSX,ABR,E25,sample20,-,5K ,sample,40
+Table_1.XLSX,ABR,F25,sample20,+,5K ,sample,25
+Table_1.XLSX,ABR,G25,sample20,-,8K,sample,25
+Table_1.XLSX,ABR,H25,sample20,+,8K,sample,20
+Table_1.XLSX,ABR,I25,sample20,-,11K,sample,10
+Table_1.XLSX,ABR,J25,sample20,+,11K,sample,20
+Table_1.XLSX,ABR,K25,sample20,-,16K,sample,15
+Table_1.XLSX,ABR,L25,sample20,+,16K,sample,15
+Table_1.XLSX,ABR,M25,sample20,-,22K,sample,25
+Table_1.XLSX,ABR,N25,sample20,+,22K,sample,15
+Table_1.XLSX,ABR,O25,sample20,-,32K,sample,45
+Table_1.XLSX,ABR,P25,sample20,+,32K,sample,35
+Table_1.XLSX,ABR,C26,sample21,-,4K,sample,35
+Table_1.XLSX,ABR,D26,sample21,+,4K,sample,70
+Table_1.XLSX,ABR,E26,sample21,-,5K ,sample,35
+Table_1.XLSX,ABR,F26,sample21,+,5K ,sample,40
+Table_1.XLSX,ABR,G26,sample21,-,8K,sample,20
+Table_1.XLSX,ABR,H26,sample21,+,8K,sample,20
+Table_1.XLSX,ABR,I26,sample21,-,11K,sample,10
+Table_1.XLSX,ABR,J26,sample21,+,11K,sample,15
+Table_1.XLSX,ABR,K26,sample21,-,16K,sample,15
+Table_1.XLSX,ABR,L26,sample21,+,16K,sample,10
+Table_1.XLSX,ABR,M26,sample21,-,22K,sample,20
+Table_1.XLSX,ABR,N26,sample21,+,22K,sample,25
+Table_1.XLSX,ABR,O26,sample21,-,32K,sample,35
+Table_1.XLSX,ABR,P26,sample21,+,32K,sample,45
+Table_1.XLSX,ABR,C27,sample22,-,4K,sample,60
+Table_1.XLSX,ABR,D27,sample22,+,4K,sample,40
+Table_1.XLSX,ABR,E27,sample22,-,5K ,sample,40
+Table_1.XLSX,ABR,F27,sample22,+,5K ,sample,40
+Table_1.XLSX,ABR,G27,sample22,-,8K,sample,20
+Table_1.XLSX,ABR,H27,sample22,+,8K,sample,20
+Table_1.XLSX,ABR,I27,sample22,-,11K,sample,10
+Table_1.XLSX,ABR,J27,sample22,+,11K,sample,15
+Table_1.XLSX,ABR,K27,sample22,-,16K,sample,15
+Table_1.XLSX,ABR,L27,sample22,+,16K,sample,20
+Table_1.XLSX,ABR,M27,sample22,-,22K,sample,20
+Table_1.XLSX,ABR,N27,sample22,+,22K,sample,30
+Table_1.XLSX,ABR,O27,sample22,-,32K,sample,35
+Table_1.XLSX,ABR,P27,sample22,+,32K,sample,50
+Table_1.XLSX,ABR,C28,sample23,-,4K,sample,60
+Table_1.XLSX,ABR,D28,sample23,+,4K,sample,45
+Table_1.XLSX,ABR,E28,sample23,-,5K ,sample,35
+Table_1.XLSX,ABR,F28,sample23,+,5K ,sample,45
+Table_1.XLSX,ABR,G28,sample23,-,8K,sample,20
+Table_1.XLSX,ABR,H28,sample23,+,8K,sample,20
+Table_1.XLSX,ABR,I28,sample23,-,11K,sample,15
+Table_1.XLSX,ABR,J28,sample23,+,11K,sample,20
+Table_1.XLSX,ABR,K28,sample23,-,16K,sample,5
+Table_1.XLSX,ABR,L28,sample23,+,16K,sample,10
+Table_1.XLSX,ABR,M28,sample23,-,22K,sample,25
+Table_1.XLSX,ABR,N28,sample23,+,22K,sample,25
+Table_1.XLSX,ABR,O28,sample23,-,32K,sample,40
+Table_1.XLSX,ABR,P28,sample23,+,32K,sample,35
+Table_1.XLSX,ABR,C29,sample24,-,4K,sample,45
+Table_1.XLSX,ABR,D29,sample24,+,4K,sample,75
+Table_1.XLSX,ABR,E29,sample24,-,5K ,sample,40
+Table_1.XLSX,ABR,F29,sample24,+,5K ,sample,40
+Table_1.XLSX,ABR,G29,sample24,-,8K,sample,20
+Table_1.XLSX,ABR,H29,sample24,+,8K,sample,20
+Table_1.XLSX,ABR,I29,sample24,-,11K,sample,15
+Table_1.XLSX,ABR,J29,sample24,+,11K,sample,15
+Table_1.XLSX,ABR,K29,sample24,-,16K,sample,5
+Table_1.XLSX,ABR,L29,sample24,+,16K,sample,10
+Table_1.XLSX,ABR,M29,sample24,-,22K,sample,25
+Table_1.XLSX,ABR,N29,sample24,+,22K,sample,25
+Table_1.XLSX,ABR,O29,sample24,-,32K,sample,40
+Table_1.XLSX,ABR,P29,sample24,+,32K,sample,45
+Table_1.XLSX,ABR,C30,p-value,-,4K,cached,0.484773390652215
+Table_1.XLSX,ABR,E30,p-value,-,5K ,cached,0.430610563580512
+Table_1.XLSX,ABR,G30,p-value,-,8K,cached,0.346692397116657
+Table_1.XLSX,ABR,I30,p-value,-,11K,cached,0.183400845068367
+Table_1.XLSX,ABR,K30,p-value,-,16K,cached,0.118586307927922
+Table_1.XLSX,ABR,M30,p-value,-,22K,cached,0.0938339710861185
+Table_1.XLSX,ABR,O30,p-value,-,32K,cached,0.0917351293285012
+Table_3.XLSX,PCR结果,B3,data1,group1,,sample,2.8587
+Table_3.XLSX,PCR结果,C3,data1,group2,,sample,3.7214
+Table_3.XLSX,PCR结果,D3,data1,group3,,sample,3.1493
+Table_3.XLSX,PCR结果,E3,data1,group4,,sample,4.4284
+Table_3.XLSX,PCR结果,F3,data1,group5,,sample,4.9549
+Table_3.XLSX,PCR结果,G3,data1,group6,,sample,2.6143
+Table_3.XLSX,PCR结果,B4,data2,group1,,sample,3.0008
+Table_3.XLSX,PCR结果,C4,data2,group2,,sample,3.159
+Table_3.XLSX,PCR结果,D4,data2,group3,,sample,2.6349
+Table_3.XLSX,PCR结果,E4,data2,group4,,sample,4.8782
+Table_3.XLSX,PCR结果,F4,data2,group5,,sample,4.3296
+Table_3.XLSX,PCR结果,G4,data2,group6,,sample,3.1343
+Table_3.XLSX,PCR结果,B5,data3,group1,,sample,3.064
+Table_3.XLSX,PCR结果,C5,data3,group2,,sample,2.9769
+Table_3.XLSX,PCR结果,D5,data3,group3,,sample,2.8669
+Table_3.XLSX,PCR结果,E5,data3,group4,,sample,4.3765
+Table_3.XLSX,PCR结果,F5,data3,group5,,sample,4.0822
+Table_3.XLSX,PCR结果,G5,data3,group6,,sample,3.5839
+Table_3.XLSX,PCR结果,B6,data4,group1,,sample,2.659
+Table_3.XLSX,PCR结果,C6,data4,group2,,sample,3.2779
+Table_3.XLSX,PCR结果,D6,data4,group3,,sample,2.586
+Table_3.XLSX,PCR结果,E6,data4,group4,,sample,4.5712
+Table_3.XLSX,PCR结果,F6,data4,group5,,sample,5.367
+Table_3.XLSX,PCR结果,G6,data4,group6,,sample,3.4285
+Table_3.XLSX,PCR结果,B7,data5,group1,,sample,2.9105
+Table_3.XLSX,PCR结果,C7,data5,group2,,sample,2.9056
+Table_3.XLSX,PCR结果,D7,data5,group3,,sample,3.1736
+Table_3.XLSX,PCR结果,E7,data5,group4,,sample,5.2956
+Table_3.XLSX,PCR结果,F7,data5,group5,,sample,4.8577
+Table_3.XLSX,PCR结果,G7,data5,group6,,sample,3.3089
+Table_3.XLSX,PCR结果,B8,data6,group1,,sample,3.4474
+Table_3.XLSX,PCR结果,C8,data6,group2,,sample,3.3518
+Table_3.XLSX,PCR结果,D8,data6,group3,,sample,3.1756
+Table_3.XLSX,PCR结果,E8,data6,group4,,sample,4.3471
+Table_3.XLSX,PCR结果,F8,data6,group5,,sample,4.823
+Table_3.XLSX,PCR结果,G8,data6,group6,,sample,3.4414
+Table_3.XLSX,PCR结果,B9,data7,group1,,sample,2.7843
+Table_3.XLSX,PCR结果,C9,data7,group2,,sample,3.1807
+Table_3.XLSX,PCR结果,D9,data7,group3,,sample,3.0897
+Table_3.XLSX,PCR结果,E9,data7,group4,,sample,4.2365
+Table_3.XLSX,PCR结果,F9,data7,group5,,sample,4.1849
+Table_3.XLSX,PCR结果,G9,data7,group6,,sample,3.654
+Table_3.XLSX,PCR结果,B10,data8,group1,,sample,2.4766
+Table_3.XLSX,PCR结果,C10,data8,group2,,sample,4.0486
+Table_3.XLSX,PCR结果,D10,data8,group3,,sample,3.4078
+Table_3.XLSX,PCR结果,E10,data8,group4,,sample,5.3903
+Table_3.XLSX,PCR结果,F10,data8,group5,,sample,4.7184
+Table_3.XLSX,PCR结果,G10,data8,group6,,sample,3.3546
+Table_3.XLSX,PCR结果,B11,data9,group1,,sample,2.6814
+Table_3.XLSX,PCR结果,C11,data9,group2,,sample,3.7192
+Table_3.XLSX,PCR结果,D11,data9,group3,,sample,3.5767
+Table_3.XLSX,PCR结果,E11,data9,group4,,sample,5.0275
+Table_3.XLSX,PCR结果,F11,data9,group5,,sample,4.7503
+Table_3.XLSX,PCR结果,G11,data9,group6,,sample,3.0748
+Table_3.XLSX,PCR结果,B12,data10,group1,,sample,2.3883
+Table_3.XLSX,PCR结果,C12,data10,group2,,sample,2.5671
+Table_3.XLSX,PCR结果,D12,data10,group3,,sample,3.3247
+Table_3.XLSX,PCR结果,E12,data10,group4,,sample,4.5958
+Table_3.XLSX,PCR结果,F12,data10,group5,,sample,4.1528
+Table_3.XLSX,PCR结果,G12,data10,group6,,sample,3.2522
+Table_3.XLSX,PCR结果,B13,data11,group1,,sample,2.9077
+Table_3.XLSX,PCR结果,C13,data11,group2,,sample,3.4982
+Table_3.XLSX,PCR结果,D13,data11,group3,,sample,3.209
+Table_3.XLSX,PCR结果,E13,data11,group4,,sample,4.1933
+Table_3.XLSX,PCR结果,F13,data11,group5,,sample,4.4739
+Table_3.XLSX,PCR结果,G13,data11,group6,,sample,3.2437
+Table_3.XLSX,PCR结果,B14,data12,group1,,sample,3.2333
+Table_3.XLSX,PCR结果,C14,data12,group2,,sample,2.9153
+Table_3.XLSX,PCR结果,D14,data12,group3,,sample,3.2165
+Table_3.XLSX,PCR结果,E14,data12,group4,,sample,4.3564
+Table_3.XLSX,PCR结果,F14,data12,group5,,sample,4.4075
+Table_3.XLSX,PCR结果,G14,data12,group6,,sample,3.5825
+Table_3.XLSX,PCR结果,B20,列 1,,,analysis,12
+Table_3.XLSX,PCR结果,C20,列 1,,,analysis,34.412
+Table_3.XLSX,PCR结果,D20,列 1,,,analysis,2.8676666666666666
+Table_3.XLSX,PCR结果,E20,列 1,,,analysis,0.09068000787878945
+Table_3.XLSX,PCR结果,J20,列 1,,,analysis,12
+Table_3.XLSX,PCR结果,K20,列 1,,,analysis,37.410700000000006
+Table_3.XLSX,PCR结果,L20,列 1,,,analysis,3.1175583333333337
+Table_3.XLSX,PCR结果,M20,列 1,,,analysis,0.0857041862878788
+Table_3.XLSX,PCR结果,R20,列 1,,,analysis,12
+Table_3.XLSX,PCR结果,S20,列 1,,,analysis,55.10220000000001
+Table_3.XLSX,PCR结果,T20,列 1,,,analysis,4.591850000000001
+Table_3.XLSX,PCR结果,U20,列 1,,,analysis,0.14842538090909094
+Table_3.XLSX,PCR结果,B21,列 2,,,analysis,12
+Table_3.XLSX,PCR结果,C21,列 2,,,analysis,39.32170000000001
+Table_3.XLSX,PCR结果,D21,列 2,,,analysis,3.2768083333333338
+Table_3.XLSX,PCR结果,E21,列 2,,,analysis,0.1753549244696935
+Table_3.XLSX,PCR结果,J21,列 2,,,analysis,12
+Table_3.XLSX,PCR结果,K21,列 2,,,analysis,55.69680000000001
+Table_3.XLSX,PCR结果,L21,列 2,,,analysis,4.641400000000001
+Table_3.XLSX,PCR结果,M21,列 2,,,analysis,0.1680999836363636
+Table_3.XLSX,PCR结果,R21,列 2,,,analysis,12
+Table_3.XLSX,PCR结果,S21,列 2,,,analysis,39.6731
+Table_3.XLSX,PCR结果,T21,列 2,,,analysis,3.3060916666666667
+Table_3.XLSX,PCR结果,U21,列 2,,,analysis,0.07987757174242419
+Table_3.XLSX,PCR结果,B26,组间,,,analysis,1.0043814204166668
+Table_3.XLSX,PCR结果,C26,组间,,,analysis,1
+Table_3.XLSX,PCR结果,D26,组间,,,analysis,1.0043814204166668
+Table_3.XLSX,PCR结果,E26,组间,,,analysis,7.550748403980315
+Table_3.XLSX,PCR结果,F26,组间,,,analysis,0.011742997657009225
+Table_3.XLSX,PCR结果,G26,组间,,,analysis,4.300949501777659
+Table_3.XLSX,PCR结果,J26,组间,,,analysis,13.93256055041667
+Table_3.XLSX,PCR结果,K26,组间,,,analysis,1
+Table_3.XLSX,PCR结果,L26,组间,,,analysis,13.93256055041667
+Table_3.XLSX,PCR结果,M26,组间,,,analysis,109.78984746054705
+Table_3.XLSX,PCR结果,N26,组间,,,analysis,5.126765981641874e-10
+Table_3.XLSX,PCR结果,O26,组间,,,analysis,4.300949501777659
+Table_3.XLSX,PCR结果,R26,组间,,,analysis,9.919046950416668
+Table_3.XLSX,PCR结果,S26,组间,,,analysis,1
+Table_3.XLSX,PCR结果,T26,组间,,,analysis,9.919046950416668
+Table_3.XLSX,PCR结果,U26,组间,,,analysis,86.89372463401507
+Table_3.XLSX,PCR结果,V26,组间,,,analysis,4.265247303023754e-09
+Table_3.XLSX,PCR结果,W26,组间,,,analysis,4.300949501777659
+Table_3.XLSX,PCR结果,B27,组内,,,analysis,2.9263842558333337
+Table_3.XLSX,PCR结果,C27,组内,,,analysis,22
+Table_3.XLSX,PCR结果,D27,组内,,,analysis,0.13301746617424245
+Table_3.XLSX,PCR结果,J27,组内,,,analysis,2.7918458691666665
+Table_3.XLSX,PCR结果,K27,组内,,,analysis,22
+Table_3.XLSX,PCR结果,L27,组内,,,analysis,0.12690208496212121
+Table_3.XLSX,PCR结果,R27,组内,,,analysis,2.5113324791666662
+Table_3.XLSX,PCR结果,S27,组内,,,analysis,22
+Table_3.XLSX,PCR结果,T27,组内,,,analysis,0.11415147632575756
+Table_3.XLSX,PCR结果,B29,总计,,,analysis,3.9307656762500005
+Table_3.XLSX,PCR结果,C29,总计,,,analysis,23
+Table_3.XLSX,PCR结果,J29,总计,,,analysis,16.724406419583335
+Table_3.XLSX,PCR结果,K29,总计,,,analysis,23
+Table_3.XLSX,PCR结果,R29,总计,,,analysis,12.430379429583335
+Table_3.XLSX,PCR结果,S29,总计,,,analysis,23
+Table_3.XLSX,Sheet1,C2,group1,data1,,copy,2.8587
+Table_3.XLSX,Sheet1,D2,group1,data2,,copy,3.0008
+Table_3.XLSX,Sheet1,E2,group1,data3,,copy,3.064
+Table_3.XLSX,Sheet1,F2,group1,data4,,copy,2.659
+Table_3.XLSX,Sheet1,G2,group1,data5,,copy,2.9105
+Table_3.XLSX,Sheet1,H2,group1,data6,,copy,3.4474
+Table_3.XLSX,Sheet1,I2,group1,data7,,copy,2.7843
+Table_3.XLSX,Sheet1,J2,group1,data8,,copy,2.4766
+Table_3.XLSX,Sheet1,K2,group1,data9,,copy,2.6814
+Table_3.XLSX,Sheet1,L2,group1,data10,,copy,2.3883
+Table_3.XLSX,Sheet1,M2,group1,data11,,copy,2.9077
+Table_3.XLSX,Sheet1,N2,group1,data12,,copy,3.2333
+Table_3.XLSX,Sheet1,C3,group2,data1,,copy,3.7214
+Table_3.XLSX,Sheet1,D3,group2,data2,,copy,3.159
+Table_3.XLSX,Sheet1,E3,group2,data3,,copy,2.9769
+Table_3.XLSX,Sheet1,F3,group2,data4,,copy,3.2779
+Table_3.XLSX,Sheet1,G3,group2,data5,,copy,2.9056
+Table_3.XLSX,Sheet1,H3,group2,data6,,copy,3.3518
+Table_3.XLSX,Sheet1,I3,group2,data7,,copy,3.1807
+Table_3.XLSX,Sheet1,J3,group2,data8,,copy,4.0486
+Table_3.XLSX,Sheet1,K3,group2,data9,,copy,3.7192
+Table_3.XLSX,Sheet1,L3,group2,data10,,copy,2.5671
+Table_3.XLSX,Sheet1,M3,group2,data11,,copy,3.4982
+Table_3.XLSX,Sheet1,N3,group2,data12,,copy,2.9153
+Table_3.XLSX,Sheet1,C4,group3,data1,,copy,3.1493
+Table_3.XLSX,Sheet1,D4,group3,data2,,copy,2.6349
+Table_3.XLSX,Sheet1,E4,group3,data3,,copy,2.8669
+Table_3.XLSX,Sheet1,F4,group3,data4,,copy,2.586
+Table_3.XLSX,Sheet1,G4,group3,data5,,copy,3.1736
+Table_3.XLSX,Sheet1,H4,group3,data6,,copy,3.1756
+Table_3.XLSX,Sheet1,I4,group3,data7,,copy,3.0897
+Table_3.XLSX,Sheet1,J4,group3,data8,,copy,3.4078
+Table_3.XLSX,Sheet1,K4,group3,data9,,copy,3.5767
+Table_3.XLSX,Sheet1,L4,group3,data10,,copy,3.3247
+Table_3.XLSX,Sheet1,M4,group3,data11,,copy,3.209
+Table_3.XLSX,Sheet1,N4,group3,data12,,copy,3.2165
+Table_3.XLSX,Sheet1,C5,group4,data1,,copy,4.4284
+Table_3.XLSX,Sheet1,D5,group4,data2,,copy,4.8782
+Table_3.XLSX,Sheet1,E5,group4,data3,,copy,4.3765
+Table_3.XLSX,Sheet1,F5,group4,data4,,copy,4.5712
+Table_3.XLSX,Sheet1,G5,group4,data5,,copy,5.2956
+Table_3.XLSX,Sheet1,H5,group4,data6,,copy,4.3471
+Table_3.XLSX,Sheet1,I5,group4,data7,,copy,4.2365
+Table_3.XLSX,Sheet1,J5,group4,data8,,copy,5.3903
+Table_3.XLSX,Sheet1,K5,group4,data9,,copy,5.0275
+Table_3.XLSX,Sheet1,L5,group4,data10,,copy,4.5958
+Table_3.XLSX,Sheet1,M5,group4,data11,,copy,4.1933
+Table_3.XLSX,Sheet1,N5,group4,data12,,copy,4.3564
+Table_3.XLSX,Sheet1,C6,group5,data1,,copy,4.9549
+Table_3.XLSX,Sheet1,D6,group5,data2,,copy,4.3296
+Table_3.XLSX,Sheet1,E6,group5,data3,,copy,4.0822
+Table_3.XLSX,Sheet1,F6,group5,data4,,copy,5.367
+Table_3.XLSX,Sheet1,G6,group5,data5,,copy,4.8577
+Table_3.XLSX,Sheet1,H6,group5,data6,,copy,4.823
+Table_3.XLSX,Sheet1,I6,group5,data7,,copy,4.1849
+Table_3.XLSX,Sheet1,J6,group5,data8,,copy,4.7184
+Table_3.XLSX,Sheet1,K6,group5,data9,,copy,4.7503
+Table_3.XLSX,Sheet1,L6,group5,data10,,copy,4.1528
+Table_3.XLSX,Sheet1,M6,group5,data11,,copy,4.4739
+Table_3.XLSX,Sheet1,N6,group5,data12,,copy,4.4075
+Table_3.XLSX,Sheet1,C7,group6,data1,,copy,2.6143
+Table_3.XLSX,Sheet1,D7,group6,data2,,copy,3.1343
+Table_3.XLSX,Sheet1,E7,group6,data3,,copy,3.5839
+Table_3.XLSX,Sheet1,F7,group6,data4,,copy,3.4285
+Table_3.XLSX,Sheet1,G7,group6,data5,,copy,3.3089
+Table_3.XLSX,Sheet1,H7,group6,data6,,copy,3.4414
+Table_3.XLSX,Sheet1,I7,group6,data7,,copy,3.654
+Table_3.XLSX,Sheet1,J7,group6,data8,,copy,3.3546
+Table_3.XLSX,Sheet1,K7,group6,data9,,copy,3.0748
+Table_3.XLSX,Sheet1,L7,group6,data10,,copy,3.2522
+Table_3.XLSX,Sheet1,M7,group6,data11,,copy,3.2437
+Table_3.XLSX,Sheet1,N7,group6,data12,,copy,3.5825

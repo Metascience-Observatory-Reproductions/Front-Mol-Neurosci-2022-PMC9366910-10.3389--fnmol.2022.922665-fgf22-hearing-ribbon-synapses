@@ -1,0 +1,95 @@
+sheet | col | genotype | level | offset | (offset-5)/12 | loose cells | tight cells | a | b | rule | exact cells | class
+AMP wave 16K | C | - | 90 | 3941 | 328.0 | 24 | 7 | 3.7149 | 0.5300 | | 0 | near-miss (correlation 1.00000)
+AMP wave 16K | D | + | 90 | 4589 | 382.0 | 19 | 5 | 8.1494 | 2.1586 | | 0 | near-miss (correlation 1.00000)
+AMP wave 16K | E | - | 85 | 6293 | 524.0 | 24 | 8 | 2.6400 | 1.0002 | | 0 | near-miss (correlation 1.00000)
+AMP wave 16K | F | + | 85 | 6389 | 532.0 | 24 | 7 | 6.8700 | 1.3799 | | 0 | near-miss (correlation 1.00000)
+AMP wave 16K | G | - | 80 | 7469 | 622.0 | 21 | 6 | 2.4803 | 1.2041 | | 0 | near-miss (correlation 0.99722)
+AMP wave 16K | H | + | 80 | 7493 | 624.0 | 24 | 6 | 5.0998 | 0.8001 | | 0 | near-miss (correlation 1.00000)
+AMP wave 16K | I | - | 75 | 8117 | 676.0 | 23 | 6 | 2.2903 | 0.8814 | | 0 | near-miss (correlation 0.96759)
+AMP wave 16K | J | + | 75 | 8501 | 708.0 | 21 | 8 | 2.4632 | 0.6960 | | 0 | near-miss (correlation 0.64728)
+AMP wave 16K | K | - | 70 | 9413 | 784.0 | 24 | 7 | 1.3099 | 0.3600 | | 0 | near-miss (correlation 1.00000)
+AMP wave 16K | L | + | 70 | 9869 | 822.0 | 23 | 7 | 4.0600 | 0.2096 | | 0 | near-miss (correlation 0.99999)
+AMP wave 16K | M | - | 65 | 10493 | 874.0 | 22 | 6 | 1.8726 | 0.7702 | | 0 | near-miss (correlation 0.99993)
+AMP wave 16K | N | + | 65 | 10469 | 872.0 | 21 | 6 | 1.8711 | 0.7696 | | 0 | near-miss (correlation 0.99999)
+AMP wave 16K | O | - | 60 | 12821 | 1068.0 | 23 | 23 | 1.8 | 0.8 | floor | 23 | exact (cells off: [14])
+AMP wave 16K | P | + | 60 | 12845 | 1070.0 | 24 | 24 | 1.8 | 0.8 | floor | 24 | exact
+AMP wave 16K | Q | - | 55 | 13325 | 1110.0 | 20 | 20 | 1.4 | 0.9 | floor | 20 | exact (cells off: [12, 16, 19, 28])
+AMP wave 16K | R | + | 55 | 13277 | 1106.0 | 24 | 24 | 1.4 | 0.9 | floor | 24 | exact
+AMP wave 16K | S | - | 50 | 13301 | 1108.0 | 21 | 21 | 1.4 | 0.9 | floor | 21 | exact (cells off: [26, 27, 28])
+AMP wave 16K | T | + | 50 | 13325 | 1110.0 | 23 | 23 | 1.4 | 0.9 | floor | 23 | exact (cells off: [28])
+AMP wave 16K | U | - | 45 | 13877 | 1156.0 | 19 | 19 | 1.1 | 0.9 | floor | 19 | exact (cells off: [6, 12, 15, 16, 28])
+AMP wave 16K | V | + | 45 | 13853 | 1154.0 | 24 | 24 | 1.1 | 0.9 | floor | 24 | exact
+AMP wave 16K | W | - | 40 | 14405 | 1200.0 | 21 | 21 | 1.0 | 0.5 | floor | 21 | exact (cells off: [9, 24, 29])
+AMP wave 16K | X | + | 40 | 14429 | 1202.0 | 24 | 24 | 1.0 | 0.5 | floor | 24 | exact
+AMP wave 8K | C | - | 90 | none | | 5 | | | | | | no window in the first 40000 draws
+AMP wave 8K | D | + | 90 | 2189 | 182.0 | 24 | 24 | 5.37026 | 0.63532 | floor | 23 | exact (cells off: [11])
+AMP wave 8K | E | - | 85 | none | | 5 | | | | | | no window in the first 40000 draws
+AMP wave 8K | F | + | 85 | none | | 5 | | | | | | no window in the first 40000 draws
+AMP wave 8K | G | - | 80 | 1517 | 126.0 | 22 | 22 | 1.3423 | 1.01153 | floor | 22 | exact (cells off: [10, 29])
+AMP wave 8K | H | + | 80 | 2141 | 178.0 | 24 | 24 | 3.17 | 0.58 | floor | 22 | exact (cells off: [23, 29])
+AMP wave 8K | I | - | 75 | 1157 | 96.0 | 24 | 24 | 1.47 | 0.5 | floor | 24 | exact
+AMP wave 8K | J | + | 75 | 629 | 52.0 | 20 | 20 | 2.24 | 0.92 | floor | 20 | exact (cells off: [13, 16, 18, 24])
+AMP wave 8K | K | - | 70 | 293 | 24.0 | 24 | 23 | 2.0 | 0.44 | floor | 23 | exact (cells off: [16])
+AMP wave 8K | L | + | 70 | 269 | 22.0 | 24 | 22 | 2.0 | 0.44 | floor | 23 | exact (cells off: [22])
+AMP wave 8K | M | - | 65 | 1901 | 158.0 | 21 | 20 | 1.7 | 0.44 | floor | 20 | exact (cells off: [6, 8, 15, 20])
+AMP wave 8K | N | + | 65 | 1925 | 160.0 | 24 | 24 | 1.7 | 0.44 | floor | 24 | exact
+AMP wave 8K | O | - | 60 | 1781 | 148.0 | 24 | 22 | 1.69999 | 0.43998 | floor | 20 | exact (cells off: [9, 19, 24, 27])
+AMP wave 8K | P | + | 60 | 1757 | 146.0 | 24 | 20 | 1.70001 | 0.43999 | floor | 20 | exact (cells off: [13, 15, 18, 28])
+AMP wave 8K | Q | - | 55 | 1493 | 124.0 | 22 | 22 | 1.0 | 0.23 | floor | 21 | exact (cells off: [9, 23, 28])
+AMP wave 8K | R | + | 55 | 1157 | 96.0 | 24 | 22 | 1.0 | 0.23 | floor | 21 | exact (cells off: [6, 25, 27])
+AMP wave 8K | S | - | 50 | 1541 | 128.0 | 24 | 24 | 1.0 | 0.23 | floor | 24 | exact
+AMP wave 8K | T | + | 50 | 1373 | 114.0 | 24 | 24 | 1.0 | 0.23 | floor | 24 | exact
+AMP wave 8K | U | - | 45 | 2957 | 246.0 | 24 | 7 | 1.0396 | 0.5500 | | 0 | near-miss (correlation 1.00000)
+AMP wave 8K | V | + | 45 | 2885 | 240.0 | 23 | 8 | 1.1130 | 0.3956 | | 0 | near-miss (correlation 0.83305)
+AMP wave 8K | W | - | 40 | 2765 | 230.0 | 24 | 8 | 0.1995 | 0.1301 | | 0 | near-miss (correlation 1.00000)
+AMP wave 8K | X | + | 40 | 2789 | 232.0 | 17 | 6 | 0.3370 | -0.0663 | | 0 | near-miss (correlation -0.26518)
+Latency wave 16K | C | - | 90 | 173 | 14.0 | 24 | 24 | 1.6 | 0.5 | floor | 24 | exact
+Latency wave 16K | D | + | 90 | 197 | 16.0 | 24 | 24 | 1.6 | 0.5 | floor | 24 | exact
+Latency wave 16K | E | - | 85 | 19661 | 1638.0 | 22 | 22 | 1.6 | 0.4 | floor | 22 | exact (cells off: [22, 25])
+Latency wave 16K | F | + | 85 | 19685 | 1640.0 | 21 | 21 | 1.6 | 0.4 | floor | 21 | exact (cells off: [12, 13, 29])
+Latency wave 16K | G | - | 80 | 20285 | 1690.0 | 24 | 24 | 1.7 | 0.4 | floor | 24 | exact
+Latency wave 16K | H | + | 80 | 20261 | 1688.0 | 24 | 24 | 1.7 | 0.4 | floor | 24 | exact
+Latency wave 16K | I | - | 75 | 20621 | 1718.0 | 24 | 24 | 1.7 | 0.4 | floor | 24 | exact
+Latency wave 16K | J | + | 75 | 20477 | 1706.0 | 24 | 24 | 1.7 | 0.4 | floor | 24 | exact
+Latency wave 16K | K | - | 70 | 20693 | 1724.0 | 24 | 24 | 1.7 | 0.4 | floor | 24 | exact
+Latency wave 16K | L | + | 70 | 20549 | 1712.0 | 24 | 24 | 1.7 | 0.4 | floor | 24 | exact
+Latency wave 16K | M | - | 65 | 20669 | 1722.0 | 24 | 24 | 1.7 | 0.4 | floor | 24 | exact
+Latency wave 16K | N | + | 65 | 20405 | 1700.0 | 23 | 23 | 1.7 | 0.4 | floor | 23 | exact (cells off: [28])
+Latency wave 16K | O | - | 60 | 20909 | 1742.0 | 24 | 24 | 1.9 | 0.4 | floor | 24 | exact
+Latency wave 16K | P | + | 60 | 20741 | 1728.0 | 24 | 24 | 1.9 | 0.4 | floor | 24 | exact
+Latency wave 16K | Q | - | 55 | 20765 | 1730.0 | 24 | 24 | 1.9 | 0.4 | floor | 24 | exact
+Latency wave 16K | R | + | 55 | 21029 | 1752.0 | 24 | 24 | 1.9 | 0.4 | floor | 24 | exact
+Latency wave 16K | S | - | 50 | 20957 | 1746.0 | 24 | 24 | 1.9 | 0.4 | floor | 24 | exact
+Latency wave 16K | T | + | 50 | 21293 | 1774.0 | 24 | 24 | 1.9 | 0.4 | floor | 24 | exact
+Latency wave 16K | U | - | 45 | 21197 | 1766.0 | 24 | 24 | 1.9 | 0.4 | floor | 24 | exact
+Latency wave 16K | V | + | 45 | 20837 | 1736.0 | 24 | 24 | 1.9 | 0.4 | floor | 24 | exact
+Latency wave 16K | W | - | 40 | 21173 | 1764.0 | 24 | 24 | 1.9 | 0.4 | floor | 24 | exact
+Latency wave 16K | X | + | 40 | 21245 | 1770.0 | 24 | 24 | 1.9 | 0.4 | floor | 24 | exact
+Latency wave 8K | C | - | 90 | 15557 | 1296.0 | 22 | 22 | 1.83 | 0.8 | floor | 22 | exact (cells off: [11, 14])
+Latency wave 8K | D | + | 90 | 15581 | 1298.0 | 23 | 23 | 1.83 | 0.8 | floor | 23 | exact (cells off: [29])
+Latency wave 8K | E | - | 85 | 16181 | 1348.0 | 24 | 24 | 1.9 | 0.8 | floor | 24 | exact
+Latency wave 8K | F | + | 85 | 16205 | 1350.0 | 23 | 23 | 1.9 | 0.8 | floor | 23 | exact (cells off: [28])
+Latency wave 8K | G | - | 80 | 16925 | 1410.0 | 24 | 24 | 2.0 | 0.5 | floor | 24 | exact
+Latency wave 8K | H | + | 80 | 16949 | 1412.0 | 24 | 24 | 2.0 | 0.5 | floor | 24 | exact
+Latency wave 8K | I | - | 75 | 17741 | 1478.0 | 22 | 22 | 2.1 | 0.2 | floor | 22 | exact (cells off: [18, 26])
+Latency wave 8K | J | + | 75 | 17765 | 1480.0 | 21 | 21 | 2.1 | 0.2 | floor | 21 | exact (cells off: [26, 27, 28])
+Latency wave 8K | K | - | 70 | 18269 | 1522.0 | 24 | 24 | 2.2 | 0.3 | floor | 24 | exact
+Latency wave 8K | L | + | 70 | 18293 | 1524.0 | 24 | 24 | 2.2 | 0.3 | floor | 24 | exact
+Latency wave 8K | M | - | 65 | 17885 | 1490.0 | 23 | 23 | 2.2 | 0.3 | floor | 23 | exact (cells off: [20])
+Latency wave 8K | N | + | 65 | 17909 | 1492.0 | 24 | 24 | 2.2 | 0.3 | floor | 24 | exact
+Latency wave 8K | O | - | 60 | 18533 | 1544.0 | 24 | 24 | 2.3 | 0.4 | floor | 24 | exact
+Latency wave 8K | P | + | 60 | 18509 | 1542.0 | 24 | 24 | 2.3 | 0.4 | floor | 24 | exact
+Latency wave 8K | Q | - | 55 | 18821 | 1568.0 | 24 | 24 | 2.3 | 0.4 | floor | 24 | exact
+Latency wave 8K | R | + | 55 | 18845 | 1570.0 | 24 | 24 | 2.3 | 0.4 | floor | 24 | exact
+Latency wave 8K | S | - | 50 | 18797 | 1566.0 | 24 | 24 | 2.3 | 0.4 | floor | 24 | exact
+Latency wave 8K | T | + | 50 | none | | 6 | | | | | | no window in the first 40000 draws
+Latency wave 8K | U | - | 45 | 19469 | 1622.0 | 24 | 24 | 2.4 | 0.4 | floor | 24 | exact
+Latency wave 8K | V | + | 45 | 18461 | 1538.0 | 24 | 24 | 2.3 | 0.4 | floor | 24 | exact
+Latency wave 8K | W | - | 40 | 19493 | 1624.0 | 24 | 24 | 2.4 | 0.4 | floor | 24 | exact
+Latency wave 8K | X | + | 40 | 18989 | 1582.0 | 24 | 24 | 2.3 | 0.4 | floor | 24 | exact
+PCR结果 | B | group1 |  | none | | 6 | | | | | | no window in the first 40000 draws
+PCR结果 | C | group2 |  | 329 | 27.0 | 12 | 12 | 3.35843 | 0.31692 | floor | 12 | exact
+PCR结果 | D | group3 |  | 665 | 55.0 | 7 | 7 | 3.0186 | 0.1522 | | 0 | near-miss (correlation 0.42743)
+PCR结果 | E | group4 |  | none | | 5 | | | | | | no window in the first 40000 draws
+PCR结果 | F | group5 |  | 1289 | 107.0 | 9 | 9 | 4.5576 | 0.3706 | floor | 9 | exact (cells off: [3, 4, 5])
+PCR结果 | G | group6 |  | 1361 | 113.0 | 12 | 12 | 3.30748 | 0.3067 | floor | 12 | exact
