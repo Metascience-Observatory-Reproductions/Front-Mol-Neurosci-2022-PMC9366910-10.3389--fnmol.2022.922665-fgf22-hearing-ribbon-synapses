@@ -11,6 +11,10 @@
 
 Shule Hou, Jifang Zhang, Yan Wu, Chen Junmin, Huang Yuyu, Baihui He, Yan Yang, Yuren Hong, Jiarui Chen, Jun Yang, Shuna Li. "FGF22 deletion causes hidden hearing loss by affecting the function of inner hair cell ribbon synapses". *Frontiers in Molecular Neuroscience* 15:922665 (2022). DOI: [10.3389/fnmol.2022.922665](https://doi.org/10.3389/fnmol.2022.922665). Europe PMC: [PMC9366910](https://europepmc.org/article/PMC/PMC9366910).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table or Dataset
 
 `Table_1.XLSX` has sheets `AMP wave 8K`, `AMP wave 16K`, `Latency wave 8K`, `Latency wave 16K` (24 typed samples, rows 6-29, in each of 22 columns: a `-` and a `+` column at each of 11 levels, 90 to 40 dB SPL) and `ABR` (14 columns by frequency). Its Mean, SEM, SD and P-value rows are Excel formulas (`AVERAGE`, `STDEV`, `TTEST(...,2,1)`). `Table_3.XLSX` (`PCR结果`, transposed copy in `Sheet1`) holds 12 values for each of six groups and a one-way ANOVA per gene. The article text does not refer to these files by number; Figure 1 shows the corresponding means (item 9).
@@ -228,7 +232,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding). "This work was supported by the National Natural Science Foundation of China (81600799, 81873698, 82000977, and 82171135), Shanghai Sailing Program (20YF1428900), and Shanghai Natural Science Foundation (21ZR1452800)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
